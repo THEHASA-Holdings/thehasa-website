@@ -574,6 +574,16 @@ label[hidden]{display:none!important}
 .imbody h3{margin:4px 0 6px}
 .ortotal{background:#F4F8FC;border-radius:10px;padding:10px 12px;margin:0 0 14px}
 .pimg .badge{position:absolute;left:8px;top:8px;background:#fff;border-radius:999px;padding:3px 9px;font-size:.7rem;font-weight:700;color:#0A4F80}.pimg .badge.ex{background:var(--note-bg);color:var(--note-ink)}
+.whyblock{background:linear-gradient(180deg,#F4F8FC,#fff)}
+.why3{margin-top:26px}.whyc{border-top:4px solid #0F75BC}.whyc:nth-child(2){border-top-color:#8A3E8E}.whyc:nth-child(3){border-top-color:#ED1C24}
+.whyk{display:block;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#0A4F80;margin-bottom:6px}.whyc p{margin:0;font-size:1.05rem;line-height:1.5}
+.vrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:22px}.vlab{font-weight:700;margin-right:4px}.vchip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.88rem}
+.mband{margin:40px 0 0;padding:18px 22px;border-radius:16px;background:#F4F8FC;border-left:4px solid #0F75BC;font-size:.95rem;line-height:1.5}.mband q{font-style:italic}.mband a{white-space:nowrap}
+@media (max-width:560px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pbody{padding:8px 10px 10px}}
+.pslides{position:absolute;inset:0;overflow:hidden;display:block}.ptrack{display:flex;height:100%;transition:transform .7s ease}.ptrack img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
+.pdots{position:absolute;left:0;right:0;bottom:7px;display:flex;justify-content:center;gap:5px;z-index:2}.pdots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 2px rgba(0,0,0,.4)}.pdots i.on{background:#fff}
+.pimg .badge,.pimg .soldribbon{z-index:3}
+@media (prefers-reduced-motion:reduce){.ptrack{transition:none}}
 .pdfpages{display:flex;flex-direction:column;gap:18px}
 .pdfminihead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:9.5pt;padding:14px 28px 8px;border-bottom:2px solid;border-image:linear-gradient(90deg,#0F75BC,#ED1C24) 1}
 .pdfminihead span:last-child{color:#555}
@@ -908,6 +918,19 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <div class="glow" aria-hidden="true"></div>
   </div>
 
+  <div class="block whyblock" id="why">
+    <div class="wrap">
+      <div class="center reveal"><p class="eyebrow">Why we exist</p><h2 class="big">One company, one purpose</h2><p class="sub">Five businesses, one direction. Everything we sell, build and teach works towards the same vision, mission and goal.</p></div>
+      <div class="grid g3 why3">
+        <div class="panel whyc reveal"><span class="whyk">Our vision</span><p>An Africa where every community, refugee and host alike, builds its own prosperity through enterprise and skills.</p></div>
+        <div class="panel whyc reveal"><span class="whyk">Our mission</span><p>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</p></div>
+        <div class="panel whyc reveal"><span class="whyk">Our goal</span><p>To achieve scalable growth while enhancing socio-economic development in underserved communities.</p></div>
+      </div>
+      <div class="vrow reveal" aria-label="Our values"><span class="vlab">Our values</span><span class="vchip">Innovation and Skill</span><span class="vchip">Ownership and Pride in our work</span><span class="vchip">Integrity and Care</span><span class="vchip">Empowerment</span><span class="vchip">Resilience</span><span class="vchip">Shared Success</span></div>
+      <p class="center" style="margin:18px 0 0"><a class="textlink" href="/about">Read how we got here and what each value means &#8250;</a></p>
+    </div>
+  </div>
+
   <div class="block">
     <div class="wrap narrow center reveal">
       <h2 class="big">Found a vehicle you like in Japan or China?</h2>
@@ -950,7 +973,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
           <h3>THEHASA Real Estate and Construction</h3>
           <p>Real estate agency, property development and construction contracting.</p>
           <span class="status active">Active</span>
-        </div><div class="tphoto"><img src="img/re-house-steps.webp" srcset="img/re-house-steps-s.webp 720w, img/re-house-steps.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 40%"><span class="bubble" aria-hidden="true"><b>Buy or sell</b><small>Every title checked</small></span><div class="tilelinks"><a href="/build">Build with us &#8250;</a><a href="/market">Visit the Market &#8250;</a></div></div></article>
+        </div><div class="tphoto"><img src="img/re-house-steps.webp" srcset="img/re-house-steps-s.webp 720w, img/re-house-steps.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 40%"><span class="bubble" aria-hidden="true"><b>Buy or sell</b><small>Every title checked</small></span><div class="tilelinks"><a href="/build">Build with us &#8250;</a><a href="/market">Visit the Online Market &#8250;</a></div></div></article>
         <article class="tile photo wide reveal"><div class="ttop">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg></span>
           <h3>THEHASA Skills Development</h3>
@@ -1121,7 +1144,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <div class="card"><h3>Airport transfers</h3><p>(Airport pickup and drop-off.) We pick you from Entebbe International Airport, take you there for your flight, and deliver goods to and from the airport.</p><span class="status active">Active</span><a class="more" href="/airport">Book airport pickup</a></div>
       <div class="card"><h3>Goods transport</h3><p>Delivery of supply orders and produce, by contract or hire.</p><span class="status active">Active</span><a class="more" href="/contact">Ask about transport</a></div>
     </div>
-  </div>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- CALL -->
@@ -1326,7 +1350,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
       </form>
     </div>
-  </div>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- AGRI -->
@@ -1380,7 +1405,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       </div>
     </div>
     
-  </div>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- REAL ESTATE -->
@@ -1388,7 +1414,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
   <div class="wrap">
     <div class="center">
       <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem)">THEHASA Real Estate and Construction</h1>
-      <p class="sub">Buy or sell property through THEHASA Market, or have us build for you: a house, a school, a shop or any building, from plans to handover.</p>
+      <p class="sub">Buy or sell property through THEHASA Online Market, or have us build for you: a house, a school, a shop or any building, from plans to handover.</p>
     </div>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations, churches, schools and investors that need a building put up, or property bought and sold.</span></div><div><b>For individuals and families</b><span>Families buying, selling or building a home, including Ugandans living abroad.</span></div></div>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations, churches, schools and investors that need a building put up, or property bought and sold.</span></div><div><b>For individuals and families</b><span>Families buying, selling or building a home, including Ugandans living abroad.</span></div></div>
@@ -1403,17 +1429,18 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <a class="door reveal" href="/market">
         <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
         <b>Buy or sell property</b>
-        <span>Land, houses and buildings in THEHASA Market, alongside vehicles, machinery and produce. Every title is checked and every listing agreement signed before a property goes up.</span>
-        <em>Visit the Market &#8250;</em>
+        <span>Land, houses and buildings in THEHASA Online Market, alongside vehicles, machinery and produce. Every title is checked and every listing agreement signed before a property goes up.</span>
+        <em>Visit the Online Market &#8250;</em>
       </a>
     </div>
     <div class="section grid g3">
       <div class="card role reveal"><h3>Construction contracting</h3><p>We build for organisations, families and investors, to the agreed drawings, price and timeline.</p></div>
-      <div class="card role reveal"><h3>Real estate agency</h3><p>We list property for its owners in THEHASA Market and bring them serious buyers.</p></div>
+      <div class="card role reveal"><h3>Real estate agency</h3><p>We list property for its owners in THEHASA Online Market and bring them serious buyers.</p></div>
       <div class="card role reveal"><h3>Property development</h3><p>We build or develop property, such as houses or serviced plots, to sell.</p></div>
     </div>
-    <p class="center" style="margin:28px auto 0">Found land in the Market? We can build on it for you too.</p>
-  </div>
+    <p class="center" style="margin:28px auto 0">Found land in the Online Market? We can build on it for you too.</p>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- BUILD -->
@@ -1608,7 +1635,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
       </form>
     </div>
-  </div>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- MARKET -->
@@ -1665,7 +1693,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <div class="card role reveal"><h3>Always up to date</h3><p>Sold items show as SOLD for 7 days, then come down. Owner listings stay up for 90 days and are renewed only if still for sale.</p></div>
       </div>
     </div>
-  </div>
+      <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
+</div>
 </section>
 
 <!-- ADD AN ITEM (sales agents) -->
@@ -1691,7 +1720,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       </div>
       <div class="row">
         <div class="field"><label for="adQty">Quantity available</label><input id="adQty" inputmode="numeric" value="1"></div>
-        <div class="field"><label for="adUnit">Sold per</label><select id="adUnit"><option>Piece</option><option>Pair</option><option>Set</option><option>Dozen</option><option>Bag</option><option>Box</option><option>Metre</option><option>Roll</option><option>Kilogram</option><option>Litre</option></select></div>
+        <div class="field"><label for="adUnit">Sold per</label><select id="adUnit"><option>Piece</option><option>Pair</option><option>Set</option><option>Dozen</option><option>Bag</option><option>Sack</option><option>Crate</option><option>Basin</option><option>Bunch</option><option>Box</option><option>Metre</option><option>Roll</option><option>Kilogram</option><option>Litre</option></select></div>
       </div>
       <div class="field"><label for="adPhotos">Photos (up to 4)</label><input id="adPhotos" type="file" accept="image/*" multiple><div class="hint">Use good light and a plain background. Photos are made smaller on your phone before sending, so they load fast for buyers.</div><div class="thumbs" id="adThumbs"></div></div>
       <label class="tick"><input type="checkbox" id="adReal"> These are real photos of this item, and the price is the shop price.</label>
@@ -1707,12 +1736,12 @@ footer.site .social svg{width:16px;height:16px;flex:none}
   <div class="wrap" style="max-width:820px">
     <div class="kicker">THEHASA Online Market</div>
     <h1 class="pagehead">Sell with us</h1>
-    <p class="lead">Land, a house, a car, a motorcycle, machinery or produce in bulk: tell us what you are selling and add photos. We call you, check ownership, agree the terms with you, and then list it in the Market.</p>
+    <p class="lead">Land, a house, a car, a motorcycle, machinery or produce in bulk: tell us what you are selling and add photos. We call you, check ownership, agree the terms with you, and then list it in the Online Market.</p>
     <ol class="steps" style="margin:22px 0 30px">
       <li><div><b>Send the details and photos.</b> It takes about five minutes.</div></li>
       <li><div><b>We call you.</b> We check ownership (land title, logbook or proof of purchase) and your ID, and agree our commission and terms.</div></li>
       <li><div><b>You sign the listing agreement.</b></div></li>
-      <li><div><b>Your item goes into the Market</b> for 90 days, and we bring you serious buyers.</div></li>
+      <li><div><b>Your item goes into the Online Market</b> for 90 days, and we bring you serious buyers.</div></li>
     </ol>
     <form id="sellForm" class="panel strong" novalidate>
       <input class="hp" type="text" id="slHp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -2039,9 +2068,9 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <h2>Privacy notice</h2>
     <p>THEHASA Holdings Company Limited ("THEHASA", "we") respects your privacy. This notice explains what personal information we collect through this website, why, and how we protect it, in line with Uganda's Data Protection and Privacy Act, 2019.</p>
     <h3>What we collect</h3>
-    <ul><li>Your name, phone number, email address and country, when you fill in a form.</li><li>The details of your request: the car, supplies, building project, training or property you ask about, and any messages, plans or photos you send.</li><li>For property, vehicle or other listings in THEHASA Market: the item's details, photos and proof of ownership.</li><li>For investor interest: the information you choose to share with us.</li></ul>
+    <ul><li>Your name, phone number, email address and country, when you fill in a form.</li><li>The details of your request: the car, supplies, building project, training or property you ask about, and any messages, plans or photos you send.</li><li>For property, vehicle or other listings in THEHASA Online Market: the item's details, photos and proof of ownership.</li><li>For investor interest: the information you choose to share with us.</li></ul>
     <h3>Why we collect it</h3>
-    <ul><li>To reply to you, prepare quotations and deliver what you order.</li><li>To check ownership before anything is listed in THEHASA Market.</li><li>To keep the records the law requires, such as receipts and tax records.</li></ul>
+    <ul><li>To reply to you, prepare quotations and deliver what you order.</li><li>To check ownership before anything is listed in THEHASA Online Market.</li><li>To keep the records the law requires, such as receipts and tax records.</li></ul>
     <p>We use your information only for these purposes. We never sell it.</p>
     <h3>Who we share it with</h3>
     <p>Only with people who need it to do your job, under a written agreement: for example a clearing agent for your vehicle, an advocate for a property sale, or a driver for a pickup. We also share information when the law requires it.</p>
@@ -2056,7 +2085,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <ul>
       <li><b>Information on this website</b> describes our services in general. Prices, timelines and availability are confirmed only in a written quotation or agreement.</li>
       <li><b>Payments</b> are made only to the company bank account in the name THEHASA HOLDINGS COMPANY LIMITED, under a written agreement. Never pay a deposit to an individual or agent personally.</li>
-      <li><b>THEHASA Market listings</b> are checked by THEHASA before they appear, but buyers should still inspect the item and sign a written agreement before paying.</li>
+      <li><b>THEHASA Online Market listings</b> are checked by THEHASA before they appear, but buyers should still inspect the item and sign a written agreement before paying.</li>
       <li><b>No public offer of shares.</b> Nothing on this website is an offer to sell shares. THEHASA is a private company.</li>
       <li><b>Links</b> to other websites, such as vehicle sellers in Japan and China, are for your convenience. We are not responsible for their content.</li>
       <li><b>Uganda law</b> governs these terms.</li>
@@ -2114,11 +2143,12 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <div>
       <img class="flogo" alt="THEHASA Holdings Company Limited" width="170" height="102" src="img/logo-full.png">
       <p style="margin:6px 0">A business that runs for people. Living in the Moment, Investing in Tomorrow.</p>
+      <p style="margin:0 0 6px"><b>Our vision:</b> An Africa where every community, refugee and host alike, builds its own prosperity through enterprise and skills.</p>
       <p style="margin:0">Private company limited by shares. Registration No. 80020002846819. TIN 1017694800.</p>
       <div class="social"><a href="https://www.linkedin.com/company/thehasaholdings/" target="_blank" rel="noopener" aria-label="THEHASA Holdings on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a><a href="https://www.facebook.com/share/151ATw43Sjn/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="THEHASA Holdings on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.3 0-3.87 1.4-3.87 3.98v2.22H7.8v3h2.6V21z"/></svg><span>Facebook</span></a><a href="https://x.com/THEHASA_UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.17h1.7L7.4 4.74H5.58z"/></svg><span>X</span></a><a href="https://www.youtube.com/@Thehasa-UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg><span>YouTube</span></a></div>
     </div>
     <div>
-      <a href="/mobility">Mobility / Transportation</a><br><a href="/trade">Trade and Supply</a><br><a href="/agribusiness">Agribusiness</a><br><a href="/realestate">Real Estate and Construction</a><br><a href="/tvet">TVET Services</a><br><a href="/market">THEHASA Market</a>
+      <a href="/mobility">Mobility / Transportation</a><br><a href="/trade">Trade and Supply</a><br><a href="/agribusiness">Agribusiness</a><br><a href="/realestate">Real Estate and Construction</a><br><a href="/tvet">TVET Services</a><br><a href="/market">THEHASA Online Market</a>
     </div>
     <div>
       <a href="/about">About us</a><br><a href="/work">Our Work</a><br><a href="/team">Directors and Team</a><br><a href="/invest">Invest with us</a><br><a href="/contact">Contact</a><br><a href="/privacy">Privacy and Terms</a>
@@ -2381,6 +2411,7 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
   function S(p){ return '<svg viewBox="0 0 24 24" aria-hidden="true">' + p + '</svg>'; }
   var CATS = [
     {id:'kitchen', name:'Kitchen and Dining', type:'shop', subs:['Cookware','Tableware and cutlery','Kitchen tools','Food storage'], icon:S('<path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M2 11h2M20 11h2M9 7c0-1 1-1 1-2M13 7c0-1 1-1 1-2"/>')},
+    {id:'fresh', name:'Fresh Food and Vegetables', type:'shop', subs:['Vegetables','Fruits','In bulk (sacks and crates)','Eggs and other fresh food'], icon:S('<path d="M12 8c-4 0-7 3-7 6.5S8 21 12 21s7-3 7-6.5S16 8 12 8z"/><path d="M12 8c0-2 1-4 3-5M12 8c-1-1.5-3-2-5-1.5"/>')},
     {id:'fashion', name:'Fashion', type:'shop', subs:["Men's clothing","Women's clothing","Children's clothing","Men's shoes","Women's shoes","Children's shoes",'Bags and accessories'], icon:S('<path d="M8 3l4 2 4-2 4 4-3 3v11H7V10L4 7z"/>')},
     {id:'fabrics', name:'Fabrics and Tailoring', type:'shop', subs:['Fabrics','Haberdashery (threads, zips, buttons)','Sewing machines and parts','Fabric offcuts'], icon:S('<circle cx="7" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><path d="M9.5 8.5L20 18M9.5 15.5L20 6"/>')},
     {id:'building', name:'Building Materials', type:'shop', subs:['Cement and aggregates','Iron sheets and roofing','Steel and iron bars','Timber and boards','Paint','Nails and fasteners'], icon:S('<path d="M3 20h18M5 20V9h14v11M5 14h14M9 9v5M15 14v6M12 9V4"/>')},
@@ -2395,7 +2426,7 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     {id:'auto', name:'Car and Motorcycle Spares', type:'shop', subs:['Engine parts','Tyres and wheels','Batteries','Body parts and lights','Oils and lubricants','Motorcycle spares'], icon:S('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/>')},
     {id:'beauty', name:'Health and Beauty', type:'shop', subs:['Hair care and salon supplies','Skin care','Cosmetics','Personal care'], icon:S('<path d="M10 3h4v4h-4zM9 7h6l1 3v10H8V10z"/>')},
     {id:'stationery', name:'Stationery and School', type:'shop', subs:['Books and paper','Pens and office supplies','School bags'], icon:S('<path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/>')},
-    {id:'produce', name:'Farm Produce', type:'shop', subs:['Grains and beans','Vegetables','Fruits','Coffee'], legacy:{'Farm produce':'Grains and beans'}, icon:S('<path d="M12 21V10"/><path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5zM12 10c-2-1.2-2.4-4 0-7 2.4 3 2 5.8 0 7z"/>')},
+    {id:'produce', name:'Farm Produce', type:'shop', subs:['Grains and beans','Coffee','Other farm produce'], legacy:{'Farm produce':'Grains and beans'}, icon:S('<path d="M12 21V10"/><path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5zM12 10c-2-1.2-2.4-4 0-7 2.4 3 2 5.8 0 7z"/>')},
     {id:'property', name:'Land and Houses', type:'listing', subs:['Land','Houses and buildings'], legacy:{'Land':'Land','Houses and buildings':'Houses and buildings'}, icon:S('<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-6h4v6"/>')},
     {id:'vehicles', name:'Vehicles and Motorcycles', type:'listing', subs:['Vehicles','Motorcycles'], legacy:{'Vehicles':'Vehicles','Motorcycles':'Motorcycles'}, icon:S('<path d="M3 13l2.2-5A2 2 0 0 1 7 6.8h10a2 2 0 0 1 1.8 1.2L21 13v4.5h-2M3 13v4.5h2M3 13h18M9 17.5h6"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>')},
     {id:'machinery', name:'Machinery and Equipment', type:'listing', subs:['Farm machinery','Construction equipment','Other machinery'], legacy:{'Machinery and equipment':'Other machinery'}, icon:S('<circle cx="7" cy="17" r="3"/><circle cx="18" cy="18" r="2"/><path d="M10 17h6M4 14V8h7l2 6M11 8V5h3M13 14h6l1 2"/>')}
@@ -2414,10 +2445,13 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
   var EXAMPLES = PREVIEW ? [
     ['kitchen','Cookware','Non-stick saucepan set, 5 pieces',145000,'Aluminium, with glass lids. Sizes 16 to 24 cm.'],
     ['kitchen','Tableware and cutlery','Dinner plates, set of 6',38000,'White ceramic, 26 cm.'],
+    ['fresh','In bulk (sacks and crates)','Red onions, full sack',180000,'Fresh from farmer groups. Price per sack.'],
+    ['fresh','Vegetables','Eggplant and green peppers, one basin',60000,'Fresh from our farmer groups. Price per basin.',['img/agri-eggplant-s.webp','img/agri-women-s.webp','img/agri-watering-s.webp','img/agri-carry-s.webp']],
+    ['fresh','Vegetables','Tomatoes, one crate',90000,'Firm and ripe. Delivered fresh.'],
     ['fashion',"Children's clothing",'School uniform, boys, ages 6 to 9',35000,'Shirt and shorts. Sizes on request.'],
     ['fashion',"Women's clothing",'Kitenge dress, made to measure',85000,'Choose the fabric; we sew to your size.'],
     ['fashion',"Men's shoes",'Leather office shoes',120000,'Black, sizes 40 to 45.'],
-    ['building','Cement and aggregates','Cement, 50 kg bag',36000,'Delivered to site in Kikuube and Hoima.'],
+    ['building','Cement and aggregates','Cement, 50 kg bag',36000,'Delivered to site in Kikuube and Hoima.',['img/supply-cement-s.webp','img/supply-check-s.webp','img/supply-handover-s.webp']],
     ['building','Iron sheets and roofing','Iron sheet, gauge 30, 3 m',42000,'Pre-painted, maroon or blue.'],
     ['plumbing','Water tanks','Water tank, 1,000 litres',420000,'With tap and fittings.'],
     ['plastics','Plastic chairs and tables','Plastic chair, armless',25000,'White or green. Price per chair.'],
@@ -2428,7 +2462,7 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     ['auto','Motorcycle spares','Motorcycle chain and sprocket set',65000,'For Bajaj Boxer.'],
     ['furniture','School and church','School desk, two-seater',180000,'Hardwood frame, made in Kikuube.'],
     ['fabrics','Haberdashery (threads, zips, buttons)','Sewing thread, box of 12',18000,'Assorted colours.']
-  ].map(function(e, i){ return {ref:'THS-EX' + (i + 1), cat:e[0], sub:e[1], name:e[2], priceUGX:e[3], desc:e[4], cond:'New', unit:'Piece', type:'shop', photos:[], example:true}; }) : [];
+  ].map(function(e, i){ return {ref:'THS-EX' + (i + 1), cat:e[0], sub:e[1], name:e[2], priceUGX:e[3], desc:e[4], cond:'New', unit:'Piece', type:'shop', photos:e[5] || [], example:true}; }) : [];
 
   var store = { live: [] };
   function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
@@ -2482,7 +2516,8 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
   function small(u, w){ return String(u).replace(/sz=w\d+/, 'sz=w' + (w || 480)); }
   function card(l){
     var c = catOf(l), s = st(l.ref), sold = s.status === 'sold', ph = (l.photos || []).filter(Boolean), u = ugxOf(l);
-    var img = ph[0] ? '<img alt="' + esc(l.name) + '" src="' + esc(small(ph[0])) + '" loading="lazy" decoding="async">' : c.icon;
+    var img = ph.length > 1 ? '<span class="pslides"><span class="ptrack">' + ph.slice(0, 4).map(function(p, i){ return '<img alt="' + esc(l.name) + (i ? ', photo ' + (i + 1) : '') + '" ' + (i ? 'data-src' : 'src') + '="' + esc(small(p)) + '" loading="lazy" decoding="async">'; }).join('') + '</span><span class="pdots">' + ph.slice(0, 4).map(function(p, i){ return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</span></span>'
+      : ph[0] ? '<img alt="' + esc(l.name) + '" src="' + esc(small(ph[0])) + '" loading="lazy" decoding="async">' : c.icon;
     var badge = l.example ? '<span class="badge ex">Example</span>' : (c.type === 'listing' ? '<span class="badge">Checked by THEHASA</span>' : '');
     return '<article class="pcard' + (sold ? ' sold' : '') + '" id="item-' + esc(l.ref) + '">' +
       '<button type="button" class="pimg" data-open="' + esc(l.ref) + '" aria-label="' + esc(l.name) + '">' + img + badge + (sold ? '<span class="soldribbon">SOLD</span>' : '') + '</button>' +
@@ -2493,11 +2528,38 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
       '</div></article>';
   }
   function wireCards(box){
-    box.querySelectorAll('[data-open]').forEach(function(b){ b.addEventListener('click', function(){ openItem(b.getAttribute('data-open')); }); });
+    setupSlides(box);
+    box.querySelectorAll('[data-open]').forEach(function(b){ b.addEventListener('click', function(){ var sl = b.querySelector('.pslides'); if (sl && sl.dataset.swiped && Date.now() - sl.dataset.swiped < 500) { return; } openItem(b.getAttribute('data-open')); }); });
     box.querySelectorAll('[data-order]').forEach(function(b){ b.addEventListener('click', function(){ openOrder(b.getAttribute('data-order')); }); });
     box.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.getAttribute('data-ask')); }); });
     box.querySelectorAll('[data-cat]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); goCat(b.getAttribute('data-cat'), ''); }); });
   }
+  // Photo slides: move every 3.5 seconds while the card is on screen; swipe to move by hand. Later photos load only when needed.
+  var slideIO = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.dataset.vis = e.isIntersecting ? '1' : '0'; }); }) : null;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function slideTo(el, n){
+    var imgs = el.querySelectorAll('.ptrack img'), dots = el.querySelectorAll('.pdots i'), k = (n + imgs.length) % imgs.length, im = imgs[k];
+    if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); }
+    var nx = imgs[(k + 1) % imgs.length]; if (nx && nx.dataset.src) { nx.src = nx.dataset.src; nx.removeAttribute('data-src'); }
+    el.dataset.i = k; el.querySelector('.ptrack').style.transform = 'translateX(' + (-100 * k) + '%)';
+    dots.forEach(function(d, j){ d.classList.toggle('on', j === k); });
+  }
+  function setupSlides(root){
+    root.querySelectorAll('.pslides').forEach(function(el){
+      if (el.dataset.ready) { return; } el.dataset.ready = '1'; el.dataset.i = 0;
+      if (slideIO) { slideIO.observe(el); } else { el.dataset.vis = '1'; }
+      var x0 = null;
+      el.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+      el.addEventListener('touchend', function(e){ if (x0 === null) { return; } var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 35) { el.dataset.held = Date.now(); el.dataset.swiped = Date.now(); slideTo(el, +el.dataset.i + (dx < 0 ? 1 : -1)); } }, {passive:true});
+    });
+  }
+  setInterval(function(){
+    if (still || document.hidden) { return; }
+    document.querySelectorAll('.pslides').forEach(function(el){
+      if (el.dataset.vis !== '1' || (el.dataset.held && Date.now() - el.dataset.held < 8000)) { return; }
+      slideTo(el, +el.dataset.i + 1);
+    });
+  }, 3500);
   function byRef(ref){ return allItems().filter(function(x){ return x.ref === ref; })[0]; }
   function newestFirst(a, b){ return (st(a.ref).status === 'sold') - (st(b.ref).status === 'sold') || String(b.ref).localeCompare(String(a.ref)); }
 
@@ -2549,7 +2611,8 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
 
   // Item page (opens over the market)
   var im = document.getElementById('itemModal');
-  function closeItem(){ im.classList.remove('open'); document.documentElement.style.overflow = ''; }
+  var imTimer;
+  function closeItem(){ clearInterval(imTimer); im.classList.remove('open'); document.documentElement.style.overflow = ''; }
   function openItem(ref){
     var l = byRef(ref); if (!l) { return; }
     var c = catOf(l), s = st(ref), sold = s.status === 'sold', u = ugxOf(l), ph = (l.photos || []).filter(Boolean);
@@ -2562,6 +2625,8 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     document.getElementById('imAct').innerHTML = sold ? '<p class="alert warn">This item has been sold.</p>' : (c.type === 'shop' ? '<button class="btn red" type="button" data-order="' + esc(ref) + '">Order this item</button>' : '<button class="btn" type="button" data-ask="' + esc(ref) + '">Ask about this listing</button>');
     wireCards(document.getElementById('imAct'));
     im.classList.add('open'); document.documentElement.style.overflow = 'hidden'; im.scrollTop = 0;
+    clearInterval(imTimer); var pics = document.getElementById('imPics'), stop = function(){ clearInterval(imTimer); };
+    if (ph.length > 1 && !still) { imTimer = setInterval(function(){ var w = pics.clientWidth, n = Math.round(pics.scrollLeft / w) + 1; pics.scrollTo({left: (n >= ph.length ? 0 : n) * w, behavior: 'smooth'}); }, 3500); pics.addEventListener('touchstart', stop, {once:true, passive:true}); pics.addEventListener('mousedown', stop, {once:true}); }
   }
   document.getElementById('imClose').addEventListener('click', closeItem);
   im.addEventListener('click', function(e){ if (e.target === im) { closeItem(); } });
