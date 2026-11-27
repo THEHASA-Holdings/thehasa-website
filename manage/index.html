@@ -530,6 +530,50 @@ header.site{-webkit-backdrop-filter:none!important;backdrop-filter:none!importan
 .mgtable{width:100%;border-collapse:collapse;font-size:.92rem;margin:4px 0 10px}.mgtable th,.mgtable td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.mgtable th{width:38%;color:var(--muted);font-weight:600}
 .lcard.flash{box-shadow:0 0 0 4px #F2A900,0 10px 30px rgba(0,0,0,.15)}
 .pdflhhead{padding:20px 32px 4px}.pdflhhead img,.pdflhfoot img{display:block;width:100%;height:auto}.pdflhfoot{padding:0 32px 18px}@media (max-width:560px){.pdflhhead{padding:12px 14px 2px}.pdflhfoot{padding:0 14px 12px}}
+.mtop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:6px}
+label[hidden]{display:none!important}
+.mcur{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 12px;background:#fff}
+.mcur button{border:0;background:none;font:inherit;font-weight:700;padding:6px 12px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.mcur button[aria-pressed="true"]{background:#0F75BC;color:#fff}
+.msearch{margin:18px 0 6px}.msearch input{width:100%;font-size:1rem;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.mrate{margin:0 0 18px}
+.mh{font-size:1.25rem;margin:8px 0 12px}
+.mcats{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.mcat{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:#fff;color:inherit;text-decoration:none;font-size:.86rem;font-weight:600;line-height:1.2;min-height:96px}
+.mcat:hover,.mcat:focus-visible{border-color:#0F75BC;box-shadow:0 6px 18px -12px rgba(10,79,128,.6)}
+.mcat svg,.pimg svg,.imicon svg{width:30px;height:30px;stroke:#0F75BC;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:560px){.mcats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mcat{min-height:82px;padding:10px 4px;font-size:.76rem}.mcat svg{width:26px;height:26px}.mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.mcat small{position:absolute;top:6px;right:8px;background:#ED1C24;color:#fff;border-radius:999px;font-size:.7rem;padding:1px 7px}
+.mpromise{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.mpromise div{background:#F4F8FC;border-radius:12px;padding:12px 14px;font-size:.88rem;line-height:1.35}.mpromise b{display:block;margin-bottom:2px}
+@media (max-width:700px){.mpromise{grid-template-columns:1fr}}
+.mrow{margin-top:26px}.mrowhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}.mrowhead h3{margin:0;font-size:1.1rem}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.mgrid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px}
+.pcard{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.pimg{position:relative;display:grid;place-items:center;aspect-ratio:1/1;background:linear-gradient(140deg,#E8F2FA,#fff 55%,#fdecec);border:0;padding:0;cursor:pointer;overflow:hidden;width:100%}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.pimg svg{width:44px;height:44px;opacity:.75}
+.pimg .badge{position:absolute;top:8px;left:8px}
+.pbody{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;flex:1}
+.pprice{font-weight:800;font-size:1.02rem;color:#0A4F80}.palt{font-size:.78rem;color:var(--muted)}
+.pbody h3{font-size:.92rem;margin:4px 0 0;line-height:1.3}.pbody h3 button{all:unset;cursor:pointer}.pbody h3 button:focus-visible{outline:2px solid #0F75BC}
+.pmeta{font-size:.78rem;color:var(--muted);margin-bottom:6px}
+.pbody .btn{margin-top:auto;align-self:flex-start}
+.pcard.sold .pimg img,.pcard.sold .pimg svg{filter:grayscale(.7);opacity:.7}.pcard.sold .pprice{text-decoration:line-through;color:var(--muted)}
+.mchips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;-webkit-overflow-scrolling:touch}
+.mchip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:.86rem;cursor:pointer;white-space:nowrap}
+.mchip[aria-pressed="true"]{background:#0A4F80;border-color:#0A4F80;color:#fff}
+.mfoot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}@media (max-width:760px){.mfoot{grid-template-columns:1fr}}
+.imbox{max-width:640px;max-height:92vh;overflow:auto;padding:0;position:relative}
+.imx{position:absolute;top:8px;right:8px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.impics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#F4F8FC}
+.impics img{flex:none;width:100%;max-height:60vh;object-fit:contain;scroll-snap-align:center}
+.imicon{width:100%;aspect-ratio:16/9;display:grid;place-items:center}.imicon svg{width:64px;height:64px}
+.imbody{padding:16px 20px 22px}.imprice{font-size:1.35rem;font-weight:800;color:#0A4F80;margin:0}.imprice small{font-size:.85rem;color:var(--muted);font-weight:600}
+.imbody h3{margin:4px 0 6px}
+.ortotal{background:#F4F8FC;border-radius:10px;padding:10px 12px;margin:0 0 14px}
+.pimg .badge{position:absolute;left:8px;top:8px;background:#fff;border-radius:999px;padding:3px 9px;font-size:.7rem;font-weight:700;color:#0A4F80}.pimg .badge.ex{background:var(--note-bg);color:var(--note-ink)}
 .pdfpages{display:flex;flex-direction:column;gap:18px}
 .pdfminihead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:9.5pt;padding:14px 28px 8px;border-bottom:2px solid;border-image:linear-gradient(90deg,#0F75BC,#ED1C24) 1}
 .pdfminihead span:last-child{color:#555}
@@ -823,7 +867,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <a href="/tvet"><b>TVET Services</b><small>Master artisan for vocational training</small></a>
         <a href="/academy/" class="ddacad"><b>Digital Master Artisan Model Academy</b><small>For artisans: prepare to train learners in your business</small></a>
       </div></div>
-      <a href="/market">Market</a>
+      <a href="/market">Online Market</a>
       <div class="dd"><button type="button" class="ddbtn" aria-expanded="false">About<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button><div class="ddmenu">
         <a href="/about"><b>About us</b><small>Who we are and how we started</small></a>
         <a href="/work"><b>Our Work</b><small>What we have delivered</small></a>
@@ -1570,39 +1614,98 @@ footer.site .social svg{width:16px;height:16px;flex:none}
 <!-- MARKET -->
 <section class="view" id="view-market" data-view="market">
   <div class="wrap">
-    <div class="center">
-      <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem)">THEHASA Market</h1>
-      <p class="sub">Land, houses, vehicles, motorcycles, machinery and farm produce for sale across Uganda. We have linked buyers and sellers since 2025, and every listing is checked by THEHASA before it appears here.</p>
-      <div class="ctas" style="margin-top:22px"><a class="btn red" href="/sell">Sell with us</a><a class="textlink" href="#market-trust">How we protect you &#8250;</a></div>
+    <div class="mtop">
+      <div>
+        <h1 class="display" style="font-size:clamp(2rem,4.6vw,3.2rem);margin:0">THEHASA Online Market</h1>
+        <p class="sub" style="margin:8px 0 0">Kitchenware, fashion, building and plumbing materials, furniture, car spares, electronics and more, plus land, houses and vehicles from checked owners. Delivered in Uganda and to the DRC.</p>
+      </div>
+      <div class="mcur" role="group" aria-label="Show prices in">
+        <span class="hint">Prices in</span>
+        <button type="button" data-cur="UGX" aria-pressed="true">UGX</button><button type="button" data-cur="USD" aria-pressed="false">USD</button>
+      </div>
+    </div>
+    <div class="msearch">
+      <label for="mSearch" class="sr">Search the market</label>
+      <input id="mSearch" type="search" placeholder="Search, for example saucepan, cement or Toyota" autocomplete="off">
+    </div>
+    <p class="hint mrate" id="mRate"></p>
+
+    <div id="mHome">
+      <h2 class="mh">Shop by category</h2>
+      <div class="mcats" id="mCats"></div>
+      <div class="mpromise">
+        <div><b>Order in UGX or USD</b><span>Dollar prices are worked out from the day's exchange rate.</span></div>
+        <div><b>Pay before or on delivery</b><span>Or agree the method with us. Payments go only to the company account.</span></div>
+        <div><b>Uganda and the DRC</b><span>We deliver in Uganda and to the Democratic Republic of Congo.</span></div>
+      </div>
+      <div id="mRows"></div>
     </div>
 
-    <div class="mfilter">
-      <label for="mType" class="sr">Property type</label>
-      <select id="mType"><option value="">All categories</option><option>Land</option><option>Houses and buildings</option><option>Vehicles</option><option>Motorcycles</option><option>Machinery and equipment</option><option>Farm produce</option></select>
-      <label for="mSearch" class="sr">Search by area</label>
-      <input id="mSearch" placeholder="Search, for example Hoima or Toyota">
+    <div id="mCatView" hidden>
+      <button type="button" class="cback" id="mBack">&#8249; All categories</button>
+      <h2 class="mh" id="mCatTitle" style="margin-top:14px"></h2>
+      <div class="mchips" id="mChips" role="group" aria-label="Choose a section"></div>
+      <p class="hint" id="mCount" style="margin:4px 0 14px"></p>
+      <div class="mgrid" id="listings"></div>
     </div>
-    <p class="hint center" id="mCount" style="margin:0 auto 18px"></p>
-    <div class="listings" id="listings"></div>
+
+    <div class="mfoot">
+      <div class="callnow" style="margin:0"><div><h3>Selling land, a house, a car or machinery?</h3><p>We check ownership, sign an agreement with you, and list it here.</p></div><a class="btn red" href="/sell">Sell with us</a></div>
+      <div class="callnow" style="margin:0"><div><h3>THEHASA sales agents</h3><p>Photograph an item at the shop, describe it, set the price, and send it for approval.</p></div><a class="btn" href="/additem">Add an item</a></div>
+    </div>
 
     <div class="block" id="market-trust" style="padding-bottom:0">
       <div class="center reveal"><h2 class="big">How we protect buyers and sellers</h2></div>
       <div class="grid g3" style="margin-top:36px">
-        <div class="card role reveal"><h3>Ownership checked first</h3><p>We check land titles at the Ministry of Lands registry, check vehicle and motorcycle logbooks against the chassis and engine numbers, ask for proof of purchase for machinery, and confirm the owner's ID, before anything is listed.</p></div>
-        <div class="card role reveal"><h3>Signed agreement</h3><p>An item goes into the Market only after the owner signs a listing agreement with THEHASA, with our commission agreed in writing.</p></div>
-        <div class="card role reveal"><h3>Contact goes through THEHASA</h3><p>Listings show the general area, never plot numbers, number plates or the owner's phone. Buyers contact us, and we arrange viewings with the owner.</p></div>
-        <div class="card role reveal"><h3>No payments to agents</h3><p>Buyers never pay a deposit to an agent personally. Payments go through an advocate or to the company account under a written agreement.</p></div>
-        <div class="card role reveal"><h3>Always up to date</h3><p>Each listing stays up for 90 days and is renewed only if the item is still for sale. Sold items show as SOLD for 7 days, then come down.</p></div>
-        <div class="card role reveal"><h3>A reference for every property</h3><p>Each listing has its own reference number, so every enquiry reaches the right item and the right person.</p></div>
+        <div class="card role reveal"><h3>No online card payments</h3><p>You pay before delivery to the company account, or on delivery, or in a way we agree with you in writing. Never pay an agent personally.</p></div>
+        <div class="card role reveal"><h3>The price you see is confirmed</h3><p>Before you pay, we confirm the price, the delivery cost and the delivery date with you. Dollar prices follow the exchange rate on the day you order.</p></div>
+        <div class="card role reveal"><h3>A reference for every item</h3><p>Each item has its own reference number, so every order and question reaches the right item and the right person.</p></div>
+        <div class="card role reveal"><h3>Ownership checked first</h3><p>For land, houses, vehicles and machinery, we check titles at the Ministry of Lands registry, logbooks against chassis and engine numbers, and the owner's ID, before anything is listed.</p></div>
+        <div class="card role reveal"><h3>Private details stay private</h3><p>Listings never show plot numbers, number plates or an owner's phone. Buyers contact THEHASA, and we arrange viewings.</p></div>
+        <div class="card role reveal"><h3>Always up to date</h3><p>Sold items show as SOLD for 7 days, then come down. Owner listings stay up for 90 days and are renewed only if still for sale.</p></div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ADD AN ITEM (sales agents) -->
+<section class="view" id="view-additem" data-view="additem">
+  <div class="wrap" style="max-width:760px">
+    <div class="kicker">THEHASA Online Market</div>
+    <h1 class="pagehead">Add an item</h1>
+    <p class="lead">For THEHASA sales agents. Take clear photos at the shop, describe the item simply, set the price in shillings, and post. A THEHASA manager checks it, and once approved it appears in the market, in its category.</p>
+    <form id="addForm" class="panel strong" novalidate>
+      <div class="row">
+        <div class="field"><label for="adAgent">Your name</label><input id="adAgent" required autocomplete="name"></div>
+        <div class="field"><label for="adCode">Agent code</label><input id="adCode" type="password" required autocomplete="off" inputmode="numeric"><div class="hint">Given to you by THEHASA. Do not share it.</div></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="adCat">Category</label><select id="adCat" required></select></div>
+        <div class="field"><label for="adSub">Section</label><select id="adSub" required></select></div>
+      </div>
+      <div class="field"><label for="adName">Item name</label><input id="adName" required maxlength="80" placeholder="e.g. Non-stick saucepan, 24 cm"></div>
+      <div class="field"><label for="adDesc">Short description</label><textarea id="adDesc" maxlength="400" placeholder="Size, colour, material, brand. Two or three short lines are enough."></textarea></div>
+      <div class="row">
+        <div class="field"><label for="adPrice">Price (UGX)</label><input id="adPrice" required inputmode="numeric" placeholder="e.g. 45,000"><div class="hint" id="adUsd"></div></div>
+        <div class="field"><label for="adCond">Condition</label><select id="adCond"><option>New</option><option>Used, like new</option><option>Used, good</option></select></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="adQty">Quantity available</label><input id="adQty" inputmode="numeric" value="1"></div>
+        <div class="field"><label for="adUnit">Sold per</label><select id="adUnit"><option>Piece</option><option>Pair</option><option>Set</option><option>Dozen</option><option>Bag</option><option>Box</option><option>Metre</option><option>Roll</option><option>Kilogram</option><option>Litre</option></select></div>
+      </div>
+      <div class="field"><label for="adPhotos">Photos (up to 4)</label><input id="adPhotos" type="file" accept="image/*" multiple><div class="hint">Use good light and a plain background. Photos are made smaller on your phone before sending, so they load fast for buyers.</div><div class="thumbs" id="adThumbs"></div></div>
+      <label class="tick"><input type="checkbox" id="adReal"> These are real photos of this item, and the price is the shop price.</label>
+      <div id="adErr" aria-live="polite"></div>
+      <button class="btn red" type="submit" id="adBtn">Send for approval</button>
+    </form>
+    <div id="adDone" class="panel" hidden></div>
   </div>
 </section>
 
 <!-- SELL -->
 <section class="view" id="view-sell" data-view="sell">
   <div class="wrap" style="max-width:820px">
-    <div class="kicker">THEHASA Market</div>
+    <div class="kicker">THEHASA Online Market</div>
     <h1 class="pagehead">Sell with us</h1>
     <p class="lead">Land, a house, a car, a motorcycle, machinery or produce in bulk: tell us what you are selling and add photos. We call you, check ownership, agree the terms with you, and then list it in the Market.</p>
     <ol class="steps" style="margin:22px 0 30px">
@@ -1966,7 +2069,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
 <section class="view active" id="view-manage" data-view="manage">
   <div class="wrap" style="max-width:980px">
     <h1 class="pagehead">Market Manager</h1>
-    <p class="sub" style="margin-top:0">For THEHASA staff. Mark listings as sold or remove them. Enquiries are counted automatically.</p>
+    <p class="sub" style="margin-top:0">For THEHASA staff. Approve items from sales agents, mark items as sold or remove them. Enquiries are counted automatically.</p>
     <form id="mgPin" class="panel" style="max-width:420px" novalidate>
       <div class="field"><label for="mgPinIn">Staff PIN</label><input id="mgPinIn" type="password" inputmode="numeric" autocomplete="off"></div>
       <button class="btn" type="submit">Open</button>
@@ -1980,6 +2083,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <div class="mgfindrow"><input id="mgRef" autocomplete="off" placeholder="Paste a reference or link"><button class="btn" type="submit">Find</button></div>
         <div id="mgFound"></div>
       </form>
+      <div class="panel" id="mgWait" style="margin:0 0 18px"><h3 style="margin-top:0">Waiting for approval</h3><p class="hint" style="margin:0 0 10px">Items posted by sales agents. Check the photos, name, section and price. Approve puts the item in the Online Market. Discard deletes it and its photos.</p><div id="mgWaitList"><p class="hint">Loading...</p></div></div>
       <div class="mgtop"><p class="hint" style="margin:0"><b>Mark as sold:</b> a SOLD ribbon shows for 7 days, then the listing leaves the Market. <b>Remove:</b> it leaves the Market now. Records are kept.</p><button class="btn alt small" type="button" id="mgLock">Lock</button></div>
       <div id="mgList"></div>
     </div>
@@ -2065,6 +2169,52 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <button class="btn alt" type="button" id="mlDiscard">Discard</button>
       <button class="btn alt small" type="button" id="mlClose" style="margin-left:auto">Close</button>
     </div>
+  </div>
+</div>
+
+<div class="modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="imTitle">
+  <div class="box imbox">
+    <button type="button" class="imx" id="imClose" aria-label="Close">&#215;</button>
+    <div class="impics" id="imPics"></div>
+    <div class="imbody">
+      <p class="imprice" id="imPrice"></p>
+      <h3 id="imTitle"></h3>
+      <p class="hint" id="imMeta"></p>
+      <p id="imDesc"></p>
+      <p class="hint" id="imRef"></p>
+      <div id="imAct"></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orTitle">
+  <div class="box" style="max-height:92vh;overflow:auto">
+    <h3 id="orTitle" style="margin-top:0">Order this item</h3>
+    <p class="hint" style="margin-top:0"><b id="orItem"></b><br><span id="orUnit"></span></p>
+    <form id="orderForm" class="demo-form" data-kind="Market order" novalidate>
+      <label for="orRef" hidden>Item reference</label><input type="hidden" id="orRef">
+      <label for="orName2" hidden>Item</label><input type="hidden" id="orName2">
+      <label for="orPrice" hidden>Price each (UGX)</label><input type="hidden" id="orPrice">
+      <label for="orTotal" hidden>Order total</label><input type="hidden" id="orTotal">
+      <div class="row">
+        <div class="field"><label for="orQty">Quantity</label><input id="orQty" type="number" min="1" value="1" inputmode="numeric"></div>
+        <div class="field"><label for="orCur">Pay in</label><select id="orCur"><option value="UGX">Uganda shillings (UGX)</option><option value="USD">US dollars (USD)</option></select></div>
+      </div>
+      <p class="ortotal" id="orShow"></p>
+      <div class="row">
+        <div class="field"><label for="orName">Your full name</label><input id="orName" required autocomplete="name"></div>
+        <div class="field"><label for="orPhone">Phone or WhatsApp</label><input id="orPhone" type="tel" required autocomplete="tel" placeholder="+256 or +243 ..."></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="orWhere">Deliver to</label><select id="orWhere"><option>Uganda</option><option>Democratic Republic of Congo</option><option>I will collect it from THEHASA</option></select></div>
+        <div class="field" id="orTownF"><label for="orTown">District</label><input id="orTown" placeholder="e.g. Kikuube, or Ituri"></div>
+      </div>
+      <div class="field" id="orSpotF"><label for="orSpot">Delivery point</label><input id="orSpot" placeholder="e.g. Kasonga trading centre, or the Hoima taxi stage"><div class="hint">The nearest village, trading centre, or bus or taxi stop. We call you when it arrives there.</div></div>
+      <div class="field"><label for="orPay">How would you like to pay?</label><select id="orPay"><option>Pay before delivery, to the company account</option><option>Pay on delivery</option><option>Agree the method with THEHASA</option></select><div class="hint">There are no card payments on this website. We call you to confirm the price, delivery cost and date before you pay.</div></div>
+      <div class="field"><label for="orMsg">Anything else? (optional)</label><textarea id="orMsg" placeholder="Colour, size, delivery time"></textarea></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn red" type="submit">Send my order</button><button class="btn alt small" type="button" id="orClose">Close</button></div>
+      <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
+    </form>
   </div>
 </div>
 
@@ -2160,7 +2310,7 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     views.forEach(function(v){ v.classList.toggle('active', v.getAttribute('data-view') === h); });
     document.querySelectorAll('nav.main a').forEach(function(a){
       var t2 = resolve(a.getAttribute('href').slice(1));
-      var group = {request:'mobility',hire:'mobility',airport:'mobility',call:'mobility',invest:'about',sell:'market',build:'realestate'};
+      var group = {request:'mobility',hire:'mobility',airport:'mobility',call:'mobility',invest:'about',sell:'market',additem:'market',build:'realestate'};
       if (t2 === h || group[h] === t2) { a.setAttribute('aria-current','page'); } else { a.removeAttribute('aria-current'); }
     });
     document.getElementById('mainNav').classList.remove('open');
@@ -2225,36 +2375,94 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { chooseModal.classList.remove('open'); } });
 
 
-  // ---------- THEHASA Market ----------
-  var ICON = {
-    'Land':'<svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 3-3 6 5"/><path d="M3 20h18"/><circle cx="17" cy="7" r="2"/></svg>',
-    'Houses and buildings':'<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg>',
-    'Vehicles':'<svg viewBox="0 0 24 24"><path d="M3 13l2.2-5A2 2 0 0 1 7 6.8h10a2 2 0 0 1 1.8 1.2L21 13v4.5h-2M3 13v4.5h2M3 13h18M9 17.5h6"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>',
-    'Motorcycles':'<svg viewBox="0 0 24 24"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5l4-6h5l4 6M9.5 10.5L8 7H6M14.5 10.5l1.5-3.5h3"/></svg>',
-    'Machinery and equipment':'<svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="18" r="2"/><path d="M10 17h6M4 14V8h7l2 6M11 8V5h3M13 14h6l1 2"/></svg>',
-    'Farm produce':'<svg viewBox="0 0 24 24"><path d="M12 21V10"/><path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5zM12 10c-2-1.2-2.4-4 0-7 2.4 3 2 5.8 0 7z"/></svg>'
-  };
-  // Listings live in market.json next to this page. Add, mark sold (status:'sold', soldDate:'2026-12-01') or delete entries there.
-  var EXAMPLES = [];
-  var store = { live: [], pending: [] };
-  function save(){}
-  function esc(t){ return String(t||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  // ---------- THEHASA Online Market ----------
+  // Categories follow common online-market names. type 'shop' = THEHASA sells it (Order button);
+  // type 'listing' = an owner's item checked by THEHASA (Ask button).
+  function S(p){ return '<svg viewBox="0 0 24 24" aria-hidden="true">' + p + '</svg>'; }
+  var CATS = [
+    {id:'kitchen', name:'Kitchen and Dining', type:'shop', subs:['Cookware','Tableware and cutlery','Kitchen tools','Food storage'], icon:S('<path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M2 11h2M20 11h2M9 7c0-1 1-1 1-2M13 7c0-1 1-1 1-2"/>')},
+    {id:'fashion', name:'Fashion', type:'shop', subs:["Men's clothing","Women's clothing","Children's clothing","Men's shoes","Women's shoes","Children's shoes",'Bags and accessories'], icon:S('<path d="M8 3l4 2 4-2 4 4-3 3v11H7V10L4 7z"/>')},
+    {id:'fabrics', name:'Fabrics and Tailoring', type:'shop', subs:['Fabrics','Haberdashery (threads, zips, buttons)','Sewing machines and parts','Fabric offcuts'], icon:S('<circle cx="7" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><path d="M9.5 8.5L20 18M9.5 15.5L20 6"/>')},
+    {id:'building', name:'Building Materials', type:'shop', subs:['Cement and aggregates','Iron sheets and roofing','Steel and iron bars','Timber and boards','Paint','Nails and fasteners'], icon:S('<path d="M3 20h18M5 20V9h14v11M5 14h14M9 9v5M15 14v6M12 9V4"/>')},
+    {id:'plumbing', name:'Plumbing and Sanitary', type:'shop', subs:['Pipes and fittings','Taps and valves','Water tanks','Toilets, sinks and showers'], icon:S('<path d="M4 6h8a4 4 0 0 1 4 4v3"/><path d="M4 3v6M14 13h4M16 16v1M16 19v1"/>')},
+    {id:'hardware', name:'Hardware and Tools', type:'shop', subs:['Hand tools','Power tools','Garden and farm tools','Locks and door hardware'], icon:S('<path d="M14 4a4 4 0 0 0 5 5l-9 9a2 2 0 0 1-3-3z"/>')},
+    {id:'interior', name:'Home Decor and Interior', type:'shop', subs:['Curtains and blinds','Carpets and rugs','Lighting','Wall decor','Ceiling and floor finishes'], icon:S('<path d="M8 3h8l2 7H6z"/><path d="M12 10v8M8 21h8"/>')},
+    {id:'furniture', name:'Furniture', type:'shop', subs:['Living room','Bedroom and mattresses','Dining','Office','School and church'], icon:S('<path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M3 11h18v5H3zM5 16v3M19 16v3"/>')},
+    {id:'plastics', name:'Plasticware', type:'shop', subs:['Plastic chairs and tables','Basins and buckets','Jerrycans and containers','Kitchen plasticware'], icon:S('<path d="M5 7h14l-2 13H7z"/><path d="M4 7h16M9 4h6"/>')},
+    {id:'electronics', name:'Electronics', type:'shop', subs:['Phones and tablets','TVs and audio','Computers and printers','Accessories and chargers'], icon:S('<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>')},
+    {id:'appliances', name:'Home Appliances', type:'shop', subs:['Cookers and hotplates','Fridges and freezers','Kettles, blenders and irons','Fans'], icon:S('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 9h14M9 6h1"/>')},
+    {id:'solar', name:'Solar and Power', type:'shop', subs:['Solar panels and kits','Batteries and inverters','Solar lamps','Generators'], icon:S('<circle cx="12" cy="8" r="3"/><path d="M12 2v1M18 8h1M5 8h1M16.2 3.8l-.7.7M8.5 4.5l-.7-.7M4 21l2-7h12l2 7zM12 14v7"/>')},
+    {id:'auto', name:'Car and Motorcycle Spares', type:'shop', subs:['Engine parts','Tyres and wheels','Batteries','Body parts and lights','Oils and lubricants','Motorcycle spares'], icon:S('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/>')},
+    {id:'beauty', name:'Health and Beauty', type:'shop', subs:['Hair care and salon supplies','Skin care','Cosmetics','Personal care'], icon:S('<path d="M10 3h4v4h-4zM9 7h6l1 3v10H8V10z"/>')},
+    {id:'stationery', name:'Stationery and School', type:'shop', subs:['Books and paper','Pens and office supplies','School bags'], icon:S('<path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/>')},
+    {id:'produce', name:'Farm Produce', type:'shop', subs:['Grains and beans','Vegetables','Fruits','Coffee'], legacy:{'Farm produce':'Grains and beans'}, icon:S('<path d="M12 21V10"/><path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5zM12 10c-2-1.2-2.4-4 0-7 2.4 3 2 5.8 0 7z"/>')},
+    {id:'property', name:'Land and Houses', type:'listing', subs:['Land','Houses and buildings'], legacy:{'Land':'Land','Houses and buildings':'Houses and buildings'}, icon:S('<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-6h4v6"/>')},
+    {id:'vehicles', name:'Vehicles and Motorcycles', type:'listing', subs:['Vehicles','Motorcycles'], legacy:{'Vehicles':'Vehicles','Motorcycles':'Motorcycles'}, icon:S('<path d="M3 13l2.2-5A2 2 0 0 1 7 6.8h10a2 2 0 0 1 1.8 1.2L21 13v4.5h-2M3 13v4.5h2M3 13h18M9 17.5h6"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>')},
+    {id:'machinery', name:'Machinery and Equipment', type:'listing', subs:['Farm machinery','Construction equipment','Other machinery'], legacy:{'Machinery and equipment':'Other machinery'}, icon:S('<circle cx="7" cy="17" r="3"/><circle cx="18" cy="18" r="2"/><path d="M10 17h6M4 14V8h7l2 6M11 8V5h3M13 14h6l1 2"/>')}
+  ];
+  var CAT = {}; CATS.forEach(function(c){ CAT[c.id] = c; });
+  function catOf(l){
+    if (CAT[l.cat]) { return CAT[l.cat]; }
+    for (var i = 0; i < CATS.length; i++) { if (CATS[i].name === l.cat || (CATS[i].legacy && CATS[i].legacy[l.cat])) { return CATS[i]; } }
+    return CAT.machinery;
+  }
+  function subOf(l){ var c = catOf(l); return l.sub || (c.legacy && c.legacy[l.cat]) || ''; }
+  var ICON = {}; CATS.forEach(function(c){ ICON[c.name] = c.icon; ICON[c.id] = c.icon; Object.keys(c.legacy || {}).forEach(function(k){ ICON[k] = c.icon; }); });
+
+  // Examples appear only in previews, never on thehasaholdings.com.
+  var PREVIEW = !/thehasaholdings\.com$/i.test(location.hostname);
+  var EXAMPLES = PREVIEW ? [
+    ['kitchen','Cookware','Non-stick saucepan set, 5 pieces',145000,'Aluminium, with glass lids. Sizes 16 to 24 cm.'],
+    ['kitchen','Tableware and cutlery','Dinner plates, set of 6',38000,'White ceramic, 26 cm.'],
+    ['fashion',"Children's clothing",'School uniform, boys, ages 6 to 9',35000,'Shirt and shorts. Sizes on request.'],
+    ['fashion',"Women's clothing",'Kitenge dress, made to measure',85000,'Choose the fabric; we sew to your size.'],
+    ['fashion',"Men's shoes",'Leather office shoes',120000,'Black, sizes 40 to 45.'],
+    ['building','Cement and aggregates','Cement, 50 kg bag',36000,'Delivered to site in Kikuube and Hoima.'],
+    ['building','Iron sheets and roofing','Iron sheet, gauge 30, 3 m',42000,'Pre-painted, maroon or blue.'],
+    ['plumbing','Water tanks','Water tank, 1,000 litres',420000,'With tap and fittings.'],
+    ['plastics','Plastic chairs and tables','Plastic chair, armless',25000,'White or green. Price per chair.'],
+    ['plastics','Jerrycans and containers','Jerrycan, 20 litres',9000,'Food grade, yellow.'],
+    ['electronics','Accessories and chargers','Phone charger, fast charging',25000,'USB-C, with cable.'],
+    ['solar','Solar panels and kits','Solar home kit, 100 W',650000,'Panel, battery, 4 bulbs and phone charging.'],
+    ['auto','Oils and lubricants','Engine oil, 4 litres',95000,'15W-40, for petrol and diesel engines.'],
+    ['auto','Motorcycle spares','Motorcycle chain and sprocket set',65000,'For Bajaj Boxer.'],
+    ['furniture','School and church','School desk, two-seater',180000,'Hardwood frame, made in Kikuube.'],
+    ['fabrics','Haberdashery (threads, zips, buttons)','Sewing thread, box of 12',18000,'Assorted colours.']
+  ].map(function(e, i){ return {ref:'THS-EX' + (i + 1), cat:e[0], sub:e[1], name:e[2], priceUGX:e[3], desc:e[4], cond:'New', unit:'Piece', type:'shop', photos:[], example:true}; }) : [];
+
+  var store = { live: [] };
+  function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function fmtDate(d){ return new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}); }
 
-  // Listing status: enquiries are counted automatically; staff mark items sold or remove them on the Market Manager page.
-  // MARKET_ADMIN_URL (Google Apps Script) stores status in the Google Sheet and checks the staff PIN on the server.
+  // Prices: stored in UGX. USD is worked out from the rate the Apps Script fetches daily (fallback below).
+  var FX = {usd: 4100, date: '', live: false};
+  var CUR = 'UGX'; try { CUR = localStorage.getItem('thehasaCur') === 'USD' ? 'USD' : 'UGX'; } catch (e) {}
+  function ugxOf(l){ if (l.priceUGX) { return Number(l.priceUGX) || 0; } var n = String(l.price || '').replace(/[^0-9]/g, ''); return n ? Number(n) : 0; }
+  function money(ugx, cur){
+    if (!ugx) { return 'Price on request'; }
+    if (cur === 'USD') { var u = ugx / FX.usd; return 'USD ' + (u >= 100 ? Math.round(u).toLocaleString('en-US') : u.toFixed(2)); }
+    return 'UGX ' + Math.round(ugx).toLocaleString('en-US');
+  }
+  function other(c){ return c === 'USD' ? 'UGX' : 'USD'; }
+  function showRate(){
+    var el = document.getElementById('mRate'); if (!el) { return; }
+    el.innerHTML = '<span>Exchange rate used:</span> 1 USD = UGX ' + Math.round(FX.usd).toLocaleString('en-US') + (FX.date ? ' <span>(updated</span> ' + esc(fmtDate(FX.date)) + '<span>)</span>' : ' <span>(approximate)</span>') + '. <span>We confirm the final price when you order.</span>' + (FX.source === 'ExchangeRate-API' ? ' <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a>' : '');
+    var a = document.getElementById('adPrice'); if (a) { a.dispatchEvent(new Event('input')); }
+  }
+
+  // Listing status (sold / removed / enquiries) is kept in the Google Sheet through MARKET_ADMIN_URL.
   var MARKET_ADMIN_URL = 'https://script.google.com/macros/s/AKfycbxZBO71dhVMf78UjEQGXTLszOhSr39yhI7LGG3pj-MB2FHEtOKdJ5vmJaBEcJ17ufY-/exec';
   window.THEHASA_MARKET_ADMIN = MARKET_ADMIN_URL;
   var SOLD_DAYS = 7, DAY = 86400000;
   var mstate = {};
-  function saveState(){}
   var fromFile = fetch('market.json', {cache:'no-cache'}).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; });
   var fromSheet = MARKET_ADMIN_URL ? fetch(MARKET_ADMIN_URL + '?action=listings').then(function(r){ return r.json(); }).catch(function(){ return []; }) : Promise.resolve([]);
+  if (MARKET_ADMIN_URL) { fetch(MARKET_ADMIN_URL + '?action=rate').then(function(r){ return r.json(); }).then(function(j){ if (j && Number(j.usd) > 1000) { FX = {usd: Number(j.usd), date: j.date || '', live: true, source: j.source || ''}; showRate(); renderMarket(); } }).catch(function(){}); }
   Promise.all([fromSheet, fromFile]).then(function(both){
     var d = (Array.isArray(both[0]) ? both[0] : []).concat(Array.isArray(both[1]) ? both[1] : []);
     store.live = d.filter(function(l){ return l && l.ref && l.name; });
     store.live.forEach(function(l){ mstate[l.ref] = {enq: l.enquiries || 0, status: l.status === 'sold' ? 'sold' : (l.status === 'removed' ? 'removed' : 'available'), soldAt: l.soldDate ? Date.parse(l.soldDate) : 0, log: []}; });
-    renderMarket(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
+    renderMarket(); jumpToItem(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
   }).catch(function(){});
   function st(ref){ if (!mstate[ref]) { mstate[ref] = {enq:0, status:'available', soldAt:0, log:[]}; } return mstate[ref]; }
   function visible(l){ var s = st(l.ref); if (s.status === 'removed') { return false; } if (s.status === 'sold' && Date.now() - s.soldAt > SOLD_DAYS*DAY) { return false; } return true; }
@@ -2264,66 +2472,198 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     if (action === 'sold') { s.status = 'sold'; s.soldAt = Date.now(); }
     if (action === 'remove') { s.status = 'removed'; }
     if (action === 'available') { s.status = 'available'; s.soldAt = 0; }
-    s.log = (s.log || []).concat([{a: action, at: new Date().toISOString(), by: who || ''}]).slice(-20);
     if (MARKET_ADMIN_URL && action !== 'enquiry') { var pn = ''; try { pn = sessionStorage.getItem('thehasaPin') || ''; } catch (e) {} fetch(MARKET_ADMIN_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({action:'market', ref: ref, status: action, pin: pn})}).catch(function(){}); }
-    saveState(); renderMarket(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
+    renderMarket(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
   }
-  window.thehasaMarket = { all: function(){ return store.live.concat(EXAMPLES); }, state: st, act: act, icon: function(c){ return ICON[c] || ICON['Land']; } };
+  function allItems(){ return store.live.concat(store.live.length ? [] : EXAMPLES); }
+  window.thehasaMarket = { all: allItems, state: st, act: act, icon: function(c){ return ICON[c] || CAT.machinery.icon; } };
+
+  // Small photo for cards (Drive thumbnails can be asked for at any width).
+  function small(u, w){ return String(u).replace(/sz=w\d+/, 'sz=w' + (w || 480)); }
+  function card(l){
+    var c = catOf(l), s = st(l.ref), sold = s.status === 'sold', ph = (l.photos || []).filter(Boolean), u = ugxOf(l);
+    var img = ph[0] ? '<img alt="' + esc(l.name) + '" src="' + esc(small(ph[0])) + '" loading="lazy" decoding="async">' : c.icon;
+    var badge = l.example ? '<span class="badge ex">Example</span>' : (c.type === 'listing' ? '<span class="badge">Checked by THEHASA</span>' : '');
+    return '<article class="pcard' + (sold ? ' sold' : '') + '" id="item-' + esc(l.ref) + '">' +
+      '<button type="button" class="pimg" data-open="' + esc(l.ref) + '" aria-label="' + esc(l.name) + '">' + img + badge + (sold ? '<span class="soldribbon">SOLD</span>' : '') + '</button>' +
+      '<div class="pbody"><span class="pprice">' + esc(money(u, CUR)) + '</span>' + (u ? '<span class="palt">' + esc(money(u, other(CUR))) + '</span>' : '') +
+      '<h3><button type="button" data-open="' + esc(l.ref) + '">' + esc(l.name) + '</button></h3>' +
+      '<span class="pmeta">' + esc(subOf(l) || c.name) + (l.district ? ' &middot; ' + esc(l.district) : '') + '</span>' +
+      (sold ? '' : (c.type === 'shop' ? '<button class="btn small red" type="button" data-order="' + esc(l.ref) + '">Order</button>' : '<button class="btn small" type="button" data-ask="' + esc(l.ref) + '">Ask about this</button>')) +
+      '</div></article>';
+  }
+  function wireCards(box){
+    box.querySelectorAll('[data-open]').forEach(function(b){ b.addEventListener('click', function(){ openItem(b.getAttribute('data-open')); }); });
+    box.querySelectorAll('[data-order]').forEach(function(b){ b.addEventListener('click', function(){ openOrder(b.getAttribute('data-order')); }); });
+    box.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.getAttribute('data-ask')); }); });
+    box.querySelectorAll('[data-cat]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); goCat(b.getAttribute('data-cat'), ''); }); });
+  }
+  function byRef(ref){ return allItems().filter(function(x){ return x.ref === ref; })[0]; }
+  function newestFirst(a, b){ return (st(a.ref).status === 'sold') - (st(b.ref).status === 'sold') || String(b.ref).localeCompare(String(a.ref)); }
+
+  // Which page of the market: home, a category, or search results. Kept in the address (?cat=...).
+  var view = {cat: '', sub: ''};
+  function readUrl(){ var p = new URLSearchParams(location.search); view.cat = CAT[p.get('cat')] ? p.get('cat') : ''; view.sub = p.get('sub') || ''; }
+  function goCat(id, sub){
+    view.cat = id; view.sub = sub || '';
+    var q = id ? '?cat=' + encodeURIComponent(id) + (view.sub ? '&sub=' + encodeURIComponent(view.sub) : '') : '';
+    var clean = !!document.querySelector('meta[name="clean-urls"]');
+    try { history.pushState(null, '', (clean ? '/market' : location.pathname) + q + (clean ? '' : '#market')); } catch (e) {}
+    renderMarket(); var t = document.getElementById('view-market'); if (t) { window.scrollTo(0, t.getBoundingClientRect().top + window.scrollY - 70); }
+  }
+  window.addEventListener('popstate', function(){ readUrl(); renderMarket(); });
+
   function renderMarket(){
-    var box = document.getElementById('listings'); if (!box) { return; }
-    var t = document.getElementById('mType').value, q = document.getElementById('mSearch').value.trim().toLowerCase();
-    var all = store.live.concat(EXAMPLES).filter(function(l){
-      return visible(l) && (!t || l.cat === t) && (!q || (l.name + ' ' + l.area + ' ' + l.district + ' ' + l.cat).toLowerCase().indexOf(q) !== -1);
-    });
-    var avail = all.filter(function(l){ return st(l.ref).status !== 'sold'; }).length;
-    document.getElementById('mCount').textContent = store.live.length ? avail + (avail === 1 ? ' listing' : ' listings') + ' for sale' : '';
-    all.sort(function(a,b){ return (st(a.ref).status === 'sold') - (st(b.ref).status === 'sold'); });
-    if (!all.length) { box.innerHTML = store.live.length ? '<p class="empty">Nothing matches your search yet. Try another word or category.</p>' : '<p class="empty">New listings are being checked and will appear here. Looking for something, or have something to sell? Tell us below and we will call you.</p>'; return; }
-    box.innerHTML = all.map(function(l){
-      var ph = (l.photos || []).filter(Boolean).slice(0, 8), img;
-      if (ph.length > 1) {
-        img = '<div class="lslides" data-n="' + ph.length + '">' + ph.map(function(u, i){ return '<img class="' + (i ? '' : 'on') + '" alt="' + esc(l.name) + (i ? ', photo ' + (i + 1) : '') + '" src="' + u + '" loading="lazy" decoding="async">'; }).join('') +
-          '<div class="ldots" role="group" aria-label="Photos">' + ph.map(function(u, i){ return '<button type="button" class="' + (i ? '' : 'on') + '" aria-label="Photo ' + (i + 1) + ' of ' + ph.length + '"></button>'; }).join('') + '</div></div>';
-      } else {
-        img = ph[0] ? '<img alt="' + esc(l.name) + '" src="' + ph[0] + '" loading="lazy" decoding="async">' : (ICON[l.cat] || ICON['Land']);
-      }
-      var s = st(l.ref), sold = s.status === 'sold';
-      var badge = l.example ? '<span class="badge ex">Example</span>' : '<span class="badge">Checked by THEHASA</span>';
-      if (sold) { badge += '<span class="soldribbon">SOLD</span>'; }
-      var enq = (!sold && s.enq) ? '<span class="enq"><span>' + s.enq + '</span> <span>' + (s.enq === 1 ? 'enquiry' : 'enquiries') + '</span></span>' : '';
-      var until = l.expires ? '<span class="lref">Listed until ' + fmtDate(l.expires) + '</span>' : '';
-      return '<article class="lcard' + (sold ? ' sold' : '') + '" id="item-' + esc(l.ref) + '"><div class="lphoto">' + img + badge + '</div><div class="lbody">' + enq +
-        '<span class="lprice">' + esc(l.price || 'Price on request') + '</span>' +
-        '<h3>' + esc(l.name) + '</h3>' +
-        '<span class="lmeta">' + esc(l.cat) + ' &middot; ' + esc(l.details) + '</span>' +
-        '<span class="lmeta">' + esc(l.area ? l.area + ', ' : '') + esc(l.district) + ' District</span>' +
-        '<p class="lmeta" style="margin:4px 0 8px">' + esc(l.desc) + '</p>' +
-        '<span class="lref">Ref ' + esc(l.ref) + '</span>' + until +
-        (sold ? '<button class="btn small alt" type="button" data-similar="' + esc(l.cat) + '">See similar listings</button>' : '<button class="btn small" type="button" data-ask="' + esc(l.ref) + '">Ask about this listing</button>') + '</div></article>';
-    }).join('');
-    box.querySelectorAll('[data-similar]').forEach(function(b){ b.addEventListener('click', function(){
-      document.getElementById('mType').value = b.getAttribute('data-similar'); renderMarket(); document.getElementById('mCount').scrollIntoView({behavior:'smooth', block:'center'});
-    }); });
-    box.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){
-      document.getElementById('askRef').textContent = b.getAttribute('data-ask'); document.getElementById('akRef').value = b.getAttribute('data-ask');
-      document.getElementById('askModal').classList.add('open'); document.getElementById('akName').focus();
-    }); });
+    var home = document.getElementById('mHome'), cv = document.getElementById('mCatView'); if (!home) { return; }
+    document.querySelectorAll('.mcur [data-cur]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-cur') === CUR ? 'true' : 'false'); });
+    var q = document.getElementById('mSearch').value.trim().toLowerCase();
+    var items = allItems().filter(visible);
+    if (!view.cat && !q) {
+      home.hidden = false; cv.hidden = true;
+      var counts = {}; items.forEach(function(l){ var id = catOf(l).id; if (st(l.ref).status !== 'sold') { counts[id] = (counts[id] || 0) + 1; } });
+      document.getElementById('mCats').innerHTML = CATS.map(function(c){ return '<a href="/market" class="mcat" data-cat="' + c.id + '">' + c.icon + '<span>' + esc(c.name) + '</span>' + (counts[c.id] ? '<small>' + counts[c.id] + '</small>' : '') + '</a>'; }).join('');
+      var rows = CATS.map(function(c){
+        var list = items.filter(function(l){ return catOf(l).id === c.id; }).sort(newestFirst);
+        if (!list.length) { return ''; }
+        return '<section class="mrow"><div class="mrowhead"><h3>' + esc(c.name) + '</h3><a href="/market" class="textlink" data-cat="' + c.id + '"><span>See all</span> (' + list.length + ') &#8250;</a></div><div class="mgrid two">' + list.slice(0, 2).map(card).join('') + '</div></section>';
+      }).join('');
+      var rb = document.getElementById('mRows');
+      rb.innerHTML = rows || '<p class="empty">New items are being added. Choose a category above, or call +256 789 372 627 to ask for any item.</p>';
+      wireCards(home);
+      return;
+    }
+    home.hidden = true; cv.hidden = false;
+    var c = CAT[view.cat], list = items.filter(function(l){
+      return (!c || catOf(l).id === c.id) && (!view.sub || subOf(l) === view.sub) &&
+        (!q || [l.name, l.desc, l.cat, subOf(l), catOf(l).name, l.district, l.area].join(' ').toLowerCase().indexOf(q) !== -1);
+    }).sort(newestFirst);
+    document.getElementById('mCatTitle').textContent = c ? c.name : 'Search results';
+    document.getElementById('mChips').innerHTML = c ? ['', ].concat(c.subs).map(function(s){ return '<button type="button" class="mchip" data-sub="' + esc(s) + '" aria-pressed="' + (s === view.sub ? 'true' : 'false') + '">' + esc(s || 'All') + '</button>'; }).join('') : '';
+    document.querySelectorAll('#mChips [data-sub]').forEach(function(b){ b.addEventListener('click', function(){ goCat(view.cat, b.getAttribute('data-sub')); }); });
+    var avail = list.filter(function(l){ return st(l.ref).status !== 'sold'; }).length;
+    document.getElementById('mCount').innerHTML = '<span>' + avail + '</span> ' + (avail === 1 ? '<span>item</span>' : '<span>items</span>');
+    var box = document.getElementById('listings');
+    box.innerHTML = list.length ? list.map(card).join('') : '<p class="empty">Nothing here yet. Call or WhatsApp +256 789 372 627 and tell us what you need: we can source it for you.</p>';
+    wireCards(box);
   }
+
+  // Item page (opens over the market)
+  var im = document.getElementById('itemModal');
+  function closeItem(){ im.classList.remove('open'); document.documentElement.style.overflow = ''; }
+  function openItem(ref){
+    var l = byRef(ref); if (!l) { return; }
+    var c = catOf(l), s = st(ref), sold = s.status === 'sold', u = ugxOf(l), ph = (l.photos || []).filter(Boolean);
+    document.getElementById('imPics').innerHTML = ph.length ? ph.map(function(p, i){ return '<img src="' + esc(small(p, 900)) + '" alt="' + esc(l.name) + (i ? ', photo ' + (i + 1) : '') + '" loading="lazy" decoding="async">'; }).join('') : '<div class="imicon">' + c.icon + '</div>';
+    document.getElementById('imPrice').innerHTML = esc(money(u, CUR)) + (u ? ' <small>' + esc(money(u, other(CUR))) + '</small>' : '');
+    document.getElementById('imTitle').textContent = l.name;
+    document.getElementById('imMeta').textContent = [c.name, subOf(l), l.cond, l.unit ? 'Sold per ' + l.unit.toLowerCase() : '', l.details, (l.area ? l.area + ', ' : '') + (l.district ? l.district + ' District' : '')].filter(function(x){ return x && String(x).trim() && x !== ', '; }).join(' · ');
+    document.getElementById('imDesc').textContent = l.desc || '';
+    document.getElementById('imRef').innerHTML = '<span>Ref</span> ' + esc(l.ref) + (l.example ? ' &middot; <span>Example only</span>' : '');
+    document.getElementById('imAct').innerHTML = sold ? '<p class="alert warn">This item has been sold.</p>' : (c.type === 'shop' ? '<button class="btn red" type="button" data-order="' + esc(ref) + '">Order this item</button>' : '<button class="btn" type="button" data-ask="' + esc(ref) + '">Ask about this listing</button>');
+    wireCards(document.getElementById('imAct'));
+    im.classList.add('open'); document.documentElement.style.overflow = 'hidden'; im.scrollTop = 0;
+  }
+  document.getElementById('imClose').addEventListener('click', closeItem);
+  im.addEventListener('click', function(e){ if (e.target === im) { closeItem(); } });
+
+  // Order form (goes to the office like every other form, with a PDF copy)
+  var om = document.getElementById('orderModal'), cur = null;
+  function orderTotals(){
+    if (!cur) { return; }
+    var q = Math.max(1, parseInt(document.getElementById('orQty').value, 10) || 1), u = ugxOf(cur), pay = document.getElementById('orCur').value;
+    var t = u * q;
+    document.getElementById('orShow').innerHTML = u ? '<span>Total:</span> <b>' + esc(money(t, pay)) + '</b> <span class="hint">(' + esc(money(t, other(pay))) + ')</span><br><span class="hint">Delivery cost is confirmed with you before you pay.</span>' : '<span class="hint">We will call you with the price.</span>';
+    document.getElementById('orTotal').value = u ? money(t, 'UGX') + ' (about ' + money(t, 'USD') + ' at 1 USD = UGX ' + Math.round(FX.usd) + ')' : 'Price on request';
+  }
+  function openOrder(ref){
+    var l = byRef(ref); if (!l) { return; }
+    closeItem(); cur = l;
+    document.getElementById('orItem').textContent = l.name;
+    document.getElementById('orUnit').textContent = money(ugxOf(l), CUR) + (l.unit ? ' / ' + l.unit.toLowerCase() : '') + ' · Ref ' + l.ref;
+    document.getElementById('orRef').value = l.ref; document.getElementById('orName2').value = l.name; document.getElementById('orPrice').value = ugxOf(l) || '';
+    document.getElementById('orCur').value = CUR; document.getElementById('orQty').value = 1; orWhere(); orderTotals();
+    om.classList.add('open'); document.getElementById('orQty').focus();
+  }
+  function orWhere(){ var c = /collect/i.test(document.getElementById('orWhere').value); document.getElementById('orTownF').hidden = c; document.getElementById('orSpotF').hidden = c; document.getElementById('orSpot').required = !c; }
+  document.getElementById('orWhere').addEventListener('change', orWhere); orWhere();
+  ['orQty','orCur'].forEach(function(id){ document.getElementById(id).addEventListener('input', orderTotals); document.getElementById(id).addEventListener('change', orderTotals); });
+  document.getElementById('orClose').addEventListener('click', function(){ om.classList.remove('open'); });
+  document.getElementById('orderForm').addEventListener('submit', function(){ orderTotals(); if (cur && document.getElementById('orName').value.trim() && document.getElementById('orPhone').value.trim() && (!document.getElementById('orSpot').required || document.getElementById('orSpot').value.trim())) { act(cur.ref, 'enquiry', 'website'); om.classList.remove('open'); } }, true);
+  function openAsk(ref){
+    closeItem();
+    document.getElementById('askRef').textContent = ref; document.getElementById('akRef').value = ref;
+    document.getElementById('askModal').classList.add('open'); document.getElementById('akName').focus();
+  }
+
   function jumpToItem(){
-    var m = (location.search + ' ' + location.hash).match(/TH[MC]-[0-9]+/i); if (!m) { return; }
-    var el = document.getElementById('item-' + m[0].toUpperCase()); if (!el || !document.getElementById('view-market').classList.contains('active')) { return; }
-    setTimeout(function(){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 2600); }, 300);
+    var m = (location.search + ' ' + location.hash).match(/TH[MCS]-[A-Z0-9]+/i); if (!m) { return; }
+    var l = byRef(m[0].toUpperCase()); if (!l || !document.getElementById('view-market').classList.contains('active')) { return; }
+    setTimeout(function(){ openItem(l.ref); }, 300);
   }
-  window.addEventListener('hashchange', function(){ setTimeout(jumpToItem, 60); }); setTimeout(jumpToItem, 400);
-  document.getElementById('mType').addEventListener('change', renderMarket);
-  document.getElementById('mSearch').addEventListener('input', renderMarket);
+  window.addEventListener('hashchange', function(){ setTimeout(jumpToItem, 60); });
+  document.querySelectorAll('.mcur [data-cur]').forEach(function(b){ b.addEventListener('click', function(){ CUR = b.getAttribute('data-cur'); try { localStorage.setItem('thehasaCur', CUR); } catch (e) {} renderMarket(); }); });
+  var sTimer; document.getElementById('mSearch').addEventListener('input', function(){ clearTimeout(sTimer); sTimer = setTimeout(renderMarket, 200); });
+  document.getElementById('mBack').addEventListener('click', function(){ document.getElementById('mSearch').value = ''; goCat('', ''); });
   document.getElementById('askClose').addEventListener('click', function(){ document.getElementById('askModal').classList.remove('open'); });
   document.getElementById('askForm').addEventListener('submit', function(){
     if (!document.getElementById('akName').value.trim() || !document.getElementById('akPhone').value.trim()) { return; }
     act(document.getElementById('askRef').textContent, 'enquiry', 'website');
     document.getElementById('askModal').classList.remove('open');
   }, true);
-  renderMarket();
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { closeItem(); om.classList.remove('open'); } });
+  readUrl(); showRate(); renderMarket();
+
+  // ---------- Add an item (sales agents) ----------
+  (function(){
+    var f = document.getElementById('addForm'); if (!f) { return; }
+    var cat = document.getElementById('adCat'), sub = document.getElementById('adSub');
+    cat.innerHTML = '<option value="">Choose a category</option>' + CATS.filter(function(c){ return c.type === 'shop'; }).map(function(c){ return '<option value="' + c.id + '">' + esc(c.name) + '</option>'; }).join('');
+    function subs(){ var c = CAT[cat.value]; sub.innerHTML = c ? c.subs.map(function(s){ return '<option>' + esc(s) + '</option>'; }).join('') : '<option value="">Choose a category first</option>'; }
+    cat.addEventListener('change', subs); subs();
+    var price = document.getElementById('adPrice');
+    price.addEventListener('input', function(){ var n = Number(price.value.replace(/[^0-9]/g, '')); document.getElementById('adUsd').textContent = n ? 'About ' + money(n, 'USD') + ' at today\'s rate.' : ''; });
+    var pics = [];
+    document.getElementById('adPhotos').addEventListener('change', function(e){
+      pics = []; var th = document.getElementById('adThumbs'); th.innerHTML = '';
+      Array.prototype.slice.call(e.target.files, 0, 4).forEach(function(file){
+        var rd = new FileReader();
+        rd.onload = function(){ var img = new Image(); img.onload = function(){
+          var w = Math.min(900, img.width), h = Math.round(img.height * w / img.width);
+          var c = document.createElement('canvas'); c.width = w; c.height = h; c.getContext('2d').drawImage(img, 0, 0, w, h);
+          var url = c.toDataURL('image/jpeg', 0.72); pics.push(url.split(',')[1]);
+          var t = document.createElement('img'); t.src = url; t.alt = 'Photo ' + pics.length; th.appendChild(t);
+        }; img.src = rd.result; };
+        rd.readAsDataURL(file);
+      });
+    });
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var err = document.getElementById('adErr'), btn = document.getElementById('adBtn'); err.innerHTML = '';
+      var need = ['adAgent','adCode','adCat','adName','adPrice'];
+      for (var i = 0; i < need.length; i++) { var el = document.getElementById(need[i]); if (!el.value.trim()) { el.focus(); err.innerHTML = '<div class="alert warn">Fill in your name, agent code, category, item name and price.</div>'; return; } }
+      if (!pics.length) { err.innerHTML = '<div class="alert warn">Add at least one photo of the item.</div>'; return; }
+      if (!document.getElementById('adReal').checked) { err.innerHTML = '<div class="alert warn">Tick the box to confirm the photos and price are real.</div>'; return; }
+      var body = {action:'shopadd', agent: document.getElementById('adAgent').value.trim(), code: document.getElementById('adCode').value.trim(),
+        cat: cat.value, sub: sub.value, name: document.getElementById('adName').value.trim(), desc: document.getElementById('adDesc').value.trim(),
+        priceUGX: Number(price.value.replace(/[^0-9]/g, '')) || 0, cond: document.getElementById('adCond').value, qty: document.getElementById('adQty').value.trim(),
+        unit: document.getElementById('adUnit').value, photos: pics};
+      btn.disabled = true; btn.textContent = 'Posting...';
+      fetch(MARKET_ADMIN_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(body)})
+        .then(function(r){ return r.json(); }).then(function(j){
+          btn.disabled = false; btn.textContent = 'Send for approval';
+          if (j && j.ok) {
+            var d = document.getElementById('adDone');
+            d.innerHTML = '<h3 style="margin-top:0">Sent for approval: ' + esc(body.name) + '</h3><p>Reference <b>' + esc(j.ref) + '</b>. A THEHASA manager will check it. Once approved, it appears in the market under ' + esc(CAT[body.cat].name) + ', ' + esc(body.sub) + '.</p><div class="mgbtns"><button class="btn" type="button" id="adAnother">Add another item</button><a class="btn alt" href="/market">Open the market</a></div>';
+            d.hidden = false; f.hidden = true;
+            document.getElementById('adAnother').addEventListener('click', function(){ var keep = [document.getElementById('adAgent').value, document.getElementById('adCode').value]; f.reset(); subs(); pics = []; document.getElementById('adThumbs').innerHTML = ''; document.getElementById('adAgent').value = keep[0]; document.getElementById('adCode').value = keep[1]; d.hidden = true; f.hidden = false; });
+          } else {
+            err.innerHTML = '<div class="alert warn">' + (j && j.error === 'CODE' ? 'That agent code is not correct, or it has been switched off. Check it with THEHASA.' : j && j.error === 'LOCKED' ? 'Too many wrong codes. Wait 15 minutes, then try again.' : 'That did not work: ' + esc((j && j.error) || 'unknown error') + '.') + '</div>';
+          }
+        }).catch(function(){ btn.disabled = false; btn.textContent = 'Send for approval'; err.innerHTML = '<div class="alert warn">No connection. Check the internet and try again. Nothing was lost: your details are still here.</div>'; });
+    });
+  })();
+
+  function save(){}
 
   // Photo previews, resized in the browser so uploads stay small
   var GRP = {'Land':'property','Houses and buildings':'property','Vehicles':'vehicle','Motorcycles':'vehicle','Machinery and equipment':'machine','Farm produce':'produce'};
@@ -2769,7 +3109,36 @@ r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTo
   var ADMIN = window.THEHASA_MARKET_ADMIN || '';
   var box = document.getElementById('mgBox'), pin = document.getElementById('mgPin'), list = document.getElementById('mgList');
   if (!ADMIN) { pin.outerHTML = '<div class="panel" id="mgPin" style="max-width:640px"><h3 style="margin-top:0">Staff sign-in is not switched on yet</h3><p>The Market Manager opens once it is linked to the company Google account. Until then, update listings in the file market.json in the website folder on GitHub: add a listing, set status to sold with the date, or delete it.</p></div>'; pin = document.getElementById('mgPin'); }
-  function open(){ pin.hidden = true; box.hidden = false; render(); }
+  function open(){ pin.hidden = true; box.hidden = false; render(); loadWaiting(); }
+  function loadWaiting(){
+    var w = document.getElementById('mgWaitList'), url = window.THEHASA_MARKET_ADMIN, pn = ''; try { pn = sessionStorage.getItem('thehasaPin') || ''; } catch (e) {}
+    if (!url) { w.innerHTML = '<p class="hint">Not switched on.</p>'; return; }
+    fetch(url + '?action=waiting&pin=' + encodeURIComponent(pn)).then(function(r){ return r.json(); }).then(function(j){
+      var items = (j && j.items) || [];
+      if (!j || !j.ok) { w.innerHTML = '<p class="hint">Your sign-in has expired. Press Lock, open again with your PIN.</p>'; return; }
+      if (!items.length) { w.innerHTML = '<p class="hint">Nothing waiting. All agent posts have been checked.</p>'; return; }
+      w.innerHTML = items.map(function(l){
+        var pic = l.photos && l.photos[0] ? '<img src="' + esc(String(l.photos[0]).replace(/sz=w\d+/, 'sz=w300')) + '" alt="">' : '';
+        return '<article class="mgcard" data-wref="' + esc(l.ref) + '"><div class="mgpic">' + pic + '</div><div class="mgbody">' +
+          '<h3>' + esc(l.name) + '</h3><p class="hint" style="margin:0"><b>UGX ' + Number(l.priceUGX || 0).toLocaleString('en-US') + '</b> &middot; ' + esc(l.cat) + ' &middot; ' + esc(l.sub) + ' &middot; ' + esc(l.cond) + '</p>' +
+          '<p class="hint" style="margin:0">' + esc(l.desc) + '</p><p class="hint" style="margin:0"><span>Ref</span> ' + esc(l.ref) + ' &middot; <span>Posted by</span> ' + esc(l.agent) + ' &middot; ' + (l.photos || []).length + ' <span>photos</span></p>' +
+          '<div class="mgbtns"><button class="btn" type="button" data-w="approve">Approve</button><button class="btn alt" type="button" data-w="discard">Discard</button></div><p class="hint" data-wmsg style="margin:4px 0 0"></p></div></article>';
+      }).join('');
+      w.querySelectorAll('[data-w]').forEach(function(b){
+        var armed = false, label = b.textContent;
+        b.addEventListener('click', function(){
+          var card = b.closest('[data-wref]'), ref = card.getAttribute('data-wref'), a = b.getAttribute('data-w'), msg = card.querySelector('[data-wmsg]');
+          if (a === 'discard' && !armed) { armed = true; b.textContent = 'Tap again to discard'; setTimeout(function(){ armed = false; b.textContent = label; }, 4000); return; }
+          card.querySelectorAll('[data-w]').forEach(function(x){ x.disabled = true; }); msg.textContent = 'Working...';
+          fetch(url, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({action: a === 'approve' ? 'shopapprove' : 'shopdiscard', ref: ref, pin: pn})})
+            .then(function(r){ return r.json(); }).then(function(k){
+              if (k && k.ok) { msg.innerHTML = a === 'approve' ? '<b>Approved.</b> It is in the Online Market now.' : '<b>Discarded.</b>'; card.querySelectorAll('[data-w]').forEach(function(x){ x.remove(); }); }
+              else { msg.textContent = (k && k.error === 'PIN') ? 'Your sign-in has expired. Press Lock and open again.' : 'That did not work. Try again.'; card.querySelectorAll('[data-w]').forEach(function(x){ x.disabled = false; }); }
+            }).catch(function(){ msg.textContent = 'No connection. Try again.'; card.querySelectorAll('[data-w]').forEach(function(x){ x.disabled = false; }); });
+        });
+      });
+    }).catch(function(){ w.innerHTML = '<p class="hint">No connection. Check the internet and reopen this page.</p>'; });
+  }
   try { if (ADMIN && sessionStorage.getItem('thehasaStaff') === '1') { open(); } } catch (e) {}
   pin.addEventListener('submit', function(e){
     e.preventDefault();
@@ -2978,7 +3347,7 @@ r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTo
   var P = {
     mobility:['Mobility / Transportation','home'], request:['Request a car','mobility'], hire:['Car hire','mobility'], airport:['Airport transfers','mobility'], call:['Call THEHASA Mobility','mobility'],
     trade:['Trade and Supply','home'], agribusiness:['Agribusiness','home'], realestate:['Real Estate and Construction','home'], build:['Build with us','realestate'],
-    skills:['TVET Services','home'], market:['THEHASA Market','home'], sell:['Sell with us','market'], work:['Our Work','home'], about:['About us','home'],
+    skills:['TVET Services','home'], market:['THEHASA Online Market','home'], additem:['Add an item','market'], sell:['Sell with us','market'], work:['Our Work','home'], about:['About us','home'],
     invest:['Invest with us','about'], team:['Directors and Team','home'], contact:['Contact','home'], privacy:['Privacy and Terms','home'],
     manage:['Market Manager','market']
   };

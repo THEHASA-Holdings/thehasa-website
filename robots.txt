@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /manage
+Disallow: /additem
 Sitemap: https://thehasaholdings.com/sitemap.xml
