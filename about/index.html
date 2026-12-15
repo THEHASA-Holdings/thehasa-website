@@ -988,6 +988,39 @@ header.site.nx,header.site.nx .hbar{background:#fff !important;-webkit-backdrop-
 .hxcaps .hxsub.on{opacity:1;transform:none;visibility:visible}
 .hxk{display:block;font:800 .78rem var(--body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#FFB3B6;margin-bottom:6px}
 
+/* ===== Group headings: labels in the phone drawer, drop-down buttons on computers ===== */
+header.site.nx .nlab{display:block;width:auto;text-align:left;background:none;border:0;padding:0;cursor:default;pointer-events:none}
+header.site.nx .nlab::after{content:none}
+header.site.nx .nmenu{display:block}
+
+@media (min-width:1080px){
+  header.site.nx .hbar{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:8px;padding-bottom:8px}
+  header.site.nx .hlogo{flex:0 0 auto}
+  header.site.nx .hlogo img{height:64px}
+  header.site.nx .hslogan,header.site.nx .hside{display:none}
+  header.site.nx .menu-toggle{display:none !important}
+  header.site.nx nav#mainNav{position:static !important;transform:none;visibility:visible;width:auto;height:auto;max-height:none;flex-direction:row;align-items:center;gap:2px;padding:0;overflow:visible;background:none;box-shadow:none !important;z-index:auto}
+  header.site.nx .navtop,header.site.nx .navcall{display:none}
+  header.site.nx nav#mainNav a.navhome{margin:0;padding:10px 16px;border-radius:999px;font-size:1rem;font-weight:700;color:#1B2A38}
+  header.site.nx .ngroup{position:relative;border:0;margin:0;padding:0}
+  header.site.nx .nlab{display:inline-flex;align-items:center;gap:7px;width:auto;margin:0;padding:10px 16px;border-radius:999px;pointer-events:auto;cursor:pointer;font:700 1rem var(--body);letter-spacing:0;text-transform:none;color:#1B2A38;white-space:nowrap}
+  header.site.nx .nlab::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  header.site.nx .nlab:hover,header.site.nx .ngroup:hover .nlab,header.site.nx .ngroup.open .nlab,header.site.nx nav#mainNav a.navhome:hover{background:#E8F2FA;color:#0A4F80}
+  header.site.nx .ngroup:has(a[aria-current="page"]:not([href="/academy/"])) .nlab{color:#0A4F80;background:linear-gradient(135deg,rgba(15,117,188,.12),rgba(237,28,36,.08))}
+  header.site.nx .nmenu{position:absolute;top:calc(100% + 10px);left:50%;min-width:330px;background:#fff;border:1px solid #E3ECF4;border-radius:18px;padding:10px;box-shadow:0 24px 50px -20px rgba(10,40,70,.35);opacity:0;visibility:hidden;transform:translate(-50%,6px);transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:70}
+  header.site.nx .nmenu::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+  header.site.nx .ngroup:last-of-type .nmenu{left:auto;right:0;transform:translate(0,6px)}
+  header.site.nx .ngroup:hover .nmenu,header.site.nx .ngroup:focus-within .nmenu,header.site.nx .ngroup.open .nmenu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  header.site.nx .ngroup:last-of-type:hover .nmenu,header.site.nx .ngroup:last-of-type:focus-within .nmenu,header.site.nx .ngroup:last-of-type.open .nmenu{transform:none}
+  header.site.nx .ngroup.shut .nmenu{opacity:0 !important;visibility:hidden !important}
+  header.site.nx .ngroup:hover .nlab::after,header.site.nx .ngroup.open .nlab::after{transform:rotate(225deg) translateY(-1px)}
+}
+@media (min-width:1080px) and (max-width:1240px){header.site.nx .nlab,header.site.nx nav#mainNav a.navhome{padding:9px 11px;font-size:.95rem}}
+@media (min-width:1080px){
+  header.site.nx .hbar{max-width:none;width:100%;padding-left:32px;padding-right:32px;box-sizing:border-box}
+  header.site.nx .topbar .in{max-width:none;padding-left:32px;padding-right:32px}
+}
+
 </style>
 </head>
 <body>
@@ -1015,33 +1048,33 @@ header.site.nx,header.site.nx .hbar{background:#fff !important;-webkit-backdrop-
     <nav class="main" id="mainNav" aria-label="Main">
       <div class="navtop"><img src="img/logo-full.png" alt="" width="120" height="72"><button type="button" class="navclose" id="navClose" aria-label="Close menu">&#215;</button></div>
       <a class="navhome" href="/">Home</a>
-      <div class="ngroup"><p class="nlab">Our businesses</p>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Our businesses</button><div class="nmenu">
         <a href="/mobility"><b>Mobility / Transportation</b><small>Vehicle import, car hire, airport transfers</small></a>
         <a href="/trade"><b>Trade and Supply</b><small>Materials, stationery, food and equipment</small></a>
         <a href="/agribusiness"><b>Agribusiness</b><small>Farmer groups, produce and buyers</small></a>
         <a href="/realestate"><b>Real Estate and Construction</b><small>Buy, sell and build</small></a>
-      </div>
-      <div class="ngroup"><p class="nlab">Skills and training</p>
+      </div></div>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Skills and training</button><div class="nmenu">
         <a href="/tvet"><b>Skills Development (TVET)</b><small>Master artisan for youth vocational training</small></a>
         <a href="/academy/"><b>D-MAM Academy</b><small>For artisans who train young people in their businesses</small></a>
-      </div>
-      <div class="ngroup"><p class="nlab">Book a service</p>
+      </div></div>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Book a service</button><div class="nmenu">
         <a href="/hire"><b>Hire a car</b><small>A vehicle with a driver</small></a>
         <a href="/request" data-buy="1"><b>Buy a car</b><small>Import from Japan or China</small></a>
         <a href="/airport"><b>Airport transfers</b><small>Pickup and drop-off</small></a>
         <a href="/build"><b>Build with us</b><small>Construction contracting</small></a>
-      </div>
-      <div class="ngroup"><p class="nlab">Online Market</p>
+      </div></div>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Online Market</button><div class="nmenu">
         <a href="/market"><b>Shop the Online Market</b><small>Land, houses, cars and produce</small></a>
         <a href="/sell"><b>Sell with us</b><small>We check it, then list it</small></a>
-      </div>
-      <div class="ngroup"><p class="nlab">Company</p>
+      </div></div>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Company</button><div class="nmenu">
         <a href="/about"><b>About us</b><small>Who we are and how we started</small></a>
         <a href="/work"><b>Our Work</b><small>What we have delivered</small></a>
         <a href="/team"><b>Directors and Team</b><small>The people behind THEHASA</small></a>
         <a href="/invest"><b>Invest with us</b><small>For investors and partners</small></a>
         <a href="/contact"><b>Contact</b><small>Offices, phone and email</small></a>
-      </div>
+      </div></div>
       <p class="navcall"><a href="tel:+256773008586"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>+256 773 008 586</span></a></p>
     </nav>
   </div>
@@ -3730,6 +3763,20 @@ r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTo
   var h = document.querySelector('header.site.nx'); if (!h) return; var on = false;
   function chk(){ var s = window.scrollY > 80; if (s !== on) { on = s; h.classList.toggle('slim', s); } }
   window.addEventListener('scroll', chk, {passive:true}); chk();
+})();
+(function(){
+  // Computer menu: groups open on hover, or on click for touch screens; they close after a choice.
+  var groups = document.querySelectorAll('header.site.nx .ngroup'); if (!groups.length) return;
+  var wide = window.matchMedia('(min-width:1080px)');
+  function closeAll(except){ groups.forEach(function(g){ if (g !== except) { g.classList.remove('open'); var b = g.querySelector('.nlab'); if (b) b.setAttribute('aria-expanded','false'); } }); }
+  groups.forEach(function(g){
+    var b = g.querySelector('.nlab');
+    if (b) b.addEventListener('click', function(e){ if (!wide.matches) return; e.stopPropagation(); var o = !g.classList.contains('open'); closeAll(g); g.classList.toggle('open', o); g.classList.remove('shut'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+    g.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ if (!wide.matches) return; closeAll(); g.classList.add('shut'); if (document.activeElement) document.activeElement.blur(); }); });
+    g.addEventListener('mouseleave', function(){ g.classList.remove('shut'); });
+  });
+  document.addEventListener('click', function(e){ if (!e.target.closest('header.site.nx .ngroup')) closeAll(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeAll(); });
 })();
 
 </script>
