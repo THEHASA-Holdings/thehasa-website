@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="D-MAM Academy">
   <defs>
-    <linearGradient id="dg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0F75BC"/><stop offset=".55" stop-color="#0F75BC"/><stop offset="1" stop-color="#ED1C24"/>
-    </linearGradient>
+    <linearGradient id="dmbg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F75BC"/><stop offset="1" stop-color="#0A3F68"/></linearGradient>
+    <linearGradient id="dmpg" x1="33" y1="30" x2="50" y2="50" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFD6D8"/></linearGradient>
   </defs>
-  <path d="M10 27 L32 12 L54 27" fill="none" stroke="url(#dg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 33 Q22 29 31 34 V54 Q22 49 12 52 Z" fill="#0F75BC"/>
-  <path d="M33 34 Q42 29 52 33 V52 Q42 49 33 54 Z" fill="url(#dg)"/>
-  <circle cx="32" cy="24.5" r="4" fill="#ED1C24"/>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#dmbg)"/>
+  <path d="M13.5 29.5 L32 16 L50.5 29.5" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.5 35 Q23 31.5 30.6 36.4 V51 Q23 46.8 14.5 49.6 Z" fill="#FFFFFF"/>
+  <path d="M33.4 36.4 Q41 31.5 49.5 35 V49.6 Q41 46.8 33.4 51 Z" fill="url(#dmpg)"/>
+  <circle cx="32" cy="27.4" r="4.1" fill="#ED1C24" stroke="#FFFFFF" stroke-width="1.6"/>
 </svg>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0F75BC">
+<meta name="theme-color" content="#0A4F80">
 <title>Digital Master Artisan Model Academy | THEHASA Holdings Company Limited</title>
 <meta name="description" content="The Digital Master Artisan Model Academy prepares experienced artisans to train young people in their own businesses, with THEHASA Holdings Company Limited coordinating quality and assessment.">
 <link rel="icon" type="image/svg+xml" href="img/dmam-mark.svg">
@@ -272,26 +272,52 @@ nav.main .ddmenu a{display:block;white-space:normal;border-radius:10px;padding:9
 }
 .tohold{border-bottom:1px solid var(--line);font-size:13px;position:relative;z-index:21;background:#fff}.tohold .in{max-width:1360px;margin:0 auto;padding:6px 20px;display:flex}.tohold a{text-decoration:none;color:#C8151C;padding:4px 12px;border-radius:999px;background:linear-gradient(135deg,rgba(15,117,188,.10),rgba(237,28,36,.10));white-space:nowrap}.tohold a b{color:#0F75BC}
 </style>
+<style id="axcss">
+/* ===== D-MAM Academy refresh ===== */
+.tohold.nx{background:#0A4F80;border:0}
+.tohold.nx a{background:none;color:#fff;padding:2px 0}
+.tohold.nx a b{color:#fff;font-weight:700}
+.tohold.nx a:hover b{text-decoration:underline}
+
+header.site .brand.nx{gap:12px}
+header.site .brand.nx::before{display:none}
+.brand.nx .bmark{width:56px;height:56px;flex:none;border-radius:16px;box-shadow:0 10px 22px -12px rgba(10,63,104,.7)}
+.brand.nx .bword b{display:block;font-weight:800;font-size:1.55rem;line-height:1.05;color:#0A4F80;letter-spacing:-.01em;white-space:nowrap}
+.brand.nx .bword b span{color:#ED1C24;font-weight:700}
+.brand.nx .bword small{display:block;margin-top:4px;font-size:.78rem;font-weight:600;color:#5B6B7A;letter-spacing:.01em;white-space:nowrap}
+@media (max-width:560px){.brand.nx .bmark{width:44px;height:44px;border-radius:13px}.brand.nx .bword b{font-size:1.15rem}.brand.nx .bword small{font-size:.66rem}}
+
+#v-home{padding-top:0 !important}
+.ax{position:relative;min-height:min(78vh,700px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0A4F80;color:#fff;isolation:isolate;margin-bottom:56px}
+.axbg{position:absolute;inset:0;z-index:-2}
+.axbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.axbg img.on{opacity:1;animation:axzoom 9s ease-out both}
+@keyframes axzoom{from{transform:scale(1.04)}to{transform:scale(1.11)}}
+.ax::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,30,50,.35) 0%,rgba(6,30,50,.55) 55%,rgba(6,30,50,.75) 100%)}
+.axin{max-width:980px;padding:72px 24px;text-align:center}
+.axkick{margin:0 0 14px;font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#FFB3B6}
+.axh{font-weight:800;font-size:clamp(2.2rem,5.6vw,4.4rem);line-height:1.06;margin:0 0 28px;color:#fff;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.axh span{display:block;color:#fff}
+.axcaps{display:grid;max-width:760px;margin:0 auto 32px}
+.axsub{grid-area:1/1;position:relative;margin:0;padding:4px 0 4px 26px;text-align:left;font-style:italic;font-weight:500;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.55;color:#fff;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .9s ease,transform .9s ease}
+.axsub::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:3px;background:#ED1C24}
+.axsub.on{opacity:1;visibility:visible;transform:none}
+.axbtn{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.axbtn .btn{border-radius:999px;padding:14px 26px}
+.btn.axghost{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.85);color:#fff}
+.btn.axghost:hover{background:#fff;color:#0A4F80}
+@media (prefers-reduced-motion:reduce){.axbg img.on{animation:none}.axbg img,.axsub{transition:none}}
+
+.brand.nx .bword b span{font-weight:800}
+header.site nav a.tohasa{display:none !important}
+
+</style>
 </head>
 <body>
-<div class="tohold"><div class="in"><a href="https://thehasaholdings.com/"><span aria-hidden="true">&#8249;</span> <b>THEHASA Holdings Company Limited</b></a></div></div>
+<div class="tohold nx"><div class="in"><a href="https://thehasaholdings.com/"><span aria-hidden="true">&#8249;</span> <b>THEHASA Holdings Company Limited</b></a></div></div>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#home" aria-label="Digital Master Artisan Model Academy, home">
-      <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
-  <defs>
-    <linearGradient id="dg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0F75BC"/><stop offset=".55" stop-color="#0F75BC"/><stop offset="1" stop-color="#ED1C24"/>
-    </linearGradient>
-  </defs>
-  <path d="M10 27 L32 12 L54 27" fill="none" stroke="url(#dg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 33 Q22 29 31 34 V54 Q22 49 12 52 Z" fill="#0F75BC"/>
-  <path d="M33 34 Q42 29 52 33 V52 Q42 49 33 54 Z" fill="url(#dg)"/>
-  <circle cx="32" cy="24.5" r="4" fill="#ED1C24"/>
-</svg>
-</span>
-      <span class="bname stack"><b>D-MAM</b><small>DIGITAL MASTER ARTISAN MODEL</small><b class="acad">ACADEMY</b></span>
-    </a>
+    <a class="brand nx" href="#home" aria-label="D-MAM Academy, home"><img class="bmark" src="img/dmam-mark.svg" alt="" width="56" height="56"><span class="bword"><b>D-MAM <span>Academy</span></b><small>Digital Master Artisan Model, by THEHASA</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="main" id="nav" aria-label="Main">
       <a href="#home">Academy</a>
@@ -313,18 +339,16 @@ nav.main .ddmenu a{display:block;white-space:normal;border-radius:10px;padding:9
 <main>
 <!-- HOME -->
 <section class="view" id="v-home" data-view="home">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <p class="eyebrow">Digital Master Artisan Model Academy</p>
-        <h1>Your workshop is already a classroom. <span class="grad">We help you teach.</span></h1>
-        <p class="lead">The Academy prepares experienced artisans to train young people inside their own businesses: salons, tailoring shops, carpentry and welding workshops, garages and farms. You learn how to teach a trade step by step, learners earn as their skills grow, and THEHASA supports you with modules, supervision and the route to national assessment.</p>
-        <div class="ctas"><a class="btn red" href="#register">Register as an artisan</a><a class="btn alt" href="#why">Why the Academy</a></div>
-      </div>
-      <div class="pic"><img src="img/skills-artisans-1.webp" srcset="img/skills-artisans-1-s.webp 720w, img/skills-artisans-1.webp 1400w" sizes="(max-width:860px) 100vw, 540px" alt="A facilitator leading a preparation session for artisans" fetchpriority="high"><span class="tag">Artisans preparing to train learners under the Master Artisan Model.</span></div>
+  <div class="ax">
+    <div class="axbg" aria-hidden="true"><img class="on" src="img/skills-artisans-1-s.webp" srcset="img/skills-artisans-1-s.webp 720w, img/skills-artisans-1.webp 1400w" sizes="100vw" alt="" fetchpriority="high" decoding="async" style="object-position:center 45%"><img data-src="img/skills-tailor-class.webp" data-s="img/skills-tailor-class-s.webp" alt="" decoding="async" style="object-position:center 50%"><img data-src="img/skills-hair-1.webp" data-s="img/skills-hair-1-s.webp" alt="" decoding="async" style="object-position:center 35%"><img data-src="img/skills-carpentry-2.webp" data-s="img/skills-carpentry-2-s.webp" alt="" decoding="async" style="object-position:center 50%"></div>
+    <div class="axin">
+      <h1 class="axh">Your workshop is already a classroom. <span>We help you teach.</span></h1>
+      <div class="axcaps" aria-live="off"><p class="axsub on">The Academy prepares experienced artisans to train young people inside their own businesses, and THEHASA supports them with modules, supervision and the route to national assessment.</p><p class="axsub">A tailoring class, each learner at a sewing machine, learning the trade one step at a time.</p><p class="axsub">Hairdressing taught hands-on, technique by technique, by an artisan who practises the trade every day.</p><p class="axsub">Carpentry learned at the workbench, with the national modules as the guide and assessment as the goal.</p></div>
+      <div class="axbtn"><a class="btn red" href="#register">Register as an artisan</a><a class="btn axghost" href="#why">Why the Academy</a></div>
     </div>
-
-    <div class="section">
+  </div>
+  <div class="wrap">
+        <div class="section">
       <h2>What the Academy does</h2>
       <div class="grid3">
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg></div><h3>Registers and verifies artisans</h3><p>Experienced practitioners register online, show their business and their work, and THEHASA verifies them before they train anyone.</p></div>
@@ -847,5 +871,19 @@ var WA = '256789372627';
 })();
 </script>
 <script>document.querySelectorAll(".yr").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+<script>
+(function(){
+  // Academy hero: photo and caption change together every 6 seconds; photos load one at a time, small files on phones.
+  var box = document.querySelector('.axbg'); if (!box) return;
+  var ims = box.querySelectorAll('img'), caps = document.querySelectorAll('.axcaps .axsub'), n = 0;
+  var small = window.matchMedia('(max-width:760px)').matches || (navigator.connection && /2g|slow/.test(navigator.connection.effectiveType || ''));
+  function load(im, cb){ if (!im.dataset.src) { cb(); return; } im.onload = cb; im.onerror = cb; im.src = small ? im.dataset.s : im.dataset.src; im.removeAttribute('data-src'); }
+  function step(){ var m = (n + 1) % ims.length, b = ims[m]; load(b, function(){ ims[n].classList.remove('on'); void b.offsetWidth; b.classList.add('on'); if (caps[n]) caps[n].classList.remove('on'); if (caps[m]) caps[m].classList.add('on'); n = m; }); }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || ims.length < 2) return;
+  function run(){ setInterval(function(){ var v = document.getElementById('v-home'); if (!document.hidden && (!v || getComputedStyle(v).display !== 'none')) step(); }, 6000); }
+  if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
+})();
+
+</script>
 </body>
 </html>
