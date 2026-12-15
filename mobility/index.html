@@ -854,39 +854,196 @@ footer.site .social svg{width:16px;height:16px;flex:none}
 @media (min-width:701px) and (max-width:1150px){.dsay{font-size:clamp(1.9rem,3.6vw,2.6rem)}.dtext{width:46%}}
 .serve{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:22px 0 6px}.serve>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--tint)}.serve b{display:block;color:var(--brand-text);margin-bottom:4px}.serve span{color:var(--muted);font-size:.97rem}
 </style>
+<style id="nxcss">
+/* ===== Header: brand strip, centred logo, MENU drawer (all screen sizes) ===== */
+header.site.nx{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid #E3ECF4}
+header.site.nx .topbar{background:#0A4F80;border:0}
+header.site.nx .topbar .in{max-width:1200px;margin:0 auto;padding:7px 20px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+header.site.nx .tsoc{display:flex;align-items:center;gap:16px;margin-right:auto}
+header.site.nx .tsoc a{display:inline-flex;color:#fff;opacity:.92}
+header.site.nx .tsoc a:hover{opacity:1;color:#9fd3f5}
+header.site.nx .tsoc svg{width:18px;height:18px;fill:currentColor}
+header.site.nx .tlang{display:inline-flex;gap:6px}
+header.site.nx .topbar button{background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:3px 12px;font:600 12.5px var(--body);min-height:28px;cursor:pointer}
+header.site.nx .topbar button[aria-pressed="true"]{background:#fff;color:#0A4F80;border-color:#fff}
+@media (max-width:640px){header.site.nx .tsoc{margin:0 auto;gap:18px}header.site.nx .tlang{margin:0 auto}header.site.nx .topbar .ln{display:none}header.site.nx .topbar .ls{display:inline}}
+
+header.site.nx .hbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:0;padding-top:10px;padding-bottom:10px;gap:12px}
+header.site.nx .hlogo{grid-column:2;display:flex;flex-direction:column;align-items:center;background:none;padding:0;text-decoration:none}
+header.site.nx .hlogo img{height:78px;width:auto;display:block}
+header.site.nx .hslogan{font:600 12px var(--body);color:#5B6B7A;letter-spacing:.02em;margin-top:2px;white-space:nowrap}
+header.site.nx .menu-toggle{grid-column:3;justify-self:end;display:inline-flex !important;align-items:center;gap:10px;border:0;background:none;padding:10px 4px;margin:0;cursor:pointer;color:#C8151C;font:800 1.05rem var(--body);letter-spacing:.06em}
+header.site.nx .burger{display:inline-flex;flex-direction:column;gap:6px}
+header.site.nx .burger i{display:block;width:34px;height:3px;border-radius:3px;background:#0F75BC}
+header.site.nx .burger i:nth-child(2){width:26px;margin-left:auto}
+@media (max-width:640px){header.site.nx .hlogo img{height:58px}header.site.nx .hslogan{display:none}header.site.nx .mlabel{font-size:.9rem}header.site.nx .burger i{width:28px}header.site.nx .burger i:nth-child(2){width:20px}}
+
+/* Drawer */
+header.site.nx nav#mainNav{display:flex !important;position:fixed !important;top:0;right:0;bottom:0;left:auto !important;width:min(400px,90vw);max-height:none !important;height:100vh;height:100dvh;margin:0;padding:18px 22px 30px;flex-direction:column;align-items:stretch;gap:0;background:#fff;overflow-y:auto;border:0;z-index:60;transform:translateX(105%);transition:transform .3s ease,box-shadow .3s ease;visibility:hidden;box-shadow:none}
+header.site.nx nav#mainNav.open{transform:none;visibility:visible;box-shadow:0 0 0 100vmax rgba(10,30,50,.5)}
+header.site.nx .navtop{display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #E3ECF4;margin-bottom:8px}
+header.site.nx .navtop img{height:54px;width:auto}
+header.site.nx .navclose{border:0;background:#E8F2FA;color:#0A4F80;width:42px;height:42px;border-radius:50%;font-size:28px;line-height:1;cursor:pointer}
+header.site.nx nav#mainNav a{display:block;white-space:normal;padding:10px 12px;border-radius:12px;color:#1B2A38;text-decoration:none;font-size:1rem;width:auto;background:none}
+header.site.nx nav#mainNav a b{display:block;font-weight:700;color:#0A4F80;font-size:1rem}
+header.site.nx nav#mainNav a small{display:block;color:#5B6B7A;font-size:.85rem;font-weight:500;margin-top:1px}
+header.site.nx nav#mainNav a:hover{background:#E8F2FA}
+header.site.nx nav#mainNav a[aria-current="page"]{background:linear-gradient(135deg,rgba(15,117,188,.12),rgba(237,28,36,.08))}
+header.site.nx nav#mainNav a.navhome{font-weight:800;color:#0A4F80;font-size:1.05rem;margin-top:4px}
+header.site.nx .ngroup{padding:10px 0 6px;border-top:1px solid #EEF3F8;margin-top:6px}
+header.site.nx .nlab{margin:0 12px 4px;font:800 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#C8151C}
+header.site.nx .navcall{margin:14px 0 0;padding-top:14px;border-top:1px solid #EEF3F8}
+header.site.nx .navcall a{display:flex !important;align-items:center;gap:10px;font-weight:800;color:#0A4F80 !important}
+header.site.nx .navcall svg{width:20px;height:20px;fill:#C8151C}
+body.navlock{overflow:hidden}
+
+/* ===== Home ===== */
+#view-home{padding:0 !important}
+.hx{position:relative;min-height:min(82vh,760px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0A4F80;color:#fff;isolation:isolate}
+.hxbg{position:absolute;inset:0;z-index:-2}
+.hxbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.hxbg img.on{opacity:1;animation:hxzoom 9s ease-out both}
+@keyframes hxzoom{from{transform:scale(1.04)}to{transform:scale(1.11)}}
+.hx::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,30,50,.35) 0%,rgba(6,30,50,.55) 55%,rgba(6,30,50,.72) 100%)}
+.hxin{max-width:1000px;padding:80px 24px;text-align:center}
+.hxh{font:800 clamp(2.4rem,6.4vw,5rem)/1.04 var(--display);margin:0 0 30px;letter-spacing:-.01em;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hxh span{display:block;color:#fff}
+.hxsub{position:relative;max-width:780px;margin:0 auto 34px;padding:4px 0 4px 26px;text-align:left;font:italic 500 clamp(1.08rem,2.2vw,1.4rem)/1.55 var(--body);color:#fff}
+.hxsub::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:3px;background:#ED1C24}
+.hxbtn{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hxbtn .btn{border-radius:999px;padding:14px 26px}
+.btn.hxghost{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.85);color:#fff}
+.btn.hxghost:hover{background:#fff;color:#0A4F80}
+@media (prefers-reduced-motion:reduce){.hxbg img.on{animation:none}.hxbg img{transition:none}}
+
+.hgrey{background:#F1F4F7;padding:64px 0}
+.hcards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hcard{background:#fff;border-radius:22px;padding:32px 30px;box-shadow:0 10px 30px -22px rgba(10,79,128,.45)}
+.hcard h2{margin:0 0 12px;font:800 1.6rem var(--display);color:#0F75BC}
+.hcard p{margin:0;color:#2b3a46;font-size:1.05rem;line-height:1.6}
+.hvals{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:28px}
+.hvals span{background:#fff;border:1px solid #D5E2EE;border-radius:999px;padding:8px 16px;font-weight:600;color:#0A4F80;font-size:.95rem}
+.hvals .hvlab{background:none;border:0;color:#C8151C;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
+@media (max-width:900px){.hcards{grid-template-columns:1fr}.hgrey{padding:44px 0}}
+
+.hsec{padding:72px 0}
+.hhead{text-align:center;max-width:720px;margin:0 auto 36px}
+.hkick{margin:0 0 8px;font:800 .82rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:#C8151C}
+.hhead h2{margin:0 0 10px;font:800 clamp(1.9rem,4vw,2.8rem)/1.1 var(--display);color:#0A4F80}
+.hhead p{margin:0;color:#5B6B7A;font-size:1.1rem}
+.hbizgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hbiz{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;color:#1B2A38;box-shadow:0 14px 34px -24px rgba(10,79,128,.55);border:1px solid #E3ECF4;transition:transform .2s ease,box-shadow .2s ease}
+.hbiz:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(10,79,128,.6)}
+.hbpic{display:block;aspect-ratio:16/10;overflow:hidden;background:#E8F2FA}
+.hbpic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.hbiz:hover .hbpic img{transform:scale(1.05)}
+.hbtx{display:flex;flex-direction:column;gap:6px;padding:20px 22px 22px;flex:1}
+.hbtx b{font:800 1.2rem var(--display);color:#0A4F80}
+.hbtx>span{color:#5B6B7A;line-height:1.5}
+.hbtx em{margin-top:auto;padding-top:8px;font-style:normal;font-weight:700;color:#C8151C}
+.hmarket{background:linear-gradient(145deg,#0A4F80,#0F75BC);border:0;color:#fff;justify-content:flex-end;min-height:100%}
+.hmarket .hbtx{justify-content:flex-end;padding:30px 26px}
+.hmarket .hbtx b{color:#fff;font-size:1.8rem}
+.hmarket .hbtx>span{color:#E8F2FA}
+.hmarket .hbtx em{color:#fff;margin-top:14px}
+.hmarket .hmkick{font:800 .8rem var(--body)!important;letter-spacing:.14em;color:#9fd3f5!important}
+@media (max-width:980px){.hbizgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.hbizgrid{grid-template-columns:1fr}.hsec{padding:52px 0}}
+
+.hnums{background:#0A4F80;color:#fff;padding:44px 0}
+.hnums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.hnum b{display:block;font:800 clamp(2rem,4.4vw,3rem) var(--display);color:#fff}
+.hnum span{display:block;color:#CFE4F4;font-size:.98rem;margin-top:4px}
+@media (max-width:760px){.hnums .wrap{grid-template-columns:1fr 1fr;gap:28px 14px}}
+
+.hcontact{padding-top:0}
+.hcta{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(135deg,#0A4F80,#0F75BC);color:#fff;border-radius:24px;padding:36px 40px}
+.hcta h2{margin:0 0 6px;font:800 2rem var(--display);color:#fff}
+.hcta p{margin:0;color:#E8F2FA}
+.hctabtn{display:flex;gap:10px;flex-wrap:wrap}
+.hctabtn .btn{border-radius:999px}
+@media (max-width:620px){.hcta{padding:28px 22px}.hctabtn .btn{flex:1 1 100%;justify-content:center}}
+
+/* fixes after first preview */
+header.site.nx .hlogo::before{display:none}
+header.site.nx nav#mainNav a[href="/academy/"][aria-current]{background:none}
+header.site.nx nav#mainNav a[href="/academy/"][aria-current]:hover{background:#E8F2FA}
+@media (max-width:640px){
+  header.site.nx .topbar .in{justify-content:space-between;flex-wrap:nowrap;padding:7px 14px;gap:8px}
+  header.site.nx .tsoc{margin:0;gap:13px}
+  header.site.nx .tsoc svg{width:16px;height:16px}
+  header.site.nx .tlang{margin:0;gap:4px}
+  header.site.nx .topbar button{padding:2px 8px;min-height:26px}
+}
+header.site.nx .topbar,header.site.nx .hlogo img{transition:all .25s ease}
+header.site.nx.slim .topbar{display:none}
+header.site.nx.slim .hlogo img{height:50px}
+header.site.nx.slim .hslogan{display:none}
+header.site.nx.slim .hbar{padding-top:6px;padding-bottom:6px}
+@media (min-width:641px){header.site.nx .hlogo img{height:68px}}
+header.site.nx,header.site.nx .hbar{background:#fff !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+/* captions that follow the photos */
+.hxcaps{display:grid;max-width:780px;margin:0 auto 34px}
+.hxcaps .hxsub{grid-area:1/1;margin:0;opacity:0;transform:translateY(8px);transition:opacity .9s ease,transform .9s ease;visibility:hidden}
+.hxcaps .hxsub.on{opacity:1;transform:none;visibility:visible}
+.hxk{display:block;font:800 .78rem var(--body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#FFB3B6;margin-bottom:6px}
+
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F75BC"/><stop offset=".55" stop-color="#0F75BC"/><stop offset="1" stop-color="#ED1C24"/></linearGradient></defs></svg>
 
 
 
-<header class="site">
-  <div class="langbar" translate="no"><div class="in"><a class="toacad" href="/academy/"><b>D-MAM Academy</b> <span aria-hidden="true">&#8250;</span></a><span class="lbl">Language / Langue / Lugha</span><button type="button" data-lang="en" aria-pressed="true" lang="en"><span class="ln">English</span><span class="ls">EN</span></button><button type="button" data-lang="fr" aria-pressed="false" lang="fr"><span class="ln">Français</span><span class="ls">FR</span></button><button type="button" data-lang="sw" aria-pressed="false" lang="sw"><span class="ln">Kiswahili</span><span class="ls">SW</span></button></div></div>
+<header class="site nx">
+  <div class="langbar topbar" translate="no"><div class="in">
+    <span class="tsoc">
+      <a href="https://x.com/THEHASA_UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.17h1.7L7.4 4.74H5.58z"/></svg></a>
+      <a href="https://www.facebook.com/share/151ATw43Sjn/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="THEHASA Holdings on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.3 0-3.87 1.4-3.87 3.98v2.22H7.8v3h2.6V21z"/></svg></a>
+      <a href="https://www.youtube.com/@Thehasa-UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+      <a href="https://www.linkedin.com/company/thehasaholdings/" target="_blank" rel="noopener" aria-label="THEHASA Holdings on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+      <a href="https://wa.me/256789372627" target="_blank" rel="noopener" aria-label="WhatsApp THEHASA Holdings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+      <a href="mailto:thehasaholdings@gmail.com" aria-label="Email THEHASA Holdings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></svg></a>
+    </span>
+    <span class="tlang"><button type="button" data-lang="en" aria-pressed="true" lang="en"><span class="ln">English</span><span class="ls">EN</span></button><button type="button" data-lang="fr" aria-pressed="false" lang="fr"><span class="ln">Français</span><span class="ls">FR</span></button><button type="button" data-lang="sw" aria-pressed="false" lang="sw"><span class="ln">Kiswahili</span><span class="ls">SW</span></button></span>
+  </div></div>
 
-  <div class="wrap">
-    <a class="logo" href="/"><span class="compact"><span class="lbadge"><img alt="" width="79" height="30" src="img/logo-mark.png"></span><span><b>THEHASA</b><small>HOLDINGS COMPANY LIMITED</small><em class="lslogan" translate="no">Living in the Moment, Investing in Tomorrow.</em></span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+  <div class="wrap hbar">
+    <span class="hside" aria-hidden="true"></span>
+    <a class="logo hlogo" href="/" aria-label="THEHASA Holdings Company Limited, home"><img src="img/logo-full.png" alt="THEHASA Holdings Company Limited" width="170" height="102"><span class="hslogan" translate="no">Living in the Moment, Investing in Tomorrow.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="mlabel">MENU</span></button>
     <nav class="main" id="mainNav" aria-label="Main">
-      <a href="/">Home</a>
-      <div class="dd"><button type="button" class="ddbtn" aria-expanded="false">Our businesses<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button><div class="ddmenu">
+      <div class="navtop"><img src="img/logo-full.png" alt="" width="120" height="72"><button type="button" class="navclose" id="navClose" aria-label="Close menu">&#215;</button></div>
+      <a class="navhome" href="/">Home</a>
+      <div class="ngroup"><p class="nlab">Our businesses</p>
         <a href="/mobility"><b>Mobility / Transportation</b><small>Vehicle import, car hire, airport transfers</small></a>
         <a href="/trade"><b>Trade and Supply</b><small>Materials, stationery, food and equipment</small></a>
         <a href="/agribusiness"><b>Agribusiness</b><small>Farmer groups, produce and buyers</small></a>
         <a href="/realestate"><b>Real Estate and Construction</b><small>Buy, sell and build</small></a>
-        <a href="/tvet"><b>TVET Services</b><small>Master artisan for vocational training</small></a>
-        <a href="/academy/" class="ddacad"><b>Digital Master Artisan Model Academy</b><small>For artisans: prepare to train learners in your business</small></a>
-      </div></div>
-      <a href="/market">Online Market</a>
-      <div class="dd"><button type="button" class="ddbtn" aria-expanded="false">About<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button><div class="ddmenu">
+      </div>
+      <div class="ngroup"><p class="nlab">Skills and training</p>
+        <a href="/tvet"><b>Skills Development (TVET)</b><small>Master artisan for youth vocational training</small></a>
+        <a href="/academy/"><b>D-MAM Academy</b><small>For artisans who train young people in their businesses</small></a>
+      </div>
+      <div class="ngroup"><p class="nlab">Book a service</p>
+        <a href="/hire"><b>Hire a car</b><small>A vehicle with a driver</small></a>
+        <a href="/request" data-buy="1"><b>Buy a car</b><small>Import from Japan or China</small></a>
+        <a href="/airport"><b>Airport transfers</b><small>Pickup and drop-off</small></a>
+        <a href="/build"><b>Build with us</b><small>Construction contracting</small></a>
+      </div>
+      <div class="ngroup"><p class="nlab">Online Market</p>
+        <a href="/market"><b>Shop the Online Market</b><small>Land, houses, cars and produce</small></a>
+        <a href="/sell"><b>Sell with us</b><small>We check it, then list it</small></a>
+      </div>
+      <div class="ngroup"><p class="nlab">Company</p>
         <a href="/about"><b>About us</b><small>Who we are and how we started</small></a>
         <a href="/work"><b>Our Work</b><small>What we have delivered</small></a>
         <a href="/team"><b>Directors and Team</b><small>The people behind THEHASA</small></a>
         <a href="/invest"><b>Invest with us</b><small>For investors and partners</small></a>
-      </div></div>
-      <a href="/contact">Contact</a>
-      <span class="navcars"><a class="btn red" href="/hire">Hire a car</a><a class="btn" href="/request" data-buy="1">Buy a car</a></span>
+        <a href="/contact"><b>Contact</b><small>Offices, phone and email</small></a>
+      </div>
+      <p class="navcall"><a href="tel:+256773008586"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>+256 773 008 586</span></a></p>
     </nav>
-    <span class="carctas cta-desktop"><a class="btn red small" href="/hire">Hire a car</a><a class="btn small" href="/request" data-buy="1">Buy a car</a></span>
   </div>
 </header>
 
@@ -895,41 +1052,91 @@ footer.site .social svg{width:16px;height:16px;flex:none}
 
 <!-- HOME -->
 <section class="view" id="view-home" data-view="home">
-  <div class="hero2">
-    <div class="stage-wrap rise" style="--d:0"><div class="stage" id="stage" aria-roledescription="carousel" aria-label="Our directors and our work"><div class="slide dslide on" aria-hidden="false"><div class="dpic" style="--ar:1"><img src="img/dir-hero-sh.webp" srcset="img/dir-hero-sh-s.webp 700w, img/dir-hero-sh.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Sumi Hamid" style="object-position:center 30%" fetchpriority="high" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Sumi Hamid, Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Social Worker</span></p><p class="dsay"><span>Living in the Moment,</span> <em>Investing in Tomorrow.</em></p><span class="dmean">His saying became the company slogan.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/car-delivered.webp" data-srcset="img/car-delivered-s.webp 720w, img/car-delivered.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 40%" loading="lazy" decoding="async"><div class="cap"><b>From Japan to your door, <em>handled properly.</em></b><span>A Mazda CX-5 we imported, delivered on DRC number plates.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/agri-women.webp" data-srcset="img/agri-women-s.webp 720w, img/agri-women.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>Farmer groups, <em>growing together.</em></b><span>We register farmer groups, bulk their maize, beans and vegetables, and sell to buyers in Uganda and beyond.</span></div></div><div class="slide dslide" aria-hidden="true"><div class="dpic" style="--ar:.5625"><img data-src="img/dir-hero-tn.webp" data-srcset="img/dir-hero-tn-s.webp 700w, img/dir-hero-tn.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Theophile Ngomba" style="object-position:center 8%" loading="lazy" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Theophile Ngomba, Co-Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Hairdresser</span></p><p class="dsay"><span translate="no">Maisha ni</span> <em translate="no">kupima pima.</em></p><span class="dmean">Life is about weighing things carefully, step by step.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/build-finished.webp" data-srcset="img/build-finished-s.webp 720w, img/build-finished.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>An aggregation centre, <em>kept running for every farmer.</em></b><span>Built by our partner thinkIT Limited. Open to every farmer.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/skills-tailor-class.webp" data-srcset="img/skills-tailor-class-s.webp 720w, img/skills-tailor-class.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 50%" loading="lazy" decoding="async"><div class="cap"><b>Skills that pay, <em>taught properly.</em></b><span>A full tailoring class, each trainee at a sewing machine.</span></div></div><div class="slide dslide" aria-hidden="true"><div class="dpic" style="--ar:.75"><img data-src="img/dir-hero-nm.webp" data-srcset="img/dir-hero-nm-s.webp 700w, img/dir-hero-nm.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Nkedi Maweti" style="object-position:center 20%" loading="lazy" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Nkedi Maweti, Co-Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Tailor</span></p><p class="dsay"><span translate="no">Kazi yangu</span> <em translate="no">inanipa raha.</em></p><span class="dmean">My work gives me joy.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/re-house-arches.webp" data-srcset="img/re-house-arches-s.webp 720w, img/re-house-arches.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 55%" loading="lazy" decoding="async"><div class="cap"><b>Homes bought, sold and built, <em>every title checked.</em></b><span>Real estate agency, property development and construction contracting.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/supply-doors.webp" data-srcset="img/supply-doors-s.webp 720w, img/supply-doors.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>School doors, <em>delivered on time.</em></b><span>Timber doors ordered by a school, tied on and on their way.</span></div></div><div class="dots"><button type="button" aria-label="Slide 1" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button><button type="button" aria-label="Slide 7"></button><button type="button" aria-label="Slide 8"></button><button type="button" aria-label="Slide 9"></button></div></div></div>
-    <div class="wrap narrow center herotext">
-      <p class="eyebrow rise" style="--d:1">A business that runs for people</p>
-      <h1 class="display"><span class="line"><span class="rise" style="--d:1">Cars, supplies, produce,</span></span> <span class="line"><span class="rise" style="--d:2">property, building and skills,</span></span> <span class="line"><span class="rise grad-text" style="--d:3">handled properly.</span></span></h1>
-      <p class="sub rise" style="--d:4">THEHASA Holdings Company Limited is a social enterprise: a diversified holding company founded in Kikuube District and working across Uganda, with operations in Kampala, Hoima and Kikuube.</p>
-      <div class="ctas rise" style="--d:5">
-        <a class="btn red" href="/hire">Hire a car</a>
-        <a class="btn" href="/request" data-buy="1">Buy a car</a>
-        <a class="textlink" href="#businesses">Explore our businesses <span aria-hidden="true">&#8250;</span></a>
-      </div>
-      <nav class="quick rise" style="--d:6" aria-label="Our five businesses">
-        <a href="/mobility">Cars and transport</a>
-        <a href="/trade">Supplies</a>
-        <a href="/agribusiness">Produce</a>
-        <a href="/realestate">Property and building</a>
-        <a href="/tvet">TVET Services</a>
-      </nav>
+  <div class="hx" id="hx">
+    <div class="hxbg" aria-hidden="true">
+      <img class="on" src="img/agri-women-s.webp" srcset="img/agri-women-s.webp 720w, img/agri-women.webp 1400w" sizes="100vw" alt="" fetchpriority="high" decoding="async" style="object-position:center 45%">
+      <img data-src="img/car-arrival.webp" data-s="img/car-arrival-s.webp" alt="" decoding="async" style="object-position:center 65%">
+      <img data-src="img/skills-tailor-class.webp" data-s="img/skills-tailor-class-s.webp" alt="" decoding="async" style="object-position:center 50%">
+      <img data-src="img/re-house-arches.webp" data-s="img/re-house-arches-s.webp" alt="" decoding="async" style="object-position:center 55%">
+      <img data-src="img/build-finished.webp" data-s="img/build-finished-s.webp" alt="" decoding="async" style="object-position:center 45%">
     </div>
-    <div class="glow" aria-hidden="true"></div>
+    <div class="hxin">
+      <h1 class="hxh">Living in the Moment, <span>Investing in Tomorrow.</span></h1>
+      <div class="hxcaps" aria-live="off">
+        <p class="hxsub on">THEHASA Agribusiness registers farmer groups, bulks their maize, beans and vegetables, and sells them to buyers in Uganda and beyond.</p>
+        <p class="hxsub">THEHASA Mobility imported this Mazda CX-5 from Japan, had it inspected and shipped, cleared it with the DGDA, registered it with the DGI, and delivered it on DRC number plates.</p>
+        <p class="hxsub">THEHASA Skills Development trains young people in tailoring, hairdressing, carpentry and other trades, at our UVTAB-accredited centre and in the workshops of master artisans.</p>
+        <p class="hxsub">THEHASA Real Estate and Construction helps families buy, sell and build homes, and checks every title before a sale goes ahead.</p>
+        <p class="hxsub">Our partner thinkIT Limited built this aggregation centre on space THEHASA provides. THEHASA keeps the bulking going and is preparing to export, so farmer groups can sell together.</p>
+      </div>
+      <div class="hxbtn"><a class="btn red" href="#businesses">Explore our businesses</a><a class="btn hxghost" href="/contact">Talk to us</a></div>
+    </div>
   </div>
 
-  <div class="block whyblock" id="why">
+  <div class="hgrey">
     <div class="wrap">
-      <div class="center reveal"><p class="eyebrow">Why we exist</p><h2 class="big">One company, one purpose</h2><p class="sub">Five businesses, one direction. Everything we sell, build and teach works towards the same vision, mission and goal.</p></div>
-      <div class="grid g3 why3">
-        <div class="panel whyc reveal"><span class="whyk">Our vision</span><p>An Africa where every community, refugee and host alike, builds its own prosperity through enterprise and skills.</p></div>
-        <div class="panel whyc reveal"><span class="whyk">Our mission</span><p>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</p></div>
-        <div class="panel whyc reveal"><span class="whyk">Our goal</span><p>To achieve scalable growth while enhancing socio-economic development in underserved communities.</p></div>
+      <div class="hcards">
+        <article class="hcard reveal"><h2>Our Vision</h2><p>An Africa where every community, refugee and host alike, builds its own prosperity through enterprise and skills.</p></article>
+        <article class="hcard reveal"><h2>Our Mission</h2><p>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</p></article>
+        <article class="hcard reveal"><h2>Our Goal</h2><p>To achieve scalable growth while enhancing socio-economic development in underserved communities.</p></article>
       </div>
-      <div class="vrow reveal" aria-label="Our values"><span class="vlab">Our values</span><span class="vchip">Innovation and Skill</span><span class="vchip">Ownership and Pride in our work</span><span class="vchip">Integrity and Care</span><span class="vchip">Empowerment</span><span class="vchip">Resilience</span><span class="vchip">Shared Success</span></div>
-      <p class="center" style="margin:18px 0 0"><a class="textlink" href="/about">Read how we got here and what each value means &#8250;</a></p>
+      <div class="hvals reveal" aria-label="Our values"><span class="hvlab">Our values</span><span>Innovation and Skill</span><span>Ownership and Pride in our work</span><span>Integrity and Care</span><span>Empowerment</span><span>Resilience</span><span>Shared Success</span></div>
     </div>
   </div>
 
+  <div class="hsec" id="businesses">
+    <div class="wrap">
+      <div class="hhead reveal"><p class="hkick">What we do</p><h2>Five businesses, one company</h2><p>Every order handled legally, on paper and on time.</p></div>
+      <div class="hbizgrid">
+        <a class="hbiz reveal" href="/mobility"><span class="hbpic"><img src="img/car-arrival-s.webp" alt="" loading="lazy" decoding="async" style="object-position:center 70%"></span><span class="hbtx"><b>Mobility / Transportation</b><span>Vehicle import from Japan and China, car hire and airport transfers.</span><em>Learn more &#8250;</em></span></a>
+        <a class="hbiz reveal" href="/trade"><span class="hbpic"><img src="img/supply-bricks-s.webp" alt="" loading="lazy" decoding="async" style="object-position:center 65%"></span><span class="hbtx"><b>Trade and Supply</b><span>Materials, stationery, fresh food and equipment for organisations.</span><em>Learn more &#8250;</em></span></a>
+        <a class="hbiz reveal" href="/agribusiness"><span class="hbpic"><img src="img/agri-carry-s.webp" alt="" loading="lazy" decoding="async" style="object-position:center 30%"></span><span class="hbtx"><b>Agribusiness</b><span>We register farmer groups, bulk their produce and sell to buyers.</span><em>Learn more &#8250;</em></span></a>
+        <a class="hbiz reveal" href="/realestate"><span class="hbpic"><img src="img/re-house-steps-s.webp" alt="" loading="lazy" decoding="async" style="object-position:center 40%"></span><span class="hbtx"><b>Real Estate and Construction</b><span>Real estate agency, property development and construction.</span><em>Learn more &#8250;</em></span></a>
+        <a class="hbiz reveal" href="/tvet"><span class="hbpic"><img src="img/skills-carpentry-s.webp" alt="" loading="lazy" decoding="async" style="object-position:center 55%"></span><span class="hbtx"><b>Skills Development</b><span>Master artisan for youth vocational training, at our UVTAB-accredited centre and in partner workshops.</span><em>Learn more &#8250;</em></span></a>
+        <a class="hbiz hmarket reveal" href="/market"><span class="hbtx"><span class="hmkick">THEHASA</span><b>Online Market</b><span>Land, houses, cars, machinery and produce, with every listing checked before it goes up.</span><em>Shop the Online Market &#8250;</em></span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hnums">
+    <div class="wrap">
+      <div class="hnum reveal"><b>2020</b><span>Started in Kikuube District</span></div>
+      <div class="hnum reveal"><b>1,400+</b><span>Young people trained under our contracts</span></div>
+      <div class="hnum reveal"><b>2025</b><span>First vehicles imported from Japan</span></div>
+      <div class="hnum reveal"><b>75%</b><span>Of net profits go to THEHASA Foundation</span></div>
+    </div>
+  </div>
+
+  <div class="block" id="people">
+    <div class="wrap">
+      <div class="center reveal"><h2 class="big">The people behind the work</h2><p class="sub">THEHASA was started by a social worker, a hairdresser and a tailor who saw a gap in their community and built a business to close it. The three of them still lead it, and all three sign for every payment from the company account.</p></div>
+      <div class="mini-team reveal"><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-sh2.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Sumi Hamid</b><small>Founding Director and Chief Executive Officer</small></span></a><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-tn.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Theophile Ngomba</b><small>Co-Founding Director and Chief Operating Officer</small></span></a><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-nm.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Nkedi Maweti</b><small>Co-Founding Director and Chief Financial Officer</small></span></a></div>
+      <p class="center" style="margin:30px auto 0"><a class="btn" href="/team">Meet the directors and team</a></p>
+    </div>
+  </div>
+
+
+  <div class="hsec hcontact">
+    <div class="wrap">
+      <div class="hcta reveal">
+        <div><h2>Talk to us</h2><p>Kampala office: Pakalast, Makindye. Open 8:00 am to 6:00 pm.</p></div>
+        <div class="hctabtn"><a class="btn red" href="tel:+256773008586">Call +256 773 008 586</a><a class="btn white" href="https://wa.me/256789372627" target="_blank" rel="noopener">WhatsApp us</a><a class="btn white" href="/contact">All contacts</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOBILITY -->
+<section class="view active" id="view-mobility" data-view="mobility">
+  <div class="wrap">
+    <h1 class="pagehead">THEHASA Mobility / Transportation</h1>
+    <p class="lead">We have been importing vehicles from Japan since 2025. You choose the car. We confirm it, buy it, ship it and have it inspected, then clear and register it with URA in Uganda, or with the DGDA and DGI in the Democratic Republic of Congo, and deliver it to you.</p>
+    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations that need car hire, airport transfers or goods transport, and companies importing vehicles for their work.</span></div><div><b>For individuals and families</b><span>People importing their own car from Japan or China, families hiring a car with a driver, and travellers needing an airport pickup.</span></div></div>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card role reveal"><h3>Ugandan number plates</h3><p>We clear the vehicle with the Uganda Revenue Authority (URA), pay the import taxes on your behalf from your payment, register it with URA, and deliver it to you anywhere in Uganda.</p></div>
+      <div class="card role reveal"><h3>DRC number plates</h3><p>Ordering from the Democratic Republic of Congo? Your vehicle is shipped through Dar es Salaam and enters the DRC at the Goli border, crossing into Mahagi in Ituri Province. There it is declared and cleared with the DRC customs authority, the DGDA (Direction Générale des Douanes et Accises), and then registered with the DGI (Direction Générale des Impôts), which issues DRC number plates. Our partners in the DRC handle both, and we deliver the vehicle to you there.</p></div>
+    </div>
+    <div class="pics wide1 reveal"><figure><img src="img/car-arrival.webp" srcset="img/car-arrival-s.webp 720w, img/car-arrival.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A Mazda CX-5 imported by THEHASA arriving on DRC number plates" loading="lazy" decoding="async"><figcaption><b>Imported, cleared and delivered.</b>This Mazda CX-5 was bought in Japan, shipped, cleared and handed over on DRC number plates. You choose the car; we handle every step after that.</figcaption></figure></div>
   <div class="block">
     <div class="wrap narrow center reveal">
       <h2 class="big">Found a vehicle you like in Japan or China?</h2>
@@ -943,62 +1150,6 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     </div>
   </div>
 
-  <div class="block" id="businesses">
-    <div class="wrap">
-      <div class="center reveal"><h2 class="big">Our five businesses</h2><p class="sub">Every order handled legally, on paper and on time.</p></div>
-      <div class="tiles">
-        <article class="tile photo reveal"><div class="ttop">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13l2.2-5A2 2 0 0 1 7 6.8h10a2 2 0 0 1 1.8 1.2L21 13v4.5h-2M3 13v4.5h2M3 13h18M9 17.5h6"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span>
-          <h3>THEHASA Mobility / Transportation</h3>
-          <p>Vehicle import from Japan since 2025, and now from China, delivered in Uganda or the DRC, plus car hire, airport pickup and drop-off, and goods transport.</p>
-          
-          <span class="status active">Vehicle import active</span>
-        </div><div class="tphoto"><img src="img/car-arrival.webp" srcset="img/car-arrival-s.webp 720w, img/car-arrival.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 70%"><span class="bubble" aria-hidden="true"><b>Since 2025</b><small>From Japan to your door</small></span><div class="tilelinks"><a href="/mobility">Learn more &#8250;</a><a href="/request" data-choose="request">Request a car &#8250;</a></div></div></article>
-        <article class="tile photo reveal"><div class="ttop">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5L12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 7.5v9L12 21l9-4.5v-9M12 12v9"/></svg></span>
-          <h3>THEHASA Trade and Supply</h3>
-          <p>Construction materials, stationery, programme supplies, fresh food and equipment for organisations.</p>
-          
-          <span class="status active">Active</span>
-        </div><div class="tphoto"><img src="img/supply-bricks.webp" srcset="img/supply-bricks-s.webp 720w, img/supply-bricks.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 65%"><span class="bubble" aria-hidden="true"><b>On time</b><small>With a delivery note</small></span><div class="tilelinks"><a href="/trade">Learn more &#8250;</a><a href="/trade">Request a quote &#8250;</a></div></div></article>
-        <article class="tile photo reveal"><div class="ttop">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V10"/><path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5zM12 10c-2-1.2-2.4-4 0-7 2.4 3 2 5.8 0 7z"/></svg></span>
-          <h3>THEHASA Agribusiness</h3>
-          <p>We register farmer groups, bulk their maize, beans and vegetables, and sell to buyers in Uganda and beyond.</p>
-          <span class="status active">Active, our growth line</span>
-        </div><div class="tphoto"><img src="img/agri-carry.webp" srcset="img/agri-carry-s.webp 720w, img/agri-carry.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 30%"><span class="bubble" aria-hidden="true"><b>Bulked</b><small>From farmer groups</small></span><div class="tilelinks"><a href="/agribusiness">Learn more &#8250;</a><a href="/agribusiness">Register a group &#8250;</a></div></div></article>
-        <article class="tile photo reveal"><div class="ttop">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
-          <h3>THEHASA Real Estate and Construction</h3>
-          <p>Real estate agency, property development and construction contracting.</p>
-          <span class="status active">Active</span>
-        </div><div class="tphoto"><img src="img/re-house-steps.webp" srcset="img/re-house-steps-s.webp 720w, img/re-house-steps.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 40%"><span class="bubble" aria-hidden="true"><b>Buy or sell</b><small>Every title checked</small></span><div class="tilelinks"><a href="/build">Build with us &#8250;</a><a href="/market">Visit the Online Market &#8250;</a></div></div></article>
-        <article class="tile photo wide reveal"><div class="ttop">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg></span>
-          <h3>THEHASA Skills Development</h3>
-          <p>Master artisan for youth vocational training. We lead networks of artisans or train at our UVTAB-accredited centre, and our contracts have delivered skills training to more than 1,400 young people.</p>
-          
-          <span class="status active">Active</span>
-        </div><div class="tphoto"><img src="img/skills-carpentry.webp" srcset="img/skills-carpentry-s.webp 720w, img/skills-carpentry.webp 1400w" sizes="(max-width:760px) 100vw, 640px" alt="" loading="lazy" decoding="async" style="object-position:center 55%"><span class="bubble" aria-hidden="true"><b>1,400+</b><small>young people trained</small></span><div class="tilelinks"><a href="/tvet">Learn more &#8250;</a><a href="/tvet">Request a quotation &#8250;</a></div></div></article>
-      </div>
-    </div>
-  </div>
-
-  <div class="block">
-    <div class="wrap">
-      <div class="acadfeat reveal">
-        <div class="aftext">
-          <p class="acadeye">New from THEHASA</p>
-          <h2>Digital Master Artisan Model Academy</h2>
-          <p>Skills already live in our communities, in salons, tailoring shops, workshops and garages. The Academy prepares experienced artisans to train young people in their own businesses, and links that training to supervision, records and national assessment.</p>
-          <ul><li>For artisans: register, prepare online and join live classes</li><li>For learners: learn as you earn, with paid work as your skills grow</li><li>For partners: reach learners where they live, with one accountable partner</li></ul>
-          <div class="afbtns"><a class="btn white" href="/academy/">Visit the Academy</a><a class="aflink" href="/academy/#why">Why we built it &#8250;</a></div>
-        </div>
-        <div class="afpic"><img src="img/skills-artisans-2-s.webp" alt="Artisans planning lessons together around a table" loading="lazy" decoding="async"></div>
-      </div>
-    </div>
-  </div>
-
   <div class="block">
     <div class="wrap narrow center reveal">
       <p class="stat">2025</p>
@@ -1009,62 +1160,7 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <div class="wrap reveal"><div class="rot" aria-roledescription="carousel"><figure class="rs on"><img loading="lazy" src="img/car-before-shipping.webp" srcset="img/car-before-shipping-s.webp 720w, img/car-before-shipping.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="Silver Mazda CX-5 before shipping, with its details written on the windscreen" decoding="async"><figcaption><b>Before it leaves.</b><span>Every detail of the car is checked against its papers before it ships.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/car-delivered.webp" data-srcset="img/car-delivered-s.webp 720w, img/car-delivered.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="The same silver Mazda CX-5 after delivery" decoding="async"><figcaption><b>After delivery.</b><span>The same car, cleared, registered and on the road with its owner.</span></figcaption></figure><button class="rprev" type="button" aria-label="Previous photo">&#8249;</button><button class="rnext" type="button" aria-label="Next photo">&#8250;</button><div class="rdots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button></div></div></div>
   </div>
 
-  <div class="block">
-    <div class="wrap">
-      <div class="trio">
-        <div class="reveal"><h3>Car hire</h3><p>Vehicles with a driver for work, events and travel.</p><span class="duo"><a class="textlink" href="/call">Call now &#8250;</a><a class="textlink" href="/hire">Book ahead &#8250;</a></span></div>
-        <div class="reveal"><h3>Airport transfers</h3><p>(Airport pickup and drop-off.) We pick you from the airport when you land, or take you there when you travel.</p><span class="duo"><a class="textlink" href="/call">Call now &#8250;</a><a class="textlink" href="/airport">Book ahead &#8250;</a></span></div>
-        <div class="reveal"><h3>Produce buyers</h3><p>Bulked maize, beans and vegetables from registered farmer groups.</p><a class="textlink" href="/agribusiness">Buy produce &#8250;</a></div>
-      </div>
-      <p class="center" style="margin:28px auto 0;font-weight:700">Car hire and airport pickup: <a href="/call">+256 773 008 586</a></p>
-    </div>
-  </div>
 
-  <div class="block">
-    <div class="wrap narrow center reveal">
-      <h2 class="big">We started in Kikuube and work across Uganda</h2>
-      <p class="sub">Today we serve customers in Kampala, Hoima, Kikuube and wherever in Uganda the work takes us. Our day-to-day operations run from Kampala.</p>
-      <div class="places" aria-label="Where we operate">
-        <span class="place main">Kampala<small>Operations</small></span>
-        <span class="place">Hoima</span>
-        <span class="place">Kikuube<small>Where we started</small></span>
-        <span class="place">All over Uganda</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="block" id="people">
-    <div class="wrap">
-      <div class="center reveal"><h2 class="big">The people behind the work</h2><p class="sub">THEHASA was started by a social worker, a hairdresser and a tailor who saw a gap in their community and built a business to close it. The three of them still lead it, and all three sign for every payment from the company account.</p></div>
-      <div class="mini-team reveal"><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-sh2.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Sumi Hamid</b><small>Founding Director and Chief Executive Officer</small></span></a><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-tn.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Theophile Ngomba</b><small>Co-Founding Director and Chief Operating Officer</small></span></a><a class="mini" href="/team"><span class="av" aria-hidden="true"><img src="img/dir-nm.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span><b>Nkedi Maweti</b><small>Co-Founding Director and Chief Financial Officer</small></span></a></div>
-      <p class="center" style="margin:30px auto 0"><a class="btn" href="/team">Meet the directors and team</a></p>
-    </div>
-  </div>
-
-  <div class="block">
-    <div class="wrap">
-      <div class="band center reveal">
-        <h2 class="big" style="color:#fff">A business that runs for people</h2>
-        <p class="sub" style="color:#fff;margin-left:auto;margin-right:auto">We are a business, and we say so clearly. We sell real services at fair prices, we pay our taxes, and we expect to make a profit. We also run for people. Our customers get what they paid for, on time and as agreed. Our suppliers and farmer groups are paid fairly and on time. Our staff earn from real work. And 75% of our net profits go to THEHASA Foundation, so that young people and young mothers in Kyangwali and the communities around it can learn a skill and earn from it.</p>
-        <p style="font-weight:700;margin:0 auto 20px">Living in the Moment, Investing in Tomorrow.</p>
-        <a class="btn white" href="/about">Read how we got here</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MOBILITY -->
-<section class="view active" id="view-mobility" data-view="mobility">
-  <div class="wrap">
-    <h1 class="pagehead">THEHASA Mobility / Transportation</h1>
-    <p class="lead">We have been importing vehicles from Japan since 2025. You choose the car. We confirm it, buy it, ship it and have it inspected, then clear and register it with URA in Uganda, or with the DGDA and DGI in the Democratic Republic of Congo, and deliver it to you.</p>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations that need car hire, airport transfers or goods transport, and companies importing vehicles for their work.</span></div><div><b>For individuals and families</b><span>People importing their own car from Japan or China, families hiring a car with a driver, and travellers needing an airport pickup.</span></div></div>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations that need car hire, airport transfers or goods transport, and companies importing vehicles for their work.</span></div><div><b>For individuals and families</b><span>People importing their own car from Japan or China, families hiring a car with a driver, and travellers needing an airport pickup.</span></div></div>
-    <div class="grid g2" style="margin-top:22px">
-      <div class="card role reveal"><h3>Ugandan number plates</h3><p>We clear the vehicle with the Uganda Revenue Authority (URA), pay the import taxes on your behalf from your payment, register it with URA, and deliver it to you anywhere in Uganda.</p></div>
-      <div class="card role reveal"><h3>DRC number plates</h3><p>Ordering from the Democratic Republic of Congo? Your vehicle is shipped through Dar es Salaam and enters the DRC at the Goli border, crossing into Mahagi in Ituri Province. There it is declared and cleared with the DRC customs authority, the DGDA (Direction Générale des Douanes et Accises), and then registered with the DGI (Direction Générale des Impôts), which issues DRC number plates. Our partners in the DRC handle both, and we deliver the vehicle to you there.</p></div>
-    </div>
-    <div class="pics wide1 reveal"><figure><img src="img/car-arrival.webp" srcset="img/car-arrival-s.webp 720w, img/car-arrival.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A Mazda CX-5 imported by THEHASA arriving on DRC number plates" loading="lazy" decoding="async"><figcaption><b>Imported, cleared and delivered.</b>This Mazda CX-5 was bought in Japan, shipped, cleared and handed over on DRC number plates. You choose the car; we handle every step after that.</figcaption></figure></div>
 
     <div class="section grid g2">
       <div>
@@ -1315,7 +1411,6 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <h1 class="pagehead">THEHASA Trade and Supply</h1>
     <p class="lead">Send us your list or request for quotation. We quote, supply and deliver with a delivery note and invoice, so your procurement file is complete.</p>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>Schools, NGOs, government programmes, contractors and offices that need supplies quoted, delivered and documented.</span></div><div><b>For individuals and families</b><span>Families building a home who need construction materials, and households buying food and groceries in bulk.</span></div></div>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Schools, NGOs, government programmes, contractors and offices that need supplies quoted, delivered and documented.</span></div><div><b>For individuals and families</b><span>Families building a home who need construction materials, and households buying food and groceries in bulk.</span></div></div>
     <div class="grid g4 section" style="margin-top:24px">
       <div class="card"><h3>Construction materials</h3><p>Cement, iron bars, timber, roofing and site materials.</p></div>
       <div class="card"><h3>Stationery and office supplies</h3><p>For schools, offices and programme teams.</p></div>
@@ -1359,7 +1454,6 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <div class="kicker">Our growth line</div>
     <h1 class="pagehead">THEHASA Agribusiness</h1>
     <p class="lead">Buyers want reliable volume and quality. Small farmers have good produce but not the volume. We close that gap by bulking.</p>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Traders, processors, exporters, schools and institutions that need reliable volumes of maize, beans and vegetables.</span></div><div><b>For individuals and families</b><span>Farmers who sell through our farmer groups, and families buying fresh produce.</span></div></div>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>Traders, processors, exporters, schools and institutions that need reliable volumes of maize, beans and vegetables.</span></div><div><b>For individuals and families</b><span>Farmers who sell through our farmer groups, and families buying fresh produce.</span></div></div>
     <div class="rot reveal" aria-roledescription="carousel" style="margin-top:28px"><figure class="rs on"><img loading="lazy" src="img/agri-carry.webp" srcset="img/agri-carry-s.webp 720w, img/agri-carry.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A farmer carrying a basin on her head across a freshly dug field while others water behind her" decoding="async" style="object-position:center 30%"><figcaption><b>Farmer groups at work.</b><span>Group members prepare and plant the field together, season after season.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/agri-women.webp" data-srcset="img/agri-women-s.webp 720w, img/agri-women.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="Women from a farmer group watering young seedlings with buckets on a hillside field" decoding="async"><figcaption><b>Every seedling watered by hand.</b><span>Young plants are watered row by row until they take root.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/agri-watering.webp" data-srcset="img/agri-watering-s.webp 720w, img/agri-watering.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A young farmer watering a planting line with a green watering can" decoding="async"><figcaption><b>Planted in straight lines.</b><span>Rows are marked with string, so the field is easy to weed, feed and harvest.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/agri-pair.webp" data-srcset="img/agri-pair-s.webp 720w, img/agri-pair.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="Two young farmers in RETI Project shirts watering a newly planted field" decoding="async"><figcaption><b>Agriculture under the RETI Project.</b><span>Young people learn crop production on a working field, from planting to harvest.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/agri-pump.webp" data-srcset="img/agri-pump-s.webp 720w, img/agri-pump.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A motorised water pump connected to a delivery hose beside a stream" decoding="async"><figcaption><b>Water pumped from the stream.</b><span>A motor pump keeps the crop growing between the rains.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/agri-eggplant.webp" data-srcset="img/agri-eggplant-s.webp 720w, img/agri-eggplant.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="Heaps of fresh eggplant and green peppers laid out for sale" decoding="async" style="object-position:center 40%"><figcaption><b>From the field to the buyer.</b><span>Eggplant and green peppers, the kind of fresh produce we bulk from farmer groups for buyers.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/build-finished.webp" data-srcset="img/build-finished-s.webp 720w, img/build-finished.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A vegetable aggregation centre with a red steel roof and red steel doors" decoding="async" style="object-position:center 45%"><figcaption><b>The aggregation centre.</b><span>Built by our partner thinkIT Limited on space THEHASA provides. Farmers bring their vegetables here to bulk and sell. We keep it running for everyone after the project closes, and it is where we grow into exporting.</span></figcaption></figure><button class="rprev" type="button" aria-label="Previous photo">&#8249;</button><button class="rnext" type="button" aria-label="Next photo">&#8250;</button><div class="rdots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button><button type="button" aria-label="Photo 5"></button><button type="button" aria-label="Photo 6"></button><button type="button" aria-label="Photo 7"></button></div></div>
     <div class="section grid g2" style="margin-top:24px">
@@ -1415,7 +1509,6 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem)">THEHASA Real Estate and Construction</h1>
       <p class="sub">Buy or sell property through THEHASA Online Market, or have us build for you: a house, a school, a shop or any building, from plans to handover.</p>
     </div>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations, churches, schools and investors that need a building put up, or property bought and sold.</span></div><div><b>For individuals and families</b><span>Families buying, selling or building a home, including Ugandans living abroad.</span></div></div>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>Organisations, churches, schools and investors that need a building put up, or property bought and sold.</span></div><div><b>For individuals and families</b><span>Families buying, selling or building a home, including Ugandans living abroad.</span></div></div>
     <div class="rot reveal" aria-roledescription="carousel" style="margin-top:24px"><figure class="rs on"><img loading="lazy" src="img/re-house-steps.webp" srcset="img/re-house-steps-s.webp 720w, img/re-house-steps.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A finished cream house with black tiled steps, wrought iron balconies and a tiled roof" decoding="async" style="object-position:center 40%"><figcaption><b>Finished, ready to move in.</b><span>Tiled steps, iron balcony rails and a paved compound, finished to the last detail.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/re-house-arches.webp" data-srcset="img/re-house-arches-s.webp 720w, img/re-house-arches.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A finished bungalow with an arched front porch, columns and a red tiled roof" decoding="async"><figcaption><b>A family home with an arched porch.</b><span>Columns, stone skirting and a tiled roof, on a paved compound.</span></figcaption></figure><figure class="rs"><img loading="lazy" data-src="img/re-house-compound.webp" data-srcset="img/re-house-compound-s.webp 720w, img/re-house-compound.webp 1400w" sizes="(max-width:760px) 100vw, 1200px" alt="A paved compound beside a bungalow, with a boundary wall and banana trees" decoding="async"><figcaption><b>Paved, walled and secure.</b><span>A paved drive, a full boundary wall and room for a garden.</span></figcaption></figure><button class="rprev" type="button" aria-label="Previous photo">&#8249;</button><button class="rnext" type="button" aria-label="Next photo">&#8250;</button><div class="rdots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button></div></div>
     <div class="doors">
@@ -1535,7 +1628,6 @@ footer.site .social svg{width:16px;height:16px;flex:none}
     <p class="sub" style="margin-top:-4px;color:var(--brand-text);font-weight:700">(Master artisan for youth vocational training)</p>
     <p class="lead">Vocational skills is where THEHASA began, and it remains part of our business. Organisations that need a private sector partner to train young people contract THEHASA as master artisan. We take full responsibility for delivery and results, and you hold one accountable partner to the contract.</p>
     <div class="serve reveal"><div><b>For businesses and organisations</b><span>NGOs, UN agencies, universities and government programmes that contract THEHASA as master artisan to train young people.</span></div></div>
-    <div class="serve reveal"><div><b>For businesses and organisations</b><span>NGOs, UN agencies, universities and government programmes that contract THEHASA as master artisan to train young people.</span></div></div>
 
     <div class="acadband reveal"><div><p class="acadeye">New</p><h2>Digital Master Artisan Model Academy</h2><p>Experienced artisans register online, prepare through live classes and short modules, and record their learners' progress from a phone, while THEHASA supervises quality and assessment.</p></div><a class="btn red" href="/academy/">Open the Academy</a></div>
     <div class="laye2 section reveal">
@@ -1634,6 +1726,21 @@ footer.site .social svg{width:16px;height:16px;flex:none}
         <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
       </form>
     </div>
+  <div class="block">
+    <div class="wrap">
+      <div class="acadfeat reveal">
+        <div class="aftext">
+          <p class="acadeye">For artisans</p>
+          <h2>Digital Master Artisan Model Academy</h2>
+          <p>Skills already live in our communities, in salons, tailoring shops, workshops and garages. The Academy prepares experienced artisans to train young people in their own businesses, and links that training to supervision, records and national assessment.</p>
+          <ul><li>For artisans: register, prepare online and join live classes</li><li>For learners: learn as you earn, with paid work as your skills grow</li><li>For partners: reach learners where they live, with one accountable partner</li></ul>
+          <div class="afbtns"><a class="btn white" href="/academy/">Visit the Academy</a><a class="aflink" href="/academy/#why">Why we built it &#8250;</a></div>
+        </div>
+        <div class="afpic"><img src="img/skills-artisans-2-s.webp" alt="Artisans planning lessons together around a table" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </div>
+
       <div class="mband reveal"><b>One company, one mission.</b> <span>Every THEHASA business works to the same mission:</span> <q>To run sustainable businesses that serve our customers well, create work and skills, and share our success with the communities where we work.</q> <a class="textlink" href="/about">Why we exist &#8250;</a></div>
 </div>
 </section>
@@ -1867,6 +1974,29 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <p style="margin-top:16px"><a class="btn alt" href="/invest">Investor interest</a></p>
     </div>
   </div>
+  <div class="block">
+    <div class="wrap narrow center reveal">
+      <h2 class="big">We started in Kikuube and work across Uganda</h2>
+      <p class="sub">Today we serve customers in Kampala, Hoima, Kikuube and wherever in Uganda the work takes us. Our day-to-day operations run from Kampala.</p>
+      <div class="places" aria-label="Where we operate">
+        <span class="place main">Kampala<small>Operations</small></span>
+        <span class="place">Hoima</span>
+        <span class="place">Kikuube<small>Where we started</small></span>
+        <span class="place">All over Uganda</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="wrap">
+      <div class="band center reveal">
+        <h2 class="big" style="color:#fff">A business that runs for people</h2>
+        <p class="sub" style="color:#fff;margin-left:auto;margin-right:auto">We are a business, and we say so clearly. We sell real services at fair prices, we pay our taxes, and we expect to make a profit. We also run for people. Our customers get what they paid for, on time and as agreed. Our suppliers and farmer groups are paid fairly and on time. Our staff earn from real work. And 75% of our net profits go to THEHASA Foundation, so that young people and young mothers in Kyangwali and the communities around it can learn a skill and earn from it.</p>
+        <p style="font-weight:700;margin:0 auto 20px">Living in the Moment, Investing in Tomorrow.</p>
+        <a class="btn white" href="/about">Read how we got here</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- TEAM -->
@@ -1877,6 +2007,8 @@ footer.site .social svg{width:16px;height:16px;flex:none}
       <p class="sub">A small, accountable team. The three founding directors lead the company and sign for every payment from its bank account, and each of us answers for clear results.</p>
     </div>
 
+    <div class="wrap" style="padding:0;margin-bottom:40px"><div class="stage-wrap rise" style="--d:0"><div class="stage" id="stage" aria-roledescription="carousel" aria-label="Our directors and our work"><div class="slide dslide on" aria-hidden="false"><div class="dpic" style="--ar:1"><img src="img/dir-hero-sh.webp" srcset="img/dir-hero-sh-s.webp 700w, img/dir-hero-sh.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Sumi Hamid" style="object-position:center 30%" fetchpriority="high" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Sumi Hamid, Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Social Worker</span></p><p class="dsay"><span>Living in the Moment,</span> <em>Investing in Tomorrow.</em></p><span class="dmean">His saying became the company slogan.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/car-delivered.webp" data-srcset="img/car-delivered-s.webp 720w, img/car-delivered.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 40%" loading="lazy" decoding="async"><div class="cap"><b>From Japan to your door, <em>handled properly.</em></b><span>A Mazda CX-5 we imported, delivered on DRC number plates.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/agri-women.webp" data-srcset="img/agri-women-s.webp 720w, img/agri-women.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>Farmer groups, <em>growing together.</em></b><span>We register farmer groups, bulk their maize, beans and vegetables, and sell to buyers in Uganda and beyond.</span></div></div><div class="slide dslide" aria-hidden="true"><div class="dpic" style="--ar:.5625"><img data-src="img/dir-hero-tn.webp" data-srcset="img/dir-hero-tn-s.webp 700w, img/dir-hero-tn.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Theophile Ngomba" style="object-position:center 8%" loading="lazy" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Theophile Ngomba, Co-Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Hairdresser</span></p><p class="dsay"><span translate="no">Maisha ni</span> <em translate="no">kupima pima.</em></p><span class="dmean">Life is about weighing things carefully, step by step.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/build-finished.webp" data-srcset="img/build-finished-s.webp 720w, img/build-finished.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>An aggregation centre, <em>kept running for every farmer.</em></b><span>Built by our partner thinkIT Limited. Open to every farmer.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/skills-tailor-class.webp" data-srcset="img/skills-tailor-class-s.webp 720w, img/skills-tailor-class.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 50%" loading="lazy" decoding="async"><div class="cap"><b>Skills that pay, <em>taught properly.</em></b><span>A full tailoring class, each trainee at a sewing machine.</span></div></div><div class="slide dslide" aria-hidden="true"><div class="dpic" style="--ar:.75"><img data-src="img/dir-hero-nm.webp" data-srcset="img/dir-hero-nm-s.webp 700w, img/dir-hero-nm.webp 1200w" sizes="(max-width:760px) 90vw, 700px" alt="Nkedi Maweti" style="object-position:center 20%" loading="lazy" decoding="async"></div><div class="dtext"><p class="deyebrow"><span>Nkedi Maweti, Co-Founding Director</span> <span class="dsep" aria-hidden="true">|</span> <span>Trained &amp; Practicing Tailor</span></p><p class="dsay"><span translate="no">Kazi yangu</span> <em translate="no">inanipa raha.</em></p><span class="dmean">My work gives me joy.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/re-house-arches.webp" data-srcset="img/re-house-arches-s.webp 720w, img/re-house-arches.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 55%" loading="lazy" decoding="async"><div class="cap"><b>Homes bought, sold and built, <em>every title checked.</em></b><span>Real estate agency, property development and construction contracting.</span></div></div><div class="slide" aria-hidden="true"><img data-src="img/supply-doors.webp" data-srcset="img/supply-doors-s.webp 720w, img/supply-doors.webp 1400w" sizes="(max-width:760px) 100vw, 1400px" alt="" style="object-position:center 45%" loading="lazy" decoding="async"><div class="cap"><b>School doors, <em>delivered on time.</em></b><span>Timber doors ordered by a school, tied on and on their way.</span></div></div><div class="dots"><button type="button" aria-label="Slide 1" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button><button type="button" aria-label="Slide 7"></button><button type="button" aria-label="Slide 8"></button><button type="button" aria-label="Slide 9"></button></div></div></div>
+    </div>
     <div class="team">
         <article class="member reveal">
           <div class="portrait"><img src="img/dir-sh2.webp" alt="Sumi Hamid" width="160" height="160" loading="lazy" decoding="async"></div>
@@ -3572,6 +3704,34 @@ r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTo
     });
   }
 })();
+</script>
+<script>
+(function(){
+  // Drawer: close button, and stop the page scrolling behind the open menu.
+  var nav = document.getElementById('mainNav'), btn = document.getElementById('menuToggle'), x = document.getElementById('navClose');
+  if (nav && btn) {
+    if (x) { x.addEventListener('click', function(e){ e.stopPropagation(); nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.focus(); }); }
+    new MutationObserver(function(){ document.body.classList.toggle('navlock', nav.classList.contains('open')); }).observe(nav, {attributes:true, attributeFilter:['class']});
+  }
+})();
+(function(){
+  // Home hero: soft photo change every 6 seconds. Photos load one at a time, after the page, small files on phones.
+  var box = document.querySelector('.hxbg'); if (!box) return;
+  var ims = box.querySelectorAll('img'), caps = document.querySelectorAll('.hxcaps .hxsub'), n = 0, t = null;
+  var small = window.matchMedia('(max-width:760px)').matches || (navigator.connection && /2g|slow/.test(navigator.connection.effectiveType || ''));
+  function load(im, cb){ if (!im.dataset.src) { cb(); return; } var u = small ? im.dataset.s : im.dataset.src; im.onload = cb; im.onerror = cb; im.src = u; im.removeAttribute('data-src'); }
+  function step(){ var m = (n + 1) % ims.length, b = ims[m]; load(b, function(){ ims[n].classList.remove('on'); void b.offsetWidth; b.classList.add('on'); if (caps[n]) caps[n].classList.remove('on'); if (caps[m]) caps[m].classList.add('on'); n = m; }); }
+  function run(){ if (t || ims.length < 2) return; t = setInterval(function(){ var home = document.getElementById('view-home'); if (!document.hidden && home && home.classList.contains('active')) step(); }, 6000); }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
+})();
+(function(){
+  // Slim header once the visitor scrolls, so the page keeps most of the screen.
+  var h = document.querySelector('header.site.nx'); if (!h) return; var on = false;
+  function chk(){ var s = window.scrollY > 80; if (s !== on) { on = s; h.classList.toggle('slim', s); } }
+  window.addEventListener('scroll', chk, {passive:true}); chk();
+})();
+
 </script>
 </body>
 </html>
