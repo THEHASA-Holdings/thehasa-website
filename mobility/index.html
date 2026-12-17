@@ -1021,6 +1021,21 @@ header.site.nx .nmenu{display:block}
   header.site.nx .topbar .in{max-width:none;padding-left:32px;padding-right:32px}
 }
 
+/* Phone: CALL on the left, logo centred, MENU on the right */
+header.site.nx .hcall{grid-column:1;justify-self:start;display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#C8151C;font:800 1.05rem var(--body);letter-spacing:.06em;padding:10px 4px}
+header.site.nx .hcall svg{width:26px;height:26px;fill:#0F75BC}
+@media (max-width:640px){header.site.nx .hcall{font-size:.9rem;gap:7px}header.site.nx .hcall svg{width:22px;height:22px}}
+@media (max-width:360px){header.site.nx .hcall .mlabel,header.site.nx .menu-toggle .mlabel{display:none}}
+@media (min-width:1080px){header.site.nx .hcall{display:none}}
+
+/* Phone and upright tablet: logo far left, MENU far right */
+@media (max-width:1079px){
+  header.site.nx .hbar{grid-template-columns:1fr auto}
+  header.site.nx .hlogo{grid-column:1;justify-self:start;align-items:flex-start}
+  header.site.nx .menu-toggle{grid-column:2}
+}
+header.site.nx .hslogan{display:none !important}
+
 </style>
 </head>
 <body>
@@ -1042,12 +1057,19 @@ header.site.nx .nmenu{display:block}
   </div></div>
 
   <div class="wrap hbar">
-    <span class="hside" aria-hidden="true"></span>
+    
     <a class="logo hlogo" href="/" aria-label="THEHASA Holdings Company Limited, home"><img src="img/logo-full.png" alt="THEHASA Holdings Company Limited" width="170" height="102"><span class="hslogan" translate="no">Living in the Moment, Investing in Tomorrow.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="mlabel">MENU</span></button>
     <nav class="main" id="mainNav" aria-label="Main">
       <div class="navtop"><img src="img/logo-full.png" alt="" width="120" height="72"><button type="button" class="navclose" id="navClose" aria-label="Close menu">&#215;</button></div>
       <a class="navhome" href="/">Home</a>
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">The company</button><div class="nmenu">
+        <a href="/about"><b>About us</b><small>Who we are and how we started</small></a>
+        <a href="/work"><b>Our Work</b><small>What we have delivered</small></a>
+        <a href="/team"><b>Directors and Team</b><small>The people behind THEHASA</small></a>
+        <a href="/invest"><b>Invest with us</b><small>For investors and partners</small></a>
+        <a href="/contact"><b>Contact</b><small>Offices, phone and email</small></a>
+      </div></div>
       <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Our businesses</button><div class="nmenu">
         <a href="/mobility"><b>Mobility / Transportation</b><small>Vehicle import, car hire, airport transfers</small></a>
         <a href="/trade"><b>Trade and Supply</b><small>Materials, stationery, food and equipment</small></a>
@@ -1067,13 +1089,6 @@ header.site.nx .nmenu{display:block}
       <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Online Market</button><div class="nmenu">
         <a href="/market"><b>Shop the Online Market</b><small>Land, houses, cars and produce</small></a>
         <a href="/sell"><b>Sell with us</b><small>We check it, then list it</small></a>
-      </div></div>
-      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">The company</button><div class="nmenu">
-        <a href="/about"><b>About us</b><small>Who we are and how we started</small></a>
-        <a href="/work"><b>Our Work</b><small>What we have delivered</small></a>
-        <a href="/team"><b>Directors and Team</b><small>The people behind THEHASA</small></a>
-        <a href="/invest"><b>Invest with us</b><small>For investors and partners</small></a>
-        <a href="/contact"><b>Contact</b><small>Offices, phone and email</small></a>
       </div></div>
       <p class="navcall"><a href="tel:+256773008586"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>+256 773 008 586</span></a></p>
     </nav>
@@ -2033,14 +2048,14 @@ header.site.nx .nmenu{display:block}
     <div class="block" style="padding-bottom:0">
       <div class="center reveal"><h2 class="big">How we are organised</h2><p class="sub">The board sets direction. The Chief Executive Officer leads and sets targets. Operations and finance report to the Chief Executive Officer. We keep our salaried team small and engage specialists for each job, so our costs grow only when the work does.</p></div>
       <div class="org reveal" aria-label="Organisation structure">
-        <div class="orgbox top">Board of Directors<small>Sumi Hamid, Theophile Ngomba, Nkedi Maweti</small></div>
+        <div class="orgbox top">Board of Directors<small>Sets direction and approves major decisions</small></div>
         <div class="orgline"></div>
-        <div class="orgbox main">Chief Executive Officer<small>Sumi Hamid</small></div>
+        <div class="orgbox main">Chief Executive Officer<small>Leads the company and sets targets</small></div>
         <div class="orgline"></div>
         <div class="orgrow">
-          <div class="orgcol"><div class="orgbox">Chief Operating Officer<small>Theophile Ngomba</small></div><div class="orgline"></div><div class="orgpair"><div class="orgbox staff">Operations and Customer Officer<small>Kampala</small></div><div class="orgbox staff">Field Coordinator<small>Kikuube and Hoima</small></div><div class="orgbox staff">Sales and Marketing Officer</div></div></div>
+          <div class="orgcol"><div class="orgbox">Chief Operating Officer<small>Runs day-to-day operations</small></div><div class="orgline"></div><div class="orgpair"><div class="orgbox staff">Operations and Customer Officer<small>Kampala</small></div><div class="orgbox staff">Field Coordinator<small>Kikuube and Hoima</small></div><div class="orgbox staff">Sales and Marketing Officer</div></div></div>
           <div class="orgcol"><div class="orgbox">D-MAM Academy<small>Led by the Chief Executive Officer</small></div><div class="orgline"></div><div class="orgpair"><div class="orgbox staff">Academy Coordinator</div><div class="orgbox ext">Session facilitators<small>Per session</small></div><div class="orgbox ext">Field supervisors<small>Per visit</small></div></div></div>
-          <div class="orgcol"><div class="orgbox">Chief Financial Officer<small>Nkedi Maweti</small></div><div class="orgline"></div><div class="orgpair"><div class="orgbox staff">Accounts Assistant</div><div class="orgbox ext">External accountant<small>Once a year</small></div></div></div>
+          <div class="orgcol"><div class="orgbox">Chief Financial Officer<small>Manages finance and records</small></div><div class="orgline"></div><div class="orgpair"><div class="orgbox staff">Accounts Assistant</div><div class="orgbox ext">External accountant<small>Once a year</small></div></div></div>
         </div>
         <div class="orgline"></div>
         <div class="orgbox ext" style="max-width:640px">Engaged per job<small>Certified master artisans, session facilitators, field supervisors, module developers, drivers, site teams, clearing agents, advocates and sales agents</small></div></div>
