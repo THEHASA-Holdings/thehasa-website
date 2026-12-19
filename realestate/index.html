@@ -1037,6 +1037,56 @@ header.site.nx .hcall svg{width:26px;height:26px;fill:#0F75BC}
 header.site.nx .hslogan{display:none !important}
 
 </style>
+
+<style id="basket-menu-2026-12">
+/* Basket icon */
+.bico{width:1.15em;height:1.15em;flex:0 0 auto;vertical-align:-.18em}
+.mtitle{display:flex;align-items:center;gap:.35em}
+.mtitle .bico{width:.95em;height:.95em;color:#ED1C24}
+header.site.nx .nlab .bico{margin-right:6px;color:#ED1C24}
+/* Add to basket buttons */
+.pcard .btn.addb,.imact .btn{display:inline-flex;align-items:center;gap:6px}
+.pcard .btn.addb.inb{background:#0A4F80;border-color:#0A4F80}
+.imact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qstep{display:inline-flex;align-items:center;border:1px solid #CFDCE8;border-radius:999px;overflow:hidden;background:#fff}
+.qstep button{width:38px;height:38px;border:0;background:#EEF4FA;color:#0A4F80;font-size:1.2rem;font-weight:700;cursor:pointer}
+.qstep input{width:52px;height:38px;border:0;text-align:center;font:600 1rem var(--body,inherit);-moz-appearance:textfield}
+.qstep input::-webkit-outer-spin-button,.qstep input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+/* Floating basket */
+.bfab{position:fixed;right:16px;bottom:78px;z-index:25;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:11px 16px;background:#ED1C24;color:#fff;font:700 .95rem var(--body,inherit);box-shadow:0 6px 18px rgba(237,28,36,.35);cursor:pointer}
+.bfab[hidden]{display:none}
+.bfab .bico{width:1.35em;height:1.35em}
+.bfab .bnum{background:#fff;color:#C8151C;border-radius:999px;min-width:24px;height:24px;padding:0 7px;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem}
+.bfab.pop{animation:bpop .45s ease}
+@keyframes bpop{0%{transform:scale(1)}40%{transform:scale(1.12)}100%{transform:scale(1)}}
+.btoast{position:fixed;left:50%;bottom:140px;transform:translateX(-50%);z-index:40;background:#0A4F80;color:#fff;border-radius:12px;padding:10px 16px;font-weight:600;box-shadow:0 8px 24px rgba(10,40,70,.3);display:flex;gap:12px;align-items:center;max-width:92vw}
+.btoast[hidden]{display:none}
+.btoast button{background:#fff;color:#0A4F80;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}
+/* Basket list */
+.modal{z-index:80}#orderModal .box{max-width:620px}
+.bklist{margin:6px 0 8px;border-top:1px solid #E3ECF4}
+.bkrow{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:12px 0;border-bottom:1px solid #E3ECF4;align-items:center}
+.bkrow .bkname{font-weight:700;color:#1B2A38}
+.bkrow .bkeach{display:block;font-size:.85rem;color:#5B6B7A;font-weight:500}
+.bkrow .bkline{font-weight:700;color:#0A4F80;text-align:right;white-space:nowrap}
+.bkrow .bkctl{display:flex;align-items:center;gap:10px;grid-column:1/-1}
+.bkrow .bkctl .qstep button,.bkrow .bkctl .qstep input{height:34px}
+.bkrm{background:none;border:0;color:#C8151C;font-weight:600;cursor:pointer;padding:6px;text-decoration:underline}
+.bkempty{padding:18px 0;color:#5B6B7A}
+.bksum{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 14px;margin:4px 0 14px;border-radius:12px;background:#EEF4FA}
+.bksum[hidden],#orderForm[hidden]{display:none}
+.bksum b{font-size:1.25rem;color:#0A4F80}
+/* Phone menu: each group opens and closes */
+@media (max-width:1079px){
+  header.site.nx .ngroup{padding:2px 0;margin-top:2px}
+  header.site.nx .nlab{pointer-events:auto;cursor:pointer;display:flex;align-items:center;width:100%;margin:0;padding:13px 12px;border-radius:12px;font-size:.84rem}
+  header.site.nx .nlab:active,header.site.nx .ngroup.mopen .nlab{background:#FDEEEE}
+  header.site.nx .nlab::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  header.site.nx .ngroup.mopen .nlab::after{transform:rotate(225deg) translateY(-1px)}
+  header.site.nx .nmenu{display:none;padding:4px 0 6px 8px}
+  header.site.nx .ngroup.mopen .nmenu{display:block}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F75BC"/><stop offset=".55" stop-color="#0F75BC"/><stop offset="1" stop-color="#ED1C24"/></linearGradient></defs></svg>
@@ -1086,7 +1136,7 @@ header.site.nx .hslogan{display:none !important}
         <a href="/airport"><b>Airport transfers</b><small>Pickup and drop-off</small></a>
         <a href="/build"><b>Build with us</b><small>Construction contracting</small></a>
       </div></div>
-      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false">Online Market</button><div class="nmenu">
+      <div class="ngroup"><button type="button" class="nlab" aria-expanded="false"><svg class="bico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18l-2.2 10.5H5.2z"/><path d="M7.5 9.5 12 3.5l4.5 6"/><path d="M9.5 13.5v3.5M12 13.5v3.5M14.5 13.5v3.5"/></svg>Online Market</button><div class="nmenu">
         <a href="/market"><b>Shop the Online Market</b><small>Land, houses, cars and produce</small></a>
         <a href="/sell"><b>Sell with us</b><small>We check it, then list it</small></a>
       </div></div>
@@ -1772,7 +1822,7 @@ header.site.nx .hslogan{display:none !important}
   <div class="wrap">
     <div class="mtop">
       <div>
-        <h1 class="display" style="font-size:clamp(2rem,4.6vw,3.2rem);margin:0">THEHASA Online Market</h1>
+        <h1 class="display mtitle" style="font-size:clamp(2rem,4.6vw,3.2rem);margin:0"><svg class="bico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18l-2.2 10.5H5.2z"/><path d="M7.5 9.5 12 3.5l4.5 6"/><path d="M9.5 13.5v3.5M12 13.5v3.5M14.5 13.5v3.5"/></svg><span>THEHASA Online Market</span></h1>
         <p class="sub" style="margin:8px 0 0">Kitchenware, fashion, building and plumbing materials, furniture, car spares, electronics and more, plus land, houses and vehicles from checked owners. Delivered in Uganda and to the DRC.</p>
       </div>
       <div class="mcur" role="group" aria-label="Show prices in">
@@ -2298,6 +2348,8 @@ header.site.nx .hslogan{display:none !important}
 </footer>
 
 <a class="wa" href="https://wa.me/256789372627" aria-label="WhatsApp us on +256 789 372 627">WhatsApp us</a>
+<button type="button" class="bfab" id="bFab" hidden aria-label="Open your basket"><svg class="bico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18l-2.2 10.5H5.2z"/><path d="M7.5 9.5 12 3.5l4.5 6"/><path d="M9.5 13.5v3.5M12 13.5v3.5M14.5 13.5v3.5"/></svg><span>Basket</span><span class="bnum" id="bNum" translate="no">0</span></button>
+<div class="btoast" id="bToast" role="status" aria-live="polite" hidden><span>Added to your basket</span><button type="button" id="bToastGo">View basket</button></div>
 
 <div class="modal" id="buyModal" role="dialog" aria-modal="true" aria-labelledby="buyTitle">
   <div class="box chooser">
@@ -2359,18 +2411,18 @@ header.site.nx .hslogan{display:none !important}
 
 <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orTitle">
   <div class="box" style="max-height:92vh;overflow:auto">
-    <h3 id="orTitle" style="margin-top:0">Order this item</h3>
-    <p class="hint" style="margin-top:0"><b id="orItem"></b><br><span id="orUnit"></span></p>
+    <h3 id="orTitle" style="margin-top:0;display:flex;align-items:center;gap:8px"><svg class="bico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18l-2.2 10.5H5.2z"/><path d="M7.5 9.5 12 3.5l4.5 6"/><path d="M9.5 13.5v3.5M12 13.5v3.5M14.5 13.5v3.5"/></svg><span>Your basket</span></h3>
+    <p class="hint" style="margin-top:0">Add as many items as you need, then place one order for all of them.</p>
+    <div class="bklist" id="bkList"></div>
+    <div class="bksum" id="bkSum"><span>Order total</span><b id="bkTotal"></b></div>
     <form id="orderForm" class="demo-form" data-kind="Market order" novalidate>
-      <label for="orRef" hidden>Item reference</label><input type="hidden" id="orRef">
-      <label for="orName2" hidden>Item</label><input type="hidden" id="orName2">
-      <label for="orPrice" hidden>Price each (UGX)</label><input type="hidden" id="orPrice">
+      <label for="orItems" hidden>Items ordered</label><input type="hidden" id="orItems">
+      <label for="orCount" hidden>Number of items</label><input type="hidden" id="orCount">
       <label for="orTotal" hidden>Order total</label><input type="hidden" id="orTotal">
       <div class="row">
-        <div class="field"><label for="orQty">Quantity</label><input id="orQty" type="number" min="1" value="1" inputmode="numeric"></div>
         <div class="field"><label for="orCur">Pay in</label><select id="orCur"><option value="UGX">Uganda shillings (UGX)</option><option value="USD">US dollars (USD)</option></select></div>
       </div>
-      <p class="ortotal" id="orShow"></p>
+      <p class="hint" id="orShow" style="margin-top:-6px">Delivery cost is confirmed with you before you pay.</p>
       <div class="row">
         <div class="field"><label for="orName">Your full name</label><input id="orName" required autocomplete="name"></div>
         <div class="field"><label for="orPhone">Phone or WhatsApp</label><input id="orPhone" type="tel" required autocomplete="tel" placeholder="+256 or +243 ..."></div>
@@ -2382,7 +2434,7 @@ header.site.nx .hslogan{display:none !important}
       <div class="field" id="orSpotF"><label for="orSpot">Delivery point</label><input id="orSpot" placeholder="e.g. Kasonga trading centre, or the Hoima taxi stage"><div class="hint">The nearest village, trading centre, or bus or taxi stop. We call you when it arrives there.</div></div>
       <div class="field"><label for="orPay">How would you like to pay?</label><select id="orPay"><option>Pay before delivery, to the company account</option><option>Pay on delivery</option><option>Agree the method with THEHASA</option></select><div class="hint">There are no card payments on this website. We call you to confirm the price, delivery cost and date before you pay.</div></div>
       <div class="field"><label for="orMsg">Anything else? (optional)</label><textarea id="orMsg" placeholder="Colour, size, delivery time"></textarea></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn red" type="submit">Send my order</button><button class="btn alt small" type="button" id="orClose">Close</button></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn red" type="submit">Place order</button><button class="btn alt small" type="button" id="orClose">Continue shopping</button></div>
       <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
     </form>
   </div>
@@ -2390,14 +2442,14 @@ header.site.nx .hslogan{display:none !important}
 
 <div class="modal" id="askModal" role="dialog" aria-modal="true" aria-labelledby="askTitle">
   <div class="box">
-    <h3 id="askTitle">Ask about this listing</h3>
+    <h3 id="askTitle">Request to buy</h3>
     <p class="hint" style="margin-top:0">Reference <b id="askRef"></b>. THEHASA will call you and arrange a viewing.</p>
     <form id="askForm" class="demo-form" data-kind="Market enquiry" novalidate>
       <label for="akRef" hidden>Listing reference</label><input type="hidden" id="akRef">
       <div class="field"><label for="akName">Your name</label><input id="akName" required></div>
       <div class="field"><label for="akPhone">Phone</label><input id="akPhone" type="tel" required></div>
       <div class="field"><label for="akMsg">Question (optional)</label><textarea id="akMsg"></textarea></div>
-      <div style="display:flex;gap:10px"><button class="btn red" type="submit">Send enquiry</button><button class="btn alt small" type="button" id="askClose">Close</button></div>
+      <div style="display:flex;gap:10px"><button class="btn red" type="submit">Send my request</button><button class="btn alt small" type="button" id="askClose">Close</button></div>
       <p class="hint pnote">By sending this form, you agree to our <a href="/privacy">privacy notice</a>.</p>
       </form>
   </div>
@@ -2636,7 +2688,7 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     var d = (Array.isArray(both[0]) ? both[0] : []).concat(Array.isArray(both[1]) ? both[1] : []);
     store.live = d.filter(function(l){ return l && l.ref && l.name; });
     store.live.forEach(function(l){ mstate[l.ref] = {enq: l.enquiries || 0, status: l.status === 'sold' ? 'sold' : (l.status === 'removed' ? 'removed' : 'available'), soldAt: l.soldDate ? Date.parse(l.soldDate) : 0, log: []}; });
-    renderMarket(); jumpToItem(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
+    renderMarket(); basketUi(); jumpToItem(); if (window.thehasaManagerRender) { window.thehasaManagerRender(); }
   }).catch(function(){});
   function st(ref){ if (!mstate[ref]) { mstate[ref] = {enq:0, status:'available', soldAt:0, log:[]}; } return mstate[ref]; }
   function visible(l){ var s = st(l.ref); if (s.status === 'removed') { return false; } if (s.status === 'sold' && Date.now() - s.soldAt > SOLD_DAYS*DAY) { return false; } return true; }
@@ -2664,13 +2716,14 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
       '<div class="pbody"><span class="pprice">' + esc(money(u, CUR)) + '</span>' + (u ? '<span class="palt">' + esc(money(u, other(CUR))) + '</span>' : '') +
       '<h3><button type="button" data-open="' + esc(l.ref) + '">' + esc(l.name) + '</button></h3>' +
       '<span class="pmeta">' + esc(subOf(l) || c.name) + (l.district ? ' &middot; ' + esc(l.district) : '') + '</span>' +
-      (sold ? '' : (c.type === 'shop' ? '<button class="btn small red" type="button" data-order="' + esc(l.ref) + '">Order</button>' : '<button class="btn small" type="button" data-ask="' + esc(l.ref) + '">Ask about this</button>')) +
+      (sold ? '' : (c.type === 'shop' ? addBtn(l.ref) : '<button class="btn small" type="button" data-ask="' + esc(l.ref) + '">Request to buy</button>')) +
       '</div></article>';
   }
   function wireCards(box){
     setupSlides(box);
     box.querySelectorAll('[data-open]').forEach(function(b){ b.addEventListener('click', function(){ var sl = b.querySelector('.pslides'); if (sl && sl.dataset.swiped && Date.now() - sl.dataset.swiped < 500) { return; } openItem(b.getAttribute('data-open')); }); });
     box.querySelectorAll('[data-order]').forEach(function(b){ b.addEventListener('click', function(){ openOrder(b.getAttribute('data-order')); }); });
+    box.querySelectorAll('[data-add]').forEach(function(b){ b.addEventListener('click', function(){ addToBasket(b.getAttribute('data-add'), 1, true); }); });
     box.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.getAttribute('data-ask')); }); });
     box.querySelectorAll('[data-cat]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); goCat(b.getAttribute('data-cat'), ''); }); });
   }
@@ -2762,7 +2815,10 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     document.getElementById('imMeta').textContent = [c.name, subOf(l), l.cond, l.unit ? 'Sold per ' + l.unit.toLowerCase() : '', l.details, (l.area ? l.area + ', ' : '') + (l.district ? l.district + ' District' : '')].filter(function(x){ return x && String(x).trim() && x !== ', '; }).join(' · ');
     document.getElementById('imDesc').textContent = l.desc || '';
     document.getElementById('imRef').innerHTML = '<span>Ref</span> ' + esc(l.ref) + (l.example ? ' &middot; <span>Example only</span>' : '');
-    document.getElementById('imAct').innerHTML = sold ? '<p class="alert warn">This item has been sold.</p>' : (c.type === 'shop' ? '<button class="btn red" type="button" data-order="' + esc(ref) + '">Order this item</button>' : '<button class="btn" type="button" data-ask="' + esc(ref) + '">Ask about this listing</button>');
+    document.getElementById('imAct').innerHTML = sold ? '<p class="alert warn">This item has been sold.</p>' : (c.type === 'shop' ? '<div class="imact"><span class="qstep"><button type="button" data-q="-1" aria-label="Fewer">&minus;</button><input id="imQty" type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Quantity"><button type="button" data-q="1" aria-label="More">+</button></span><button class="btn red" type="button" id="imAdd">' + BASKET_SVG + '<span>Add to basket</span></button><button class="btn alt" type="button" id="imNow">Order now</button></div>' : '<button class="btn" type="button" data-ask="' + esc(ref) + '">Request to buy</button>');
+    if (!sold && c.type === 'shop') { var iq = document.getElementById('imQty'); document.querySelectorAll('#imAct [data-q]').forEach(function(b){ b.addEventListener('click', function(){ iq.value = Math.min(999, Math.max(1, (parseInt(iq.value, 10) || 1) + Number(b.getAttribute('data-q')))); }); });
+      document.getElementById('imAdd').addEventListener('click', function(){ addToBasket(ref, parseInt(iq.value, 10) || 1, true); closeItem(); });
+      document.getElementById('imNow').addEventListener('click', function(){ addToBasket(ref, parseInt(iq.value, 10) || 1, false); openOrder(); }); }
     wireCards(document.getElementById('imAct'));
     im.classList.add('open'); document.documentElement.style.overflow = 'hidden'; im.scrollTop = 0;
     clearInterval(imTimer); var pics = document.getElementById('imPics'), stop = function(){ clearInterval(imTimer); };
@@ -2771,29 +2827,70 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
   document.getElementById('imClose').addEventListener('click', closeItem);
   im.addEventListener('click', function(e){ if (e.target === im) { closeItem(); } });
 
-  // Order form (goes to the office like every other form, with a PDF copy)
-  var om = document.getElementById('orderModal'), cur = null;
-  function orderTotals(){
-    if (!cur) { return; }
-    var q = Math.max(1, parseInt(document.getElementById('orQty').value, 10) || 1), u = ugxOf(cur), pay = document.getElementById('orCur').value;
-    var t = u * q;
-    document.getElementById('orShow').innerHTML = u ? '<span>Total:</span> <b>' + esc(money(t, pay)) + '</b> <span class="hint">(' + esc(money(t, other(pay))) + ')</span><br><span class="hint">Delivery cost is confirmed with you before you pay.</span>' : '<span class="hint">We will call you with the price.</span>';
-    document.getElementById('orTotal').value = u ? money(t, 'UGX') + ' (about ' + money(t, 'USD') + ' at 1 USD = UGX ' + Math.round(FX.usd) + ')' : 'Price on request';
+  // Basket: many items, one order. Kept on this phone or computer until the order is placed.
+  var BASKET_SVG = '<svg class="bico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18l-2.2 10.5H5.2z"/><path d="M7.5 9.5 12 3.5l4.5 6"/><path d="M9.5 13.5v3.5M12 13.5v3.5M14.5 13.5v3.5"/></svg>';
+  var om = document.getElementById('orderModal'), basket = [];
+  try { basket = JSON.parse(localStorage.getItem('thehasaBasket') || '[]').filter(function(x){ return x && x.ref && x.qty > 0; }); } catch (e) { basket = []; }
+  function saveBasket(){ try { localStorage.setItem('thehasaBasket', JSON.stringify(basket)); } catch (e) {} }
+  function inBasket(ref){ for (var i = 0; i < basket.length; i++) { if (basket[i].ref === ref) { return basket[i]; } } return null; }
+  function addBtn(ref){ var b = inBasket(ref); return '<button class="btn small red addb' + (b ? ' inb' : '') + '" type="button" data-add="' + esc(ref) + '">' + BASKET_SVG + (b ? '<span>In basket</span> <span translate="no">(' + b.qty + ')</span>' : '<span>Add to basket</span>') + '</button>'; }
+  function lines(){ return basket.map(function(x){ var l = byRef(x.ref); return l && st(l.ref).status === 'available' ? {l: l, qty: x.qty} : null; }).filter(Boolean); }
+  var toastT;
+  function addToBasket(ref, qty, toast){
+    var l = byRef(ref); if (!l) { return; }
+    var b = inBasket(ref); qty = Math.max(1, Math.min(999, qty || 1));
+    if (b) { b.qty = Math.min(999, b.qty + qty); } else { basket.push({ref: ref, qty: qty}); }
+    saveBasket(); basketUi(); renderMarket();
+    var f = document.getElementById('bFab'); f.classList.remove('pop'); void f.offsetWidth; f.classList.add('pop');
+    if (toast) { var t = document.getElementById('bToast'); t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function(){ t.hidden = true; }, 3000); }
+  }
+  function setQty(ref, q){ var b = inBasket(ref); if (!b) { return; } if (q < 1) { basket = basket.filter(function(x){ return x.ref !== ref; }); } else { b.qty = Math.min(999, q); } saveBasket(); basketUi(); renderMarket(); }
+  function basketUi(){
+    var ls = lines(), n = ls.reduce(function(a, x){ return a + x.qty; }, 0);
+    var f = document.getElementById('bFab'); if (f) { f.hidden = !n; document.getElementById('bNum').textContent = n; }
+    if (!om.classList.contains('open')) { return; }
+    var pay = document.getElementById('orCur').value || CUR, total = 0, priced = true;
+    document.getElementById('bkList').innerHTML = ls.length ? ls.map(function(x){
+      var u = ugxOf(x.l), t = u * x.qty; total += t; if (!u) { priced = false; }
+      return '<div class="bkrow"><div><span class="bkname">' + esc(x.l.name) + '</span><span class="bkeach">' + esc(money(u, pay)) + (x.l.unit ? ' / ' + esc(x.l.unit.toLowerCase()) : '') + ' &middot; <span>Ref</span> ' + esc(x.l.ref) + '</span></div>' +
+        '<div class="bkline">' + esc(u ? money(t, pay) : 'Price on request') + '</div>' +
+        '<div class="bkctl"><span class="qstep"><button type="button" data-bq="' + esc(x.l.ref) + '" data-d="-1" aria-label="Fewer">&minus;</button><input type="number" min="1" max="999" value="' + x.qty + '" data-bi="' + esc(x.l.ref) + '" aria-label="Quantity" inputmode="numeric"><button type="button" data-bq="' + esc(x.l.ref) + '" data-d="1" aria-label="More">+</button></span><button type="button" class="bkrm" data-brm="' + esc(x.l.ref) + '">Remove</button></div></div>';
+    }).join('') : '<p class="bkempty">Your basket is empty. Choose items in the Online Market and press Add to basket.</p>';
+    document.getElementById('bkTotal').innerHTML = ls.length ? esc(money(total, pay)) + (priced ? '' : ' <small>+ <span>items priced on request</span></small>') : esc(money(0, pay) || '');
+    document.getElementById('bkSum').hidden = !ls.length;
+    document.getElementById('orderForm').hidden = !ls.length;
+    document.querySelectorAll('#bkList [data-bq]').forEach(function(b){ b.addEventListener('click', function(){ var r = b.getAttribute('data-bq'), x = inBasket(r); if (x) { setQty(r, x.qty + Number(b.getAttribute('data-d'))); } }); });
+    document.querySelectorAll('#bkList [data-bi]').forEach(function(i){ i.addEventListener('change', function(){ setQty(i.getAttribute('data-bi'), parseInt(i.value, 10) || 0); }); });
+    document.querySelectorAll('#bkList [data-brm]').forEach(function(b){ b.addEventListener('click', function(){ setQty(b.getAttribute('data-brm'), 0); }); });
+    document.getElementById('orItems').value = ls.map(function(x, i){ var u = ugxOf(x.l); return (i + 1) + '. ' + x.l.name + ' (Ref ' + x.l.ref + '): quantity ' + x.qty + (u ? ', ' + money(u, 'UGX') + (x.l.unit ? ' per ' + x.l.unit.toLowerCase() : ' each') + ', line total ' + money(u * x.qty, 'UGX') : ', price on request'); }).join('\n');
+    document.getElementById('orCount').value = ls.length + (ls.length === 1 ? ' item, ' : ' different items, ') + n + ' in total';
+    document.getElementById('orTotal').value = total ? money(total, 'UGX') + ' (about ' + money(total, 'USD') + ' at 1 USD = UGX ' + Math.round(FX.usd) + ')' + (priced ? '' : ', plus items priced on request') : 'Price on request';
   }
   function openOrder(ref){
-    var l = byRef(ref); if (!l) { return; }
-    closeItem(); cur = l;
-    document.getElementById('orItem').textContent = l.name;
-    document.getElementById('orUnit').textContent = money(ugxOf(l), CUR) + (l.unit ? ' / ' + l.unit.toLowerCase() : '') + ' · Ref ' + l.ref;
-    document.getElementById('orRef').value = l.ref; document.getElementById('orName2').value = l.name; document.getElementById('orPrice').value = ugxOf(l) || '';
-    document.getElementById('orCur').value = CUR; document.getElementById('orQty').value = 1; orWhere(); orderTotals();
-    om.classList.add('open'); document.getElementById('orQty').focus();
+    if (ref) { addToBasket(ref, 1, false); }
+    closeItem(); document.getElementById('bToast').hidden = true;
+    document.getElementById('orCur').value = CUR; orWhere();
+    om.classList.add('open'); document.documentElement.style.overflow = 'hidden'; om.querySelector('.box').scrollTop = 0; basketUi();
   }
+  window.thehasaOpenBasket = openOrder;
+  function closeBasket(){ om.classList.remove('open'); document.documentElement.style.overflow = ''; }
   function orWhere(){ var c = /collect/i.test(document.getElementById('orWhere').value); document.getElementById('orTownF').hidden = c; document.getElementById('orSpotF').hidden = c; document.getElementById('orSpot').required = !c; }
   document.getElementById('orWhere').addEventListener('change', orWhere); orWhere();
-  ['orQty','orCur'].forEach(function(id){ document.getElementById(id).addEventListener('input', orderTotals); document.getElementById(id).addEventListener('change', orderTotals); });
-  document.getElementById('orClose').addEventListener('click', function(){ om.classList.remove('open'); });
-  document.getElementById('orderForm').addEventListener('submit', function(){ orderTotals(); if (cur && document.getElementById('orName').value.trim() && document.getElementById('orPhone').value.trim() && (!document.getElementById('orSpot').required || document.getElementById('orSpot').value.trim())) { act(cur.ref, 'enquiry', 'website'); om.classList.remove('open'); } }, true);
+  document.getElementById('orCur').addEventListener('change', basketUi);
+  document.getElementById('orClose').addEventListener('click', closeBasket);
+  om.addEventListener('click', function(e){ if (e.target === om) { closeBasket(); } });
+  document.getElementById('bFab').addEventListener('click', function(){ openOrder(); });
+  document.getElementById('bToastGo').addEventListener('click', function(){ openOrder(); });
+  window.addEventListener('storage', function(e){ if (e.key === 'thehasaBasket') { try { basket = JSON.parse(e.newValue || '[]'); } catch (x) { basket = []; } basketUi(); renderMarket(); } });
+  document.getElementById('orderForm').addEventListener('submit', function(e){
+    basketUi();
+    var ls = lines();
+    if (!ls.length) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    if (document.getElementById('orName').value.trim() && document.getElementById('orPhone').value.trim() && (!document.getElementById('orSpot').required || document.getElementById('orSpot').value.trim())) {
+      ls.forEach(function(x){ act(x.l.ref, 'enquiry', 'website'); });
+      setTimeout(function(){ basket = []; saveBasket(); basketUi(); renderMarket(); closeBasket(); }, 0);
+    }
+  }, true);
   function openAsk(ref){
     closeItem();
     document.getElementById('askRef').textContent = ref; document.getElementById('akRef').value = ref;
@@ -2815,8 +2912,8 @@ window.addEventListener('load',function(){setTimeout(function(){document.querySe
     act(document.getElementById('askRef').textContent, 'enquiry', 'website');
     document.getElementById('askModal').classList.remove('open');
   }, true);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { closeItem(); om.classList.remove('open'); } });
-  readUrl(); showRate(); renderMarket();
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { closeItem(); om.classList.remove('open'); document.documentElement.style.overflow = ''; } });
+  readUrl(); showRate(); renderMarket(); basketUi();
 
   // ---------- Add an item (sales agents) ----------
   (function(){
@@ -3755,6 +3852,21 @@ r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTo
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeAll(); });
 })();
 
+</script>
+
+<script>
+(function(){
+  // Phone menu: tap a red heading to open its pages; tap again to close. One group open at a time.
+  var narrow = window.matchMedia('(max-width:1079px)');
+  var groups = document.querySelectorAll('header.site.nx .ngroup');
+  function shut(except){ groups.forEach(function(g){ if (g !== except) { g.classList.remove('mopen'); var b = g.querySelector('.nlab'); if (b && narrow.matches) b.setAttribute('aria-expanded','false'); } }); }
+  groups.forEach(function(g){
+    var b = g.querySelector('.nlab'); if (!b) return;
+    b.addEventListener('click', function(){ if (!narrow.matches) return; var o = !g.classList.contains('mopen'); shut(g); g.classList.toggle('mopen', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  });
+  function openCurrent(){ if (!narrow.matches) return; var cur = document.querySelector('header.site.nx .ngroup a[aria-current="page"]'); var g = cur && cur.closest('.ngroup'); if (g && !g.classList.contains('mopen')) { shut(g); g.classList.add('mopen'); var b = g.querySelector('.nlab'); if (b) b.setAttribute('aria-expanded','true'); } }
+  var t = document.getElementById('menuToggle') || document.querySelector('.menu-toggle'); if (t) t.addEventListener('click', function(){ setTimeout(openCurrent, 30); });
+})();
 </script>
 </body>
 </html>
