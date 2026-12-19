@@ -642,7 +642,12 @@ header.site nav a.tohasa{display:none !important}
     </form>
     <div id="staffBox" hidden>
       <div class="stats" id="stats"></div>
-      <h2>Artisans</h2>
+      <div id="verBar" style="margin:14px 0 6px"></div>
+      <p><button class="btn alt small" type="button" id="refreshBtn">Refresh now</button></p>
+      <p class="hint">To verify an artisan after the visit, change Status to Verified in the Academy Google Sheet. This page updates by itself every minute, or press Refresh now.</p>
+      <div class="grp2"><div><h2>By district</h2><div class="tblwrap"><table class="tbl sumt" id="tDist"></table></div></div><div><h2>By trade</h2><div class="tblwrap"><table class="tbl sumt" id="tTrade"></table></div></div></div>
+      <style>.grp2{display:grid;gap:8px 24px;margin:18px 0 8px}@media(min-width:820px){.grp2{grid-template-columns:1fr 1fr}}.sumt td:not(:first-child),.sumt th:not(:first-child){text-align:right;white-space:nowrap;padding-left:6px;padding-right:10px;width:1%}.sumt tr.tot td{font-weight:700;border-top:2px solid #CFDCE8}.sumt small{display:block;color:#5B6B7A;font-weight:400}</style>
+      <h2 style="margin-top:28px">All artisans</h2>
       <div class="tblwrap"><table class="tbl" id="tArt"></table></div>
       <h2 style="margin-top:32px">Attendance</h2>
       <div class="tblwrap"><table class="tbl" id="tAtt"></table></div>
@@ -816,23 +821,46 @@ var WA = '256789372627';
   });
 
   /* ---------- staff ---------- */
-  function table(el, rows, cols){ el.innerHTML = '<thead><tr>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + (rows.length ? rows.map(function(r){ return '<tr>' + cols.map(function(c){ var v = r[c]; if (c === 'Status') { v = '<span class="pill ' + (v === 'Verified' ? 'ok' : v === 'Not approved' ? 'no' : '') + '">' + esc(v || 'Pending') + '</span>'; } else { v = esc(v); } return '<td>' + v + '</td>'; }).join('') + '</tr>'; }).join('') : '<tr><td colspan="' + cols.length + '">No records yet.</td></tr>') + '</tbody>'; }
-  function openStaff(pin){
-    fetch(API_URL + '?action=staff&pin=' + encodeURIComponent(pin)).then(function(r){ return r.json(); }).then(function(d){
+  function table(el, rows, cols){ el.innerHTML = '<thead><tr>' + cols.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + (rows.length ? rows.map(function(r){ return '<tr>' + cols.map(function(c){ var v = r[c]; if (c === 'Status') { var k = stKind(v); v = '<span class="pill ' + (k === 'ver' ? 'ok' : k === 'no' ? 'no' : '') + '">' + esc(String(v || '').trim() || 'Pending') + '</span>'; } else { v = esc(v); } return '<td>' + v + '</td>'; }).join('') + '</tr>'; }).join('') : '<tr><td colspan="' + cols.length + '">No records yet.</td></tr>') + '</tbody>'; }
+  function stKind(v){ var t = String(v || '').trim().toLowerCase(); return t === 'verified' ? 'ver' : /^not\s*(verified|approved)$/.test(t) ? 'no' : 'pend'; }
+  var staffPin = '', staffT = null;
+  // District is typed by the artisan, so 'kikuube', 'Kikuube District ' and 'KIKUUBE' are counted together.
+  function normDistrict(v){ var t = String(v || '').replace(/\bdistrict\b/ig, '').replace(/\s+/g, ' ').trim(); if (!t) { return 'Not given'; } return t.toLowerCase().replace(/(^|[\s-])([a-z])/g, function(m, a, b){ return a + b.toUpperCase(); }); }
+  function normPlace(v){ var t = String(v || '').replace(/\b(refugee\s+)?settlement\b/ig, '').replace(/\s+/g, ' ').trim(); return t ? t.toLowerCase().replace(/(^|[\s-])([a-z])/g, function(m, a, b){ return a + b.toUpperCase(); }) : ''; }
+  function summary(el, A, key, norm, places){
+    var g = {}; A.forEach(function(a){ var k = norm(a[key]); var r = g[k] || (g[k] = {n: 0, v: 0, p: {}}); r.n++; if (stKind(a.Status) === 'ver') { r.v++; } if (places) { var pl = normPlace(a.Location); if (pl) { r.p[pl] = (r.p[pl] || 0) + 1; } } });
+    var ks = Object.keys(g).sort(function(a, b){ return g[b].n - g[a].n || a.localeCompare(b); });
+    var tv = 0; ks.forEach(function(k){ tv += g[k].v; });
+    el.innerHTML = '<thead><tr><th>' + esc(key) + '</th><th>All</th><th>Verified</th><th>Left</th></tr></thead><tbody>' + (ks.length ? ks.map(function(k){ var r = g[k], pl = Object.keys(r.p).sort(function(a, b){ return r.p[b] - r.p[a]; }); return '<tr><td>' + esc(k) + (pl.length ? '<small>' + esc(pl.slice(0, 4).map(function(x){ return x + ' (' + r.p[x] + ')'; }).join(', ') + (pl.length > 4 ? ' and ' + (pl.length - 4) + ' more' : '')) + '</small>' : '') + '</td><td>' + r.n + '</td><td>' + r.v + '</td><td>' + (r.n - r.v) + '</td></tr>'; }).join('') + '<tr class="tot"><td>Total</td><td>' + A.length + '</td><td>' + tv + '</td><td>' + (A.length - tv) + '</td></tr>' : '<tr><td colspan="4">No records yet.</td></tr>') + '</tbody>';
+  }
+  function openStaff(pin, quiet){
+    staffPin = pin;
+    var rb = document.getElementById('refreshBtn'); if (rb) { rb.disabled = true; rb.textContent = 'Updating...'; }
+    fetch(API_URL + '?action=staff&pin=' + encodeURIComponent(pin) + '&t=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.json(); }).then(function(d){
       if (!d.ok) { var er = document.getElementById('pinErr'); er.textContent = d.locked ? 'Too many wrong tries. Wait 15 minutes, then try again.' : 'That PIN did not work. Try again.'; er.hidden = false; try { sessionStorage.removeItem('dmamPin'); } catch (x) {} return; }
       try { sessionStorage.setItem('dmamPin', pin); } catch (x) {}
       document.getElementById('pinForm').hidden = true; document.getElementById('staffBox').hidden = false;
       var A = d.artisans || [], T = d.attendance || [], R = d.quiz || [];
-      var ver = A.filter(function(a){ return a.Status === 'Verified'; }).length, passed = R.filter(function(q){ return q.Passed === 'Yes'; }).length;
-      var trades = {}; A.forEach(function(a){ trades[a.Trade] = 1; });
-      document.getElementById('stats').innerHTML = '<div><b>' + A.length + '</b><span>artisans registered</span></div><div><b>' + ver + '</b><span>verified</span></div><div><b>' + Object.keys(trades).length + '</b><span>trades</span></div><div><b>' + passed + '</b><span>quizzes passed</span></div>';
+      var ver = A.filter(function(a){ return stKind(a.Status) === 'ver'; }).length, no = A.filter(function(a){ return stKind(a.Status) === 'no'; }).length, pend = A.length - ver - no;
+      var passed = R.filter(function(q){ return String(q.Passed).trim().toLowerCase() === 'yes'; }).length;
+      var trades = {}; A.forEach(function(a){ if (a.Trade) { trades[String(a.Trade).trim().toLowerCase()] = 1; } });
+      var pc = A.length ? Math.round(ver * 100 / A.length) : 0;
+      document.getElementById('stats').innerHTML = '<div><b>' + A.length + '</b><span>artisans registered</span></div><div><b>' + ver + ' <small style="font-size:.5em;font-weight:600">of ' + A.length + '</small></b><span>verified (' + pc + '%)</span></div><div><b style="color:#C8151C">' + pend + '</b><span>still to visit and verify</span></div><div><b>' + Object.keys(trades).length + '</b><span>trades</span></div><div><b>' + passed + '</b><span>quizzes passed</span></div>' + (no ? '<div><b>' + no + '</b><span>not verified</span></div>' : '');
+      document.getElementById('verBar').innerHTML = '<div style="height:12px;border-radius:99px;background:#E3ECF4;overflow:hidden"><div style="height:100%;width:' + pc + '%;background:#1F8A4C"></div></div><p class="hint" style="margin:6px 0 0">' + ver + ' of ' + A.length + ' artisans verified. Updated at ' + new Date().toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}) + '.</p>';
+      var order = {pend: 0, no: 1, ver: 2}; A = A.slice().sort(function(a, b){ return order[stKind(a.Status)] - order[stKind(b.Status)]; });
+      summary(document.getElementById('tDist'), A, 'District', normDistrict, true);
+      summary(document.getElementById('tTrade'), A, 'Trade', function(v){ return String(v || '').trim() || 'Not given'; }, false);
       table(document.getElementById('tArt'), A, ['Ref','Received','Full name','Phone','Trade','District','Location','Years of experience','Gender','Status']);
       table(document.getElementById('tAtt'), T, ['Received','Ref','Class']);
       table(document.getElementById('tQuiz'), R, ['Received','Ref','Module','Score','Percent','Passed']);
-    }).catch(function(){ var er = document.getElementById('pinErr'); er.textContent = 'No connection. Check the internet and try again.'; er.hidden = false; });
+      clearInterval(staffT); staffT = setInterval(function(){ if (!document.hidden && !document.getElementById('staffBox').hidden) { openStaff(staffPin, true); } }, 60000);
+    }).catch(function(){ if (quiet) { return; } var er = document.getElementById('pinErr'); er.textContent = 'No connection. Check the internet and try again.'; er.hidden = false; })
+    .then(function(){ var rb = document.getElementById('refreshBtn'); if (rb) { rb.disabled = false; rb.textContent = 'Refresh now'; } });
   }
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden && staffPin && !document.getElementById('staffBox').hidden) { openStaff(staffPin, true); } });
+  document.getElementById('refreshBtn').addEventListener('click', function(){ if (staffPin) { openStaff(staffPin, true); } });
   document.getElementById('pinForm').addEventListener('submit', function(e){ e.preventDefault(); document.getElementById('pinErr').hidden = true; if (!API_URL) { document.getElementById('pinErr').textContent = 'Staff records open once the Academy is linked to the company Google account.'; document.getElementById('pinErr').hidden = false; return; } openStaff(document.getElementById('pin').value); document.getElementById('pin').value = ''; });
-  document.getElementById('lockBtn').addEventListener('click', function(){ try { sessionStorage.removeItem('dmamPin'); } catch (x) {} document.getElementById('staffBox').hidden = true; document.getElementById('pinForm').hidden = false; });
+  document.getElementById('lockBtn').addEventListener('click', function(){ try { sessionStorage.removeItem('dmamPin'); } catch (x) {} document.getElementById('staffBox').hidden = true; document.getElementById('pinForm').hidden = false; staffPin = ''; clearInterval(staffT); });
   try { var sp = sessionStorage.getItem('dmamPin'); if (sp && API_URL) { openStaff(sp); } } catch (x) {}
 
   /* ---------- offline ---------- */
