@@ -271,6 +271,24 @@ nav.main .ddmenu a{display:block;white-space:normal;border-radius:10px;padding:9
   nav.main{gap:8px}
 }
 .tohold{border-bottom:1px solid var(--line);font-size:13px;position:relative;z-index:21;background:#fff}.tohold .in{max-width:1360px;margin:0 auto;padding:6px 20px;display:flex}.tohold a{text-decoration:none;color:#C8151C;padding:4px 12px;border-radius:999px;background:linear-gradient(135deg,rgba(15,117,188,.10),rgba(237,28,36,.10));white-space:nowrap}.tohold a b{color:#0F75BC}
+.abar .in{max-width:1360px;margin:0 auto;padding:7px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.abar .tsoc{display:flex;align-items:center;gap:16px}
+.abar .tsoc a{display:inline-flex;color:#fff;opacity:.92;background:none;padding:0;border-radius:0}
+.abar .tsoc a:hover{opacity:1;color:#9fd3f5}
+.abar .tsoc svg{width:18px;height:18px;fill:currentColor}
+.abar .tlang{display:inline-flex;gap:6px}
+.abar button{background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:3px 12px;font:600 12.5px var(--font);min-height:28px;cursor:pointer}
+.abar button[aria-pressed="true"]{background:#fff;color:#0A4F80;border-color:#fff}
+.abar .ls{display:none}
+@media (max-width:640px){.abar .in{padding:7px 14px;gap:8px}.abar .tsoc{gap:13px}.abar .tsoc svg{width:16px;height:16px}.abar .tlang{gap:4px}.abar button{padding:2px 8px;min-height:26px}.abar .ln{display:none}.abar .ls{display:inline}}
+@media (min-width:1161px) and (max-width:1260px){nav.main a,nav.main .ddbtn{font-size:.8rem !important;padding:7px 7px !important}}
+@media (min-width:1261px){nav.main a,nav.main .ddbtn{font-size:.9rem !important;padding:8px 10px !important}}
+@media (min-width:1161px){nav.main a,nav.main .ddbtn{font-size:.86rem;padding:8px 9px}nav.main{gap:2px !important;margin-left:16px !important}.bword small{max-width:190px;white-space:normal;display:block}}
+footer.site .social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:340px;margin-top:8px}
+footer.site .social a{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 12px 7px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#fff;font-weight:700;font-size:.88rem;text-decoration:none}
+footer.site .social a:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+footer.site .social svg{width:16px;height:16px;flex:none;fill:#fff}
+html.i18n-loading body{opacity:.6}
 </style>
 <style id="axcss">
 /* ===== D-MAM Academy refresh ===== */
@@ -309,12 +327,24 @@ header.site .brand.nx::before{display:none}
 @media (prefers-reduced-motion:reduce){.axbg img.on{animation:none}.axbg img,.axsub{transition:none}}
 
 .brand.nx .bword b span{font-weight:800}
-header.site nav a.tohasa{display:none !important}
+header.site nav a.tohasa{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #0F75BC;color:#0A4F80;font-weight:700}
+header.site nav a.tohasa::after{content:"\2197";font-size:.85em}
+header.site nav a.tohasa:hover{background:#E8F2FA}
+@media (min-width:1161px){header.site nav a.tohasa .th2{display:block}}
+@media (min-width:1161px){header.site nav a.tohasa{line-height:1.15;font-size:.78rem !important;padding:5px 10px !important;text-align:left;border-radius:14px}}
+@media (max-width:1160px){header.site nav a.tohasa{justify-content:space-between;margin-top:6px}}
 
 </style>
 </head>
 <body>
-<div class="tohold nx"><div class="in"><a href="https://thehasaholdings.com/"><span aria-hidden="true">&#8249;</span> <b>THEHASA Holdings Company Limited</b></a></div></div>
+<div class="tohold nx abar" translate="no"><div class="in"><span class="tsoc">
+      <a href="https://x.com/THEHASA_UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.17h1.7L7.4 4.74H5.58z"/></svg></a>
+      <a href="https://www.facebook.com/share/151ATw43Sjn/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="THEHASA Holdings on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.3 0-3.87 1.4-3.87 3.98v2.22H7.8v3h2.6V21z"/></svg></a>
+      <a href="https://www.youtube.com/@Thehasa-UG" target="_blank" rel="noopener" aria-label="THEHASA Holdings on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+      <a href="https://www.linkedin.com/company/thehasaholdings/" target="_blank" rel="noopener" aria-label="THEHASA Holdings on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+      <a href="https://wa.me/256789372627" target="_blank" rel="noopener" aria-label="WhatsApp THEHASA Holdings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+      <a href="mailto:thehasaholdings@gmail.com" aria-label="Email THEHASA Holdings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></svg></a>
+    </span><span class="tlang langbar"><button type="button" data-lang="en" aria-pressed="true" lang="en"><span class="ln">English</span><span class="ls">EN</span></button><button type="button" data-lang="fr" aria-pressed="false" lang="fr"><span class="ln">Français</span><span class="ls">FR</span></button><button type="button" data-lang="sw" aria-pressed="false" lang="sw"><span class="ln">Kiswahili</span><span class="ls">SW</span></button></span></div></div>
 <header class="site">
   <div class="wrap">
     <a class="brand nx" href="#home" aria-label="D-MAM Academy, home"><img class="bmark" src="img/dmam-mark.svg" alt="" width="56" height="56"><span class="bword"><b>D-MAM <span>Academy</span></b><small>Digital Master Artisan Model, by THEHASA</small></span></a>
@@ -333,7 +363,7 @@ header.site nav a.tohasa{display:none !important}
     <a href="#course-CERT"><b>Certification and Next Steps</b><small>Week 12</small></a></div></div>
   <a href="#classes">Live classes</a>
       <a href="#library">Best practice</a>
-      <a href="https://thehasaholdings.com/" class="tohasa">THEHASA Holdings</a>
+      <a href="https://thehasaholdings.com/" class="tohasa" translate="no" aria-label="THEHASA Holdings Company Limited website"><span class="th1">THEHASA Holdings <span class="th2">Company Limited</span></span></a>
       <a class="cta" href="#register">Register</a>
     </nav>
   </div>
@@ -436,7 +466,7 @@ header.site nav a.tohasa{display:none !important}
       <h2>Where the Academy is going</h2>
       <p>What you see today is the first working version. We are building it in stages, and each stage is tested with real artisans before the next one starts.</p>
       <ol class="roadmap">
-        <li class="now"><b>Now</b><span>Online registration and verification, live classes, Module 1 and its quiz, attendance and quiz records.</span></li>
+        <li class="now"><b>Now</b><span>Online registration and verification, live classes, weekly readings and quizzes, attendance and quiz records.</span></li>
         <li><b>Next</b><span>Learner records kept by artisans on their phones, more modules, recordings in local languages, and supervisor dashboards.</span></li>
         <li><b>Then</b><span>A full web and mobile app that works offline, partner dashboards, and tracking from assessment to employment.</span></li>
         <li><b>Long term</b><span>Regional networks of Master Artisans across Uganda, and other African countries where the demand and the results support it.</span></li>
@@ -455,8 +485,8 @@ header.site nav a.tohasa{display:none !important}
     <ol class="steps">
       <li><div><b>Register</b><span>Fill in the online form with your trade, experience, business and photos of your work. You get a registration number straight away.</span></div></li>
       <li><div><b>Verification</b><span>THEHASA calls you, checks your business and your work, and confirms your place. Your Master Artisan Digital Passport is opened.</span></div></li>
-      <li><div><b>Preparation</b><span>You join live classes on Google Meet and work through the modules on your phone. Each module ends with a short quiz.</span></div></li>
-      <li><div><b>Certification</b><span>When you complete the core modules and pass each quiz, THEHASA certifies you as a D-MAM Certified Master Artisan. The certificate costs UGX 35,000. Partner programmes engage only certified artisans through THEHASA, and the training fee for each learner is agreed with you in writing before any learner is placed.</span></div></li>
+      <li><div><b>Preparation</b><span>You read each week’s reading in the online course, then join live classes on Google Meet. Week 3 ends with a short quiz.</span></div></li>
+      <li><div><b>Certification</b><span>When you complete the core courses and pass the final assessment, THEHASA certifies you as a D-MAM Certified Master Artisan. The certificate costs UGX 35,000. Partner programmes engage only certified artisans through THEHASA, and the training fee for each learner is agreed with you in writing before any learner is placed.</span></div></li>
       <li><div><b>Training learners</b><span>When a partner programme starts, learners are placed with you. You train them in your business, one module at a time, and record attendance and progress. As they master each task, you engage them in paid customer work, so they learn as they earn.</span></div></li>
       <li><div><b>Supervision</b><span>THEHASA supervisors follow progress through the records, coach you by phone or video, and visit your workplace in person.</span></div></li>
       <li><div><b>Assessment and next steps</b><span>THEHASA registers ready learners for national UVTAB assessment through THEHASA Vocational Skills Development Centre (UVTAB centre No. UVT692). You do not need a centre number of your own: UVTAB assessors come to your workshop and assess learners where they trained. THEHASA then supports graduates into work or their own business.</span></div></li>
@@ -539,7 +569,7 @@ header.site nav a.tohasa{display:none !important}
   <div class="wrap" style="max-width:900px">
     <p class="eyebrow">Live classes</p>
     <h1>Join a <span class="grad">live class.</span></h1>
-    <p class="lead">Classes run on Google Meet. Enter your registration number to join: it records your attendance, then opens the class.</p>
+    <p class="lead">Classes run on Google Meet or Zoom. Enter your registration number to join: it records your attendance, then opens the class.</p>
     <div id="classList"><p class="note">Loading classes…</p></div>
     <p class="note" style="margin-top:20px">Missed a class? Its recording is kept in the <a href="#course-CC1">Online course</a>, under the same week, for verified artisans only. Sign in with your registration number to watch it.</p>
   </div>
@@ -555,7 +585,7 @@ header.site nav a.tohasa{display:none !important}
     <div id="crsReader" class="crs-reader" hidden>
       <button type="button" class="btn alt small" id="crsBack">Back to the courses</button>
       <h2 id="crsTitle"></h2>
-      <div id="crsBody" class="crs-body"></div>
+      <div id="crsBody" class="crs-body" translate="no"></div>
       <div id="crsRec" hidden></div>
       <div class="crs-done"><p class="note" id="crsWait"></p><button type="button" class="btn" id="crsMark" disabled>Mark as complete</button> <a class="btn alt" id="crsQuiz" href="#quiz" style="display:none">Take the Week 3 quiz</a></div>
     </div>
@@ -617,7 +647,7 @@ header.site nav a.tohasa{display:none !important}
 </section>
 
 <!-- STAFF -->
-<section class="view" id="v-staff" data-view="staff">
+<section translate="no" class="view" id="v-staff" data-view="staff">
   <div class="wrap">
     <p class="eyebrow">THEHASA staff</p>
     <h1>Academy records</h1>
@@ -647,7 +677,7 @@ header.site nav a.tohasa{display:none !important}
 
 <footer class="site">
   <div class="wrap cols">
-    <div><div class="owner"><a href="https://thehasaholdings.com" aria-label="THEHASA Holdings Company Limited website"><img src="img/logo-full.png" alt="THEHASA Holdings Company Limited" width="150" height="89" loading="lazy"></a></div><h4>Digital Master Artisan Model Academy</h4><p>An academy of THEHASA Holdings Company Limited, Reg. No. 80020002846819.</p><p>Registered office: Block 30, Kasonga Village, Kyangwali Refugee Settlement, Kikuube District, Uganda.</p></div>
+    <div><div class="owner"><a href="https://thehasaholdings.com" aria-label="THEHASA Holdings Company Limited website"><img src="img/logo-full.png" alt="THEHASA Holdings Company Limited" width="150" height="89" loading="lazy"></a></div><h4>Digital Master Artisan Model Academy</h4><p>An academy of THEHASA Holdings Company Limited, Reg. No. 80020002846819.</p><p>Registered office: Block 30, Kasonga Village, Kyangwali Refugee Settlement, Kikuube District, Uganda.</p><h4 style="margin-top:16px">Follow us</h4><div class="social"><a href="https://www.linkedin.com/company/thehasaholdings/" target="_blank" rel="noopener" aria-label="THEHASA on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a><a href="https://www.facebook.com/share/151ATw43Sjn/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="THEHASA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.3 0-3.87 1.4-3.87 3.98v2.22H7.8v3h2.6V21z"/></svg><span>Facebook</span></a><a href="https://x.com/THEHASA_UG" target="_blank" rel="noopener" aria-label="THEHASA on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.17h1.7L7.4 4.74H5.58z"/></svg><span>X</span></a><a href="https://www.youtube.com/@Thehasa-UG" target="_blank" rel="noopener" aria-label="THEHASA on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg><span>YouTube</span></a></div></div>
     <div><h4>Contact</h4><p><a href="tel:+256789372627">+256 789 372 627</a></p><p><a href="https://wa.me/256789372627">WhatsApp us</a></p><p><a href="mailto:thehasaholdings@gmail.com">thehasaholdings@gmail.com</a></p></div>
     <div><h4>Links</h4><p><a href="https://thehasaholdings.com">thehasaholdings.com</a></p><p><a href="https://thehasaholdings.com/tvet">TVET Services</a></p><p><a href="https://thehasaholdings.com/privacy">Privacy and Terms</a></p></div>
   </div>
@@ -693,6 +723,8 @@ var WA = '256789372627';
     return fetch(u).then(function(r){ return r.json(); }).catch(function(){ return {ok:false, msg:'No internet connection. Please try again.'}; });
   }
   function find(id){ return status && status.filter(function(c){ return c.id === id; })[0]; }
+  function TTL(it){ var T = window.DMAM_TITLES || {en:{}}; return T.en[it.week] || (it.title && (it.title.en || it.title)) || ''; }
+  document.addEventListener('thehasalang', function(){ if (!reader.hidden && curWeek && token) { openReading(curWeek); } else if (!list.hidden) { draw(); } });
   function inner(c){
     if (!token) {
       var me = null; try { me = JSON.parse(localStorage.getItem('dmamMe') || 'null'); } catch (x) {}
@@ -703,7 +735,7 @@ var WA = '256789372627';
     var s = find(c.id); if (!s) { return '<p class="note">This course is not ready yet.</p>'; }
     return '<ul class="rd">' + s.items.map(function(it){
       var mark = it.status === 'done' ? '\u2713' : (it.status === 'locked' ? '\uD83D\uDD12' : it.week);
-      var label = 'Week ' + it.week + ': ' + esc(it.title) + (it.rec ? ' <small>(with class recording)</small>' : '');
+      var label = 'Week ' + it.week + ': ' + esc(TTL(it)) + (it.rec ? ' <small>(with class recording)</small>' : '');
       var body = it.status === 'locked' ? '<span class="t">' + label + '<br><small>Opens when you finish the reading before it.</small></span>' : '<a href="#" data-w="' + it.week + '">' + label + '</a>';
       return '<li class="' + it.status + '"><i>' + mark + '</i>' + body + '</li>';
     }).join('') + '</ul>';
@@ -736,9 +768,9 @@ var WA = '256789372627';
     document.getElementById('crsBody').innerHTML = '<p class="note">Loading the reading\u2026</p>'; document.getElementById('crsRec').hidden = true; document.getElementById('crsRec').innerHTML = '';
     var mk = document.getElementById('crsMark'), wt = document.getElementById('crsWait');
     mk.disabled = true; wt.textContent = ''; clearInterval(timer); window.scrollTo(0, 0); document.getElementById('crsQuiz').style.display = w === 3 ? '' : 'none';
-    call({action:'read', token:token, week:w}).then(function(r){
+    call({action:'read', token:token, week:w, lang:(window.thehasaLang ? window.thehasaLang() : 'en')}).then(function(r){
       if (!r.ok) { if (r.expired) { token = null; status = null; back(); return; } document.getElementById('crsBody').innerHTML = '<p class="note">' + esc(r.msg) + '</p>'; return; }
-      document.getElementById('crsTitle').textContent = 'Week ' + w + ': ' + r.title;
+      document.getElementById('crsTitle').textContent = 'Week ' + w + ': ' + ((window.DMAM_TITLES || {en:{}}).en[w] || r.title);
       document.getElementById('crsBody').innerHTML = r.html;
       var rb = document.getElementById('crsRec'), recs = r.recordings || [];
       rb.hidden = !recs.length;
@@ -859,16 +891,16 @@ var WA = '256789372627';
     var box = document.getElementById('classList');
     if (!up.length) { box.innerHTML = '<p class="note">The next class dates will appear here shortly. Register and we will send you the date on WhatsApp.</p>'; }
     else { box.innerHTML = up.map(function(c, i){ var dt = new Date(c.start); return '<div class="class"><div class="date"><b>' + dt.getDate() + '</b><small>' + dt.toLocaleString('en-GB',{month:'short'}) + '</small></div><div><h3>' + esc(c.title) + '</h3>' + weekLink(c) + '<p>' + esc(fmt(c.start)) + ' (Uganda time), about ' + (c.minutes || 60) + ' minutes, on ' + esc(c.platform || 'Google Meet') + '</p>' + (c.note ? '<p>' + esc(c.note) + '</p>' : '') + '</div><button class="btn red" type="button" data-i="' + i + '">Join class</button></div>'; }).join('');
-      box.querySelectorAll('[data-i]').forEach(function(b){ b.addEventListener('click', function(){ var c = up[+b.dataset.i], m = me(); var r = prompt('Enter your registration number to join', m ? m.ref : ''); if (!r) { return; } r = r.trim().toUpperCase();
+      box.querySelectorAll('[data-i]').forEach(function(b){ b.addEventListener('click', function(){ var c = up[+b.dataset.i], m = me(); var r = prompt(T_('Enter your registration number to join'), m ? m.ref : ''); if (!r) { return; } r = r.trim().toUpperCase();
           var win = window.open('', '_blank');
           if (API_URL) {
             fetch(API_URL + '?action=join&ref=' + encodeURIComponent(r) + '&classId=' + encodeURIComponent(c.id)).then(function(x){ return x.json(); }).then(function(j){
               if (j.ok && j.link) { win.location = j.link; }
-              else { win.close(); alert(j.error === 'not registered' ? 'We could not find that registration number. Check it, or register first.' : j.error === 'too early' ? 'The class opens 15 minutes before it starts. Please come back then.' : 'The class link is not ready yet. THEHASA will share it on WhatsApp.'); }
-            }).catch(function(){ win.close(); alert('No connection. Try again when you are online.'); });
+              else { win.close(); alert(T_(j.error === 'not registered' ? 'We could not find that registration number. Check it, or register first.' : j.error === 'too early' ? 'The class opens 15 minutes before it starts. Please come back then.' : 'The class link is not ready yet. THEHASA will share it on WhatsApp.')); }
+            }).catch(function(){ win.close(); alert(T_('No connection. Try again when you are online.')); });
           } else {
             send({action:'attend', ref:r, classId:c.id, title:c.title, at:new Date().toISOString()});
-            if (c.link) { win.location = c.link; } else { win.close(); alert('The class link will be shared on WhatsApp before the class starts.'); }
+            if (c.link) { win.location = c.link; } else { win.close(); alert(T_('The class link will be shared on WhatsApp before the class starts.')); }
           } }); }); }
     var lib = document.getElementById('libList'), items = d.library || [];
     lib.innerHTML = items.length ? items.map(function(x){ return '<div class="class"><div class="date" style="background:linear-gradient(135deg,#0A4F80,#0F75BC)"><b>&#9654;</b><small>' + esc(x.kind || 'video') + '</small></div><div><h3>' + esc(x.title) + '</h3><p>' + esc(x.note || '') + '</p></div><a class="btn alt" href="' + esc(x.link) + '" target="_blank" rel="noopener">Open</a></div>'; }).join('') : '';
@@ -892,7 +924,7 @@ var WA = '256789372627';
     var res = document.getElementById('qResult');
     if (answered < Q.length) { res.innerHTML = '<p class="note warn">Please answer all six questions.</p>'; return; }
     var pct = Math.round(score / Q.length * 100), pass = pct >= 70;
-    res.innerHTML = '<p class="note ' + (pass ? 'ok' : 'warn') + '"><b>You scored ' + score + ' out of ' + Q.length + ' (' + pct + '%).</b> ' + (pass ? 'Well done, you have completed Module 1.' : 'Read the explanations under each question and try again. You need 70% to complete the module.') + '</p>';
+    res.innerHTML = '<p class="note ' + (pass ? 'ok' : 'warn') + '"><b>You scored ' + score + ' out of ' + Q.length + ' (' + pct + '%).</b> ' + (pass ? 'Well done, you have passed the Week 3 quiz.' : 'Read the explanations under each question and try again. You need 70% to pass the quiz.') + '</p>';
     var r = document.getElementById('qRef').value.trim().toUpperCase();
     send({action:'quiz', ref:r || 'NOT GIVEN', module:'Week 3 quiz', score:score, total:Q.length, percent:pct, passed:pass ? 'Yes' : 'No', answers:picks.join(','), at:new Date().toISOString()});
   });
@@ -987,6 +1019,85 @@ var WA = '256789372627';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || ims.length < 2) return;
   function run(){ setInterval(function(){ var v = document.getElementById('v-home'); if (!document.hidden && (!v || getComputedStyle(v).display !== 'none')) step(); }, 6000); }
   if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
+})();
+
+</script>
+<script>
+function T_(en){ return window.thehasaT ? window.thehasaT(en) : en; }
+window.DMAM_TITLES = {"en":{"1":"Welcome to the D-MAM Academy","2":"Uganda’s TVET System, Licensing and Workers’ PAS","3":"Reading an Assessment and Training Package","4":"Mapping Your Trade’s ATP to Your Workshop","5":"How People Learn a Practical Skill","6":"Writing and Delivering a Lesson Plan","7":"Planning a Full Placement: the Scheme of Work","8":"Continuous Assessment and Keeping Records","9":"Practice: Assessing a Learner and Filling the Records","10":"Preparing Learners for UVTAB Assessment, and Your Own Workers’ PAS","11":"Safeguarding, Inclusion and Safety at Work","12":"Certification and Next Steps"},"fr":{"1":"Bienvenue à la D-MAM Academy","2":"Le système EFTP de l’Ouganda, la licence et le Workers’ PAS","3":"Lire un Assessment and Training Package (ATP)","4":"Relier l’ATP de votre métier à votre atelier","5":"Comment on apprend un savoir-faire pratique","6":"Préparer et donner un plan de leçon","7":"Planifier tout le placement : le plan de formation","8":"L’évaluation continue et la tenue des registres","9":"Pratique : évaluer un apprenant et remplir les registres","10":"Préparer les apprenants à l’évaluation de l’UVTAB, et votre propre Workers’ PAS","11":"Protection, inclusion et sécurité au travail","12":"La certification et la suite"},"sw":{"1":"Karibu D-MAM Academy","2":"Mfumo wa TVET wa Uganda, leseni na Workers’ PAS","3":"Kusoma Assessment and Training Package (ATP)","4":"Kuunganisha ATP ya ufundi wako na karakana yako","5":"Jinsi watu wanavyojifunza ujuzi wa vitendo","6":"Kuandaa na kufundisha mpango wa somo","7":"Kupanga mafunzo yote: mpango wa mafunzo","8":"Tathmini endelevu na kuweka kumbukumbu","9":"Mazoezi: kumtathmini mwanafunzi na kujaza kumbukumbu","10":"Kuwaandaa wanafunzi kwa tathmini ya UVTAB, na Workers’ PAS yako mwenyewe","11":"Ulinzi, ujumuishaji na usalama kazini","12":"Cheti na hatua zinazofuata"}};
+(function(){
+  var D = {}, Dok = false;
+  var LANGS = {en:'English', fr:'Français', sw:'Kiswahili'};
+  var lang = 'en';
+  try { var s = localStorage.getItem('thehasaLang'); if (LANGS[s]) { lang = s; } } catch (e) {}
+  var TXT = new WeakMap(), ATT = new WeakMap();
+  var ATTRS = ['placeholder','aria-label','alt','title'];
+  var KINDS = function(k){ var d = D[k]; return d ? d[lang==='fr'?0:1] : k; };
+  var TT = window.DMAM_TITLES || {};
+  var WK = function(){ return lang==='fr' ? 'Semaine' : 'Wiki'; };
+  var DAYS = {Monday:['lundi','Jumatatu'],Tuesday:['mardi','Jumanne'],Wednesday:['mercredi','Jumatano'],Thursday:['jeudi','Alhamisi'],Friday:['vendredi','Ijumaa'],Saturday:['samedi','Jumamosi'],Sunday:['dimanche','Jumapili']};
+  var MONTHS = {January:['janvier','Januari'],February:['février','Februari'],March:['mars','Machi'],April:['avril','Aprili'],May:['mai','Mei'],June:['juin','Juni'],July:['juillet','Julai'],August:['août','Agosti'],September:['septembre','Septemba'],October:['octobre','Oktoba'],November:['novembre','Novemba'],December:['décembre','Desemba']};
+  var L = function(){ return lang==='fr' ? 0 : 1; };
+  var PAT = [
+    [/^Week (\d+): (.+)$/, function(m){ var t = (TT[lang] || {})[m[1]] || m[2]; return WK()+' '+m[1]+(lang==='fr'?' : ':': ')+t; }],
+    [/^Week (\d+)$/, function(m){ return WK()+' '+m[1]; }],
+    [/^(\d+) of (\d+) done$/, function(m){ return lang==='fr' ? m[1]+' sur '+m[2]+' terminées' : m[1]+' kati ya '+m[2]+' yamekamilika'; }],
+    [/^(\d+) readings?$/, function(m){ return lang==='fr' ? m[1]+(m[1]==='1'?' lecture':' lectures') : (m[1]==='1'?'somo 1':'masomo '+m[1]); }],
+    [/^Take your time to read\. You can mark it complete in (\d+) minutes?\.$/, function(m){ return lang==='fr' ? 'Prenez le temps de lire. Vous pourrez marquer comme terminé dans '+m[1]+' minute'+(m[1]==='1'?'.':'s.') : 'Soma kwa utulivu. Utaweza kubonyeza Nimemaliza kusoma baada ya dakika '+m[1]+'.'; }],
+    [/^Class recording: (.+)$/, function(m){ var t = m[1].replace(/^Week (\d+) live class$/, function(x,n){ return lang==='fr' ? 'cours en direct de la semaine '+n : 'darasa la wiki ya '+n; }); return (lang==='fr'?'Enregistrement du cours : ':'Rekodi ya darasa: ')+t; }],
+    [/^Class recording$/, function(){ return lang==='fr'?'Enregistrement du cours':'Rekodi ya darasa'; }],
+    [/^You scored (\d+) out of (\d+) \((\d+)%\)\.$/, function(m){ return lang==='fr' ? 'Votre score : '+m[1]+' sur '+m[2]+' ('+m[3]+'%).' : 'Umepata '+m[1]+' kati ya '+m[2]+' ('+m[3]+'%).'; }],
+    [/^(\w+) (\d+) (\w+) at (\d\d:\d\d) \(Uganda time\), about (\d+) minutes, on (.+)$/, function(m){ var d = (DAYS[m[1]]||[m[1],m[1]])[L()], mo = (MONTHS[m[3]]||[m[3],m[3]])[L()];
+      return lang==='fr' ? d+' '+m[2]+' '+mo+' à '+m[4]+' (heure de l’Ouganda), environ '+m[5]+' minutes, sur '+m[6]
+        : d+', '+m[2]+' '+mo+', saa '+m[4]+' (saa za Uganda, mtindo wa saa 24), takriban dakika '+m[5]+', kupitia '+m[6]; }]
+  ];
+  function look(k){
+    var d = D[k]; if (d) { return d[lang==='fr'?0:1]; }
+    for (var i=0;i<PAT.length;i++){ var m = k.match(PAT[i][0]); if (m) { return PAT[i][1](m); } }
+    if (k.indexOf(' · ') > 0) { var parts = k.split(' · '), hit = false;
+      parts = parts.map(function(p){ var t = D[p]; if (t) { hit = true; return t[lang==='fr'?0:1]; } return p; });
+      if (hit) { return parts.join(' · '); } }
+    return null;
+  }
+  function tr(en){
+    if (lang === 'en') { return en; }
+    var m = en.match(/^(\s*)([\s\S]*?)(\s*)$/); var k = m[2].replace(/\s+/g,' ');
+    if (!k) { return en; }
+    var t = look(k); return t === null ? en : m[1] + t + m[3];
+  }
+  function skip(el){ for (; el && el.nodeType === 1; el = el.parentNode) { var n = el.nodeName; if (n==='SCRIPT'||n==='STYLE'||n==='SVG'||el.getAttribute('translate')==='no') { return true; } } return false; }
+  function doText(n){ if (!TXT.has(n)) { TXT.set(n, n.nodeValue); } var v = tr(TXT.get(n)); if (n.nodeValue !== v) { n.nodeValue = v; } }
+  function doEl(el){
+    if (el.nodeName === 'OPTION' && !el.hasAttribute('value')) { el.setAttribute('value', el.textContent); }
+    var o = ATT.get(el); if (!o) { o = {}; ATT.set(el, o); }
+    ATTRS.forEach(function(a){ if (el.hasAttribute(a)) { if (!(a in o)) { o[a] = el.getAttribute(a); } var v = tr(o[a]); if (el.getAttribute(a) !== v) { el.setAttribute(a, v); } } });
+  }
+  function walk(root){
+    if (root.nodeType === 3) { if (!skip(root.parentNode)) { doText(root); } return; }
+    if (root.nodeType !== 1 || skip(root)) { return; }
+    doEl(root);
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {acceptNode:function(n){ return (n.nodeType===1 && skip(n)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }});
+    var n; while ((n = w.nextNode())) { if (n.nodeType === 3) { if (n.nodeValue.trim()) { doText(n); } } else { doEl(n); } }
+  }
+  var busy = false;
+  var mo = new MutationObserver(function(list){ if (busy) { return; } busy = true;
+    list.forEach(function(m){ m.addedNodes.forEach(walk); }); busy = false; });
+  function setLang(l){
+    lang = LANGS[l] ? l : 'en';
+    if (lang !== 'en' && !Dok) { document.documentElement.classList.add('i18n-loading'); fetch('i18n.json').then(function(r){ return r.json(); }).then(function(d){ D = d; Dok = true; document.documentElement.classList.remove('i18n-loading'); setLang(lang); }).catch(function(){ document.documentElement.classList.remove('i18n-loading'); }); }
+    try { localStorage.setItem('thehasaLang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    busy = true; walk(document.body); busy = false;
+    document.querySelectorAll('.langbar [data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+    try { document.dispatchEvent(new CustomEvent('thehasalang', {detail: lang})); } catch (e) {}
+  }
+  window.thehasaEnglish = function(el){ if (!el) { return ''; } var out = ''; (function rec(n){ if (n.nodeType === 3) { out += TXT.has(n) ? TXT.get(n) : n.nodeValue; } else { n.childNodes.forEach(rec); } })(el); return out.trim(); };
+  window.thehasaLang = function(){ return lang; };
+  window.thehasaT = function(en){ return tr(en); };
+  document.querySelectorAll('select option').forEach(function(o){ if (!o.hasAttribute('value')) { o.setAttribute('value', o.textContent); } });
+  document.querySelectorAll('.langbar [data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); }); });
+  mo.observe(document.body, {childList:true, subtree:true});
+  setLang(lang);
 })();
 
 </script>
